@@ -95,7 +95,8 @@ setInterval(function(){if(!document.hidden)tick()},60000);})();
   </div>
 </main>
 <script>
-  // The link carries only the number of the day (winelingo.app/word/?d=12); this page hands it on to the app.
+  // The link carries the number of the day and, when a friend sent it, their invite code
+  // (winelingo.app/word/?d=12&c=CODE); this page hands both on to the app.
   (function () {
     var da = /^da\b/i.test(navigator.language || "");
     if (da) {
@@ -105,7 +106,10 @@ setInterval(function(){if(!document.hidden)tick()},60000);})();
     }
     var m = location.search.match(/[?&]d=(\d{1,6})/);
     if (!m) return;
-    document.getElementById("open").href = "winelingo://word/" + m[1];
+    // The sender's invite code (&c=) is handed on too: the app then asks, after the round, whether
+    // the two want to be wine friends. Nothing happens with it on this page.
+    var c = location.search.match(/[?&]c=([A-Za-z0-9]{4,40})(?:[&#]|$)/);
+    document.getElementById("open").href = "winelingo://word/" + m[1] + (c ? "?c=" + c[1].toLowerCase() : "");
     var no = document.getElementById("no");
     no.textContent = no.getAttribute(da ? "data-da" : "data-en") + (da ? " nr. " : " no. ") + m[1];
     // No automatic jump to the app: with a version of Winelingo that has the game, iOS opens the app
