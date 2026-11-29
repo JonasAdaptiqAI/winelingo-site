@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6785896824, app-argument=https://winelingo.app/word/">
+<!-- Shared results from the app's daily word game (winelingo.app/word/?d=12). With the app installed,
+     iOS opens the game straight from the link and this page never shows. Not a content page: never index it. -->
+<meta name="robots" content="noindex, nofollow">
+<title>Today's wine word — Winelingo</title>
+<meta name="description" content="One hidden wine word a day in Winelingo. Six tries, and a short lesson about the word when you are done.">
+<meta name="theme-color" content="#7b1e3b">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Winelingo">
+<meta property="og:title" content="Today's wine word 🍷 Can you get it in six tries?">
+<meta property="og:description" content="One hidden wine word a day in Winelingo, and a short lesson about it when you are done.">
+<meta property="og:image" content="https://winelingo.app/assets/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  body { background: var(--paper, #fbf7f4); }
+  .dw { min-height: 100svh; display: grid; place-items: center; padding: 32px 16px; }
+  .dw-card { width: 100%; max-width: 420px; background: #fffdfb; border: 1px solid #efe5ea;
+    border-radius: 24px; padding: 32px 24px; text-align: center; box-shadow: var(--shadow-md, 0 10px 30px rgba(59,10,30,.08)); }
+  /* The game's own three marks: poured red = right place, rosé with a dashed edge = wrong place, empty = not in the word. */
+  .dw-tiles { display: flex; justify-content: center; gap: 8px; }
+  .dw-tile { position: relative; width: 52px; height: 52px; border-radius: 13px; display: grid; place-items: center;
+    font: 800 26px var(--font-body, "Inter", sans-serif); border: 2px solid #7b1e3b; }
+  .dw-tile.hit { background: #7b1e3b; color: #fdf3ea; }
+  .dw-tile.near { background: #f7d3da; color: #5c1229; border-style: dashed; }
+  .dw-tile.miss { background: #ececf0; color: #8e8e93; border-color: #ececf0; }
+  .dw-tile.hit::after, .dw-tile.near::after { content: ""; position: absolute; top: 6px; right: 6px; width: 6px; height: 6px; border-radius: 50%; }
+  .dw-tile.hit::after { background: #fdf3ea; }
+  .dw-tile.near::after { border: 1.5px solid #7b1e3b; }
+  .dw p.dw-eyebrow { margin: 24px 0 0; font: 700 12px var(--font-body, "Inter", sans-serif); letter-spacing: .12em; text-transform: uppercase; color: #7b1e3b; }
+  .dw h1 { font-family: var(--font-display, "Fraunces", serif); font-weight: 600; color: #3b0a1e;
+    font-size: 30px; line-height: 1.15; margin: 6px 0 8px; }
+  .dw p { font-family: var(--font-body, "Inter", sans-serif); color: #6f636b; font-size: 16px; line-height: 1.5; margin: 0; }
+  .dw-btn { display: block; margin-top: 22px; padding: 16px; border-radius: 14px; background: #7b1e3b;
+    color: #fff; font: 700 16px var(--font-body, "Inter", sans-serif); text-decoration: none; }
+  .dw-btn.alt { margin-top: 10px; background: transparent; color: #7b1e3b; border: 1.5px solid #7b1e3b; }
+  .dw-steps { text-align: left; margin: 18px 0 0; padding-left: 20px; color: #6f636b;
+    font: 400 14px/1.5 var(--font-body, "Inter", sans-serif); }
+  .dw-legend { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; margin: 14px 0 0; padding: 0; list-style: none;
+    font: 500 12px var(--font-body, "Inter", sans-serif); color: #6f636b; }
+  .dw-legend b { color: #3b0a1e; font-weight: 600; }
+  .dw p.dw-foot { margin-top: 22px; font: 400 12px/1.5 var(--font-body, "Inter", sans-serif); color: #8a7f86; }
+  .dw p.dw-foot a { color: inherit; }
+</style>
+<!-- visit-counter -->
+<script>
+/* Anonymous visit counter for the homepage visitor globe: the site name only, no cookies, no ids. */
+(function(){var u='https://egeskovengineering.com/api/visit',s='winelingo',k='vg-last';
+function send(kind){try{navigator.sendBeacon(u,JSON.stringify({site:s,kind:kind}));sessionStorage.setItem(k,String(Date.now()))}catch(e){}}
+function tick(){try{if(Date.now()-Number(sessionStorage.getItem(k)||0)>55000)send('tick')}catch(e){}}
+try{sessionStorage.getItem(k)?tick():send('visit')}catch(e){}
+setInterval(function(){if(!document.hidden)tick()},60000);})();
+</script>
+<!-- /visit-counter -->
+</head>
+<body>
+<main class="dw">
+  <div class="dw-card">
+    <div class="dw-tiles" aria-hidden="true">
+      <span class="dw-tile hit">V</span><span class="dw-tile near">I</span><span class="dw-tile miss">N</span><span class="dw-tile hit">O</span>
+    </div>
+    <ul class="dw-legend" aria-hidden="true">
+      <li data-da="<b>Rød</b> = rigtig plads"><b>Red</b> = right place</li>
+      <li data-da="<b>Rosé</b> = forkert plads"><b>Rosé</b> = wrong place</li>
+      <li data-da="<b>Tom</b> = ikke med"><b>Empty</b> = not in the word</li>
+    </ul>
+    <p class="dw-eyebrow" id="no" data-en="Today's wine word" data-da="Dagens vinord">Today's wine word</p>
+    <h1 data-pagefind-weight="10" data-da="Kan du finde dagens vinord?">Can you find today's wine word?</h1>
+    <p data-da="En ven har gættet dagens vinord i Winelingo. Der er ét skjult vinord om dagen og seks forsøg, og bagefter får du en kort forklaring af ordet. Alle har det samme ord samme dag.">A friend has played today's wine word in Winelingo. There is one hidden wine word a day and six tries, and afterwards you get a short lesson about the word. Everyone has the same word on the same day.</p>
+
+    <a class="dw-btn" id="open" href="winelingo://word/" data-da="Åbn dagens ord i Winelingo">Open today's word in Winelingo</a>
+    <a class="dw-btn alt" href="https://apps.apple.com/app/id6785896824" data-da="Hent Winelingo i App Store">Get Winelingo on the App Store</a>
+
+    <ol class="dw-steps">
+      <li data-da="Hent Winelingo, og opret en gratis konto.">Install Winelingo and create a free account.</li>
+      <li data-da="Tryk på linket igen, eller åbn fanen <b>Leg</b> og vælg <b>Dagens vinord</b>.">Tap the link again, or open the <b>Play</b> tab and choose <b>Today's wine word</b>.</li>
+      <li data-da="Har du allerede appen, men kan ikke se spillet? Så opdater Winelingo i App Store.">Already have the app but cannot see the game? Update Winelingo in the App Store.</li>
+    </ol>
+
+    <p class="dw-foot"><span data-da="Gratis at hente, med Premium for ubegrænsede scanninger. 18+ · Nyd med omtanke.">Free to download, with Premium for unlimited scans. 18+ · Please drink responsibly.</span><br>
+      <a href="/">winelingo.app</a> · <a href="/privacy" data-da="Privatliv">Privacy</a></p>
+  </div>
+</main>
+<script>
+  // The link carries only the number of the day (winelingo.app/word/?d=12); this page hands it on to the app.
+  (function () {
+    var da = /^da\b/i.test(navigator.language || "");
+    if (da) {
+      document.documentElement.lang = "da";
+      document.title = "Dagens vinord — Winelingo";
+      document.querySelectorAll("[data-da]").forEach(function (el) { el.innerHTML = el.getAttribute("data-da"); });
+    }
+    var m = location.search.match(/[?&]d=(\d{1,6})/);
+    if (!m) return;
+    document.getElementById("open").href = "winelingo://word/" + m[1];
+    var no = document.getElementById("no");
+    no.textContent = no.getAttribute(da ? "data-da" : "data-en") + (da ? " nr. " : " no. ") + m[1];
+    // No automatic jump to the app: with a version of Winelingo that has the game, iOS opens the app
+    // straight from the tapped link and this page never shows. Seeing it means the app is missing or
+    // older, and a scripted jump would then only produce Safari's "address is invalid" alert.
+  })();
+</script>
+</body>
+</html>
