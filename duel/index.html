@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6785896824">
+<!-- Wine duel links (winelingo.app/duel/?c=CODE) — personal and short-lived; never index them. -->
+<meta name="robots" content="noindex, nofollow">
+<title>You've been challenged to a wine duel — Winelingo</title>
+<meta name="description" content="Someone challenged you to a wine duel on Winelingo: 3 rounds of 4 questions, one turn at a time.">
+<meta name="theme-color" content="#7b1e3b">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Winelingo">
+<meta property="og:title" content="I challenge you to a wine duel 🍷">
+<meta property="og:description" content="3 rounds of 4 questions about wine, one turn at a time. Can you beat me?">
+<meta property="og:image" content="https://winelingo.app/assets/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+  body { background: var(--paper, #fbf7f4); }
+  .inv { min-height: 100svh; display: grid; place-items: center; padding: 32px 16px; }
+  .inv-card { width: 100%; max-width: 420px; background: #fffdfb; border: 1px solid #efe5ea;
+    border-radius: 24px; padding: 32px 24px; text-align: center; box-shadow: var(--shadow-md, 0 10px 30px rgba(59,10,30,.08)); }
+  .inv-glass { font-size: 52px; line-height: 1; }
+  .inv h1 { font-family: var(--font-display, "Fraunces", serif); font-weight: 600; color: #3b0a1e;
+    font-size: 30px; line-height: 1.15; margin: 14px 0 8px; }
+  .inv p { font-family: var(--font-body, "Inter", sans-serif); color: #6f636b; font-size: 16px; line-height: 1.5; margin: 0; }
+  .inv-score { margin-top: 18px; padding: 14px; border-radius: 14px; background: #f7edf0;
+    font: 600 15px var(--font-body, "Inter", sans-serif); color: #3b0a1e; }
+  .inv-btn { display: block; margin-top: 22px; padding: 16px; border-radius: 14px; background: #7b1e3b;
+    color: #fff; font: 700 16px var(--font-body, "Inter", sans-serif); text-decoration: none; }
+  .inv-btn.alt { margin-top: 10px; background: transparent; color: #7b1e3b; border: 1.5px solid #7b1e3b; }
+  .inv-steps { text-align: left; margin: 18px 0 0; padding-left: 20px; color: #6f636b;
+    font: 400 14px/1.5 var(--font-body, "Inter", sans-serif); }
+  .inv-foot { margin-top: 22px; font: 400 12px var(--font-body, "Inter", sans-serif); color: #8a7f86; }
+  .inv-foot a { color: inherit; }
+</style>
+<!-- visit-counter -->
+<script>
+/* Anonymous visit counter for the homepage visitor globe: the site name only, no cookies, no ids. */
+(function(){var u='https://egeskovengineering.com/api/visit',s='winelingo',k='vg-last';
+function send(kind){try{navigator.sendBeacon(u,JSON.stringify({site:s,kind:kind}));sessionStorage.setItem(k,String(Date.now()))}catch(e){}}
+function tick(){try{if(Date.now()-Number(sessionStorage.getItem(k)||0)>55000)send('tick')}catch(e){}}
+try{sessionStorage.getItem(k)?tick():send('visit')}catch(e){}
+setInterval(function(){if(!document.hidden)tick()},60000);})();
+</script>
+<!-- /visit-counter -->
+</head>
+<body>
+<main class="inv">
+  <div class="inv-card">
+    <div class="inv-glass" aria-hidden="true">🍷</div>
+    <h1 id="h">You've been challenged to a wine duel</h1>
+    <p id="lead">3 rounds of 4 questions about wine, one turn at a time — like Wordfeud, but for wine. 20 seconds a question.</p>
+    <div class="inv-score" id="score" hidden></div>
+
+    <a class="inv-btn" id="open" href="winelingo://duel/">Open in Winelingo</a>
+    <a class="inv-btn alt" id="store" href="https://apps.apple.com/app/id6785896824">Get Winelingo on the App Store</a>
+
+    <ol class="inv-steps" id="steps">
+      <li>Install Winelingo and sign in.</li>
+      <li>Come back to this link and tap <b>Open in Winelingo</b>.</li>
+      <li>Play your round. The best of three rounds wins.</li>
+    </ol>
+
+    <p class="inv-foot" id="foot">Free to download, with Premium for unlimited scans. 18+ · Please drink responsibly.<br>
+      <a href="/">winelingo.app</a> · <a href="/privacy">Privacy</a></p>
+  </div>
+</main>
+<script>
+  // The duel code only ever lives in the URL and the app; this page hands it on, and shows who sent
+  // it and their round-1 score (duel_preview: the short name and a number, nothing else).
+  (function () {
+    var da = /^(da|nb|no|nn)\b/i.test(navigator.language || "");
+    var T = da ? {
+      h: "Du er udfordret til en vindyst",
+      hFrom: function (n) { return n + " udfordrer dig til en vindyst"; },
+      lead: "3 runder med 4 spørgsmål om vin, én tur ad gangen, som Wordfeud, bare med vin. 20 sekunder pr. spørgsmål.",
+      score: function (n, s) { return n + " fik " + s + " ud af 4 i runde 1. Kan du slå det?"; },
+      taken: "Nogen har allerede taget imod denne dyst. Hent Winelingo, og udfordr dine egne venner.",
+      gone: "Denne dyst findes ikke længere. Hent Winelingo, og start din egen.",
+      open: "Åbn i Winelingo", store: "Hent Winelingo i App Store",
+      steps: ["Hent Winelingo, og log ind.", "Kom tilbage til dette link, og tryk på <b>Åbn i Winelingo</b>.", "Spil din runde. Den bedste over tre runder vinder."],
+      foot: "Gratis at hente, med Premium til ubegrænsede scanninger. 18+ · Drik med omtanke."
+    } : {
+      hFrom: function (n) { return n + " challenged you to a wine duel"; },
+      score: function (n, s) { return n + " got " + s + " of 4 in round 1. Can you beat that?"; },
+      taken: "Someone already took this duel. Get Winelingo and challenge your own friends.",
+      gone: "This duel doesn't exist any more. Get Winelingo and start your own."
+    };
+    if (da) {
+      document.documentElement.lang = "da";
+      document.getElementById("h").textContent = T.h;
+      document.getElementById("lead").textContent = T.lead;
+      document.getElementById("open").textContent = T.open;
+      document.getElementById("store").textContent = T.store;
+      document.getElementById("steps").innerHTML = T.steps.map(function (s) { return "<li>" + s + "</li>"; }).join("");
+      document.getElementById("foot").firstChild.textContent = T.foot;
+    }
+    var m = location.search.match(/[?&]c=([A-Za-z0-9]{6})/);
+    if (!m) return;
+    var code = m[1].toUpperCase();
+    document.getElementById("open").href = "winelingo://duel/" + code;
+    // No automatic jump to the app: with Winelingo installed iOS opens the app straight from the
+    // tapped link (universal link) and this page never shows. Seeing it means the app is missing.
+    var SB_URL = "https://pzrqsjcpflvbgptppcep.supabase.co";
+    var SB_KEY = "sb_publishable_r3cWiruTBNV8YUuAv5sj3Q_bseo7A8B";   // public by design
+    fetch(SB_URL + "/rest/v1/rpc/duel_preview", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", apikey: SB_KEY, Authorization: "Bearer " + SB_KEY },
+      body: JSON.stringify({ p_code: code, p_lang: da ? "da" : "en" })
+    }).then(function (r) { return r.ok ? r.json() : null; }).then(function (p) {
+      var box = document.getElementById("score");
+      if (!p) { box.textContent = T.gone; box.hidden = false; return; }
+      if (p.from) document.getElementById("h").textContent = T.hFrom(p.from);
+      if (!p.open) { box.textContent = T.taken; box.hidden = false; return; }
+      if (p.score != null) { box.textContent = T.score(p.from, p.score); box.hidden = false; }
+    }).catch(function () {});
+  })();
+</script>
+</body>
+</html>
