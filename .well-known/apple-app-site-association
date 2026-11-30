@@ -10,10 +10,12 @@
           { "/": "/taste", "comment": "taste together: /taste/?c=CODE" },
           { "/": "/taste/*" },
           { "/": "/word", "comment": "today's wine word: /word/?d=NUMBER" },
-          { "/": "/word/*" }
+          { "/": "/word/*" },
+          { "/": "/duel", "comment": "wine duel: /duel/?c=CODE" },
+          { "/": "/duel/*" }
         ],
         "appID": "W5RTVGJZL4.com.winelingo.app",
-        "paths": ["/invite", "/invite/*", "/taste", "/taste/*", "/word", "/word/*"]
+        "paths": ["/invite", "/invite/*", "/taste", "/taste/*", "/word", "/word/*", "/duel", "/duel/*"]
       }
     ]
   }
