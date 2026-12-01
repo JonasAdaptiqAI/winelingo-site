@@ -40,7 +40,7 @@
   .inv-btn.alt { margin-top: 10px; background: transparent; color: #7b1e3b; border: 1.5px solid #7b1e3b; }
   .inv-steps { text-align: left; margin: 18px 0 0; padding-left: 20px; color: #6f636b;
     font: 400 14px/1.5 var(--font-body, "Inter", sans-serif); }
-  .inv-foot { margin-top: 22px; font: 400 12px var(--font-body, "Inter", sans-serif); color: #8a7f86; }
+  .inv .inv-foot { margin-top: 22px; font: 400 12px var(--font-body, "Inter", sans-serif); color: #8a7f86; }
   .inv-foot a { color: inherit; }
 </style>
 <!-- visit-counter -->
@@ -72,7 +72,7 @@ setInterval(function(){if(!document.hidden)tick()},60000);})();
     </ol>
 
     <p class="inv-foot" id="foot">Free to download, with Premium for unlimited scans. 18+ · Please drink responsibly.<br>
-      <a href="/">winelingo.app</a> · <a href="/privacy">Privacy</a></p>
+      <a href="/">winelingo.app</a> · <a href="/privacy" id="privacy">Privacy</a></p>
   </div>
 </main>
 <script>
@@ -89,7 +89,9 @@ setInterval(function(){if(!document.hidden)tick()},60000);})();
       gone: "Denne dyst findes ikke længere. Hent Winelingo, og start din egen.",
       open: "Åbn i Winelingo", store: "Hent Winelingo i App Store",
       steps: ["Hent Winelingo, og log ind.", "Kom tilbage til dette link, og tryk på <b>Åbn i Winelingo</b>.", "Spil din runde. Den bedste over tre runder vinder."],
-      foot: "Gratis at hente, med Premium til ubegrænsede scanninger. 18+ · Drik med omtanke."
+      foot: "Gratis at hente, med Premium til ubegrænsede scanninger. 18+ · Drik med omtanke.",
+      title: "Du er udfordret til en vindyst — Winelingo",
+      privacy: "Privatlivspolitik"
     } : {
       hFrom: function (n) { return n + " challenged you to a wine duel"; },
       score: function (n, s) { return n + " got " + s + " of 4 in round 1. Can you beat that?"; },
@@ -104,6 +106,8 @@ setInterval(function(){if(!document.hidden)tick()},60000);})();
       document.getElementById("store").textContent = T.store;
       document.getElementById("steps").innerHTML = T.steps.map(function (s) { return "<li>" + s + "</li>"; }).join("");
       document.getElementById("foot").firstChild.textContent = T.foot;
+      document.getElementById("privacy").textContent = T.privacy;
+      document.title = T.title;
     }
     var m = location.search.match(/[?&]c=([A-Za-z0-9]{6})/);
     if (!m) return;
