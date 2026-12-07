@@ -188,6 +188,8 @@
       );
       var h1 = document.querySelector("[data-qz-title]"); if (h1) h1.textContent = T().title;
       var dk = document.querySelector("[data-qz-summary]"); if (dk) dk.textContent = T().summary;
+      // The answer list below the quiz is static HTML in one language; out of sight in any other.
+      var al = document.querySelector("[data-qz-answers]"); if (al) al.hidden = al.getAttribute("data-qz-answers") !== lang;
     }
     function clock() {
       var left = Math.max(0, Math.round((deadline - Date.now()) / 1000));
