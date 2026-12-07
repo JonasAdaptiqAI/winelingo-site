@@ -1,5 +1,6 @@
 // Sitewide, idempotent: wire every content page to the shared "get the app" kit.
-// Run: node scripts/get-app.mjs
+// Run: node scripts/get-app.mjs          (refresh pages that already have the kit; bump VERSION first)
+//      node scripts/get-app.mjs --add    (also wire pages that do not have it yet)
 //
 //   1. <script defer src="/assets/get-app.js"> before </body> — the sticky App Store
 //      bar on phones, QR codes on desktop (see the header of assets/get-app.js).
@@ -16,7 +17,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const VERSION = 1;
+const VERSION = 2;
 const SKIP_DIRS = new Set([".git", ".claude", "assets", "scripts", "data", "invite", "taste", "balthazar", "get", "privacy", "terms"]);
 const SKIP_FILES = new Set(["404.html", "google920805b1a6e2b562.html"]);
 
@@ -42,6 +43,11 @@ for (const f of files) {
   let html = fs.readFileSync(f, "utf8");
   if (/http-equiv="refresh"/i.test(html)) { counts.redirects++; continue; } // retired-URL stubs
   const orig = html;
+  // A new VERSION replaces the old tag, so browsers fetch the new script.
+  html = html.replace(/<script defer src="\/assets\/get-app\.js(\?v=\d+)?"><\/script>/, TAG);
+  // Pages without the tag are left alone unless --add is given: the course pages never had the
+  // bar (they are the course), and a plain run should only refresh what is already wired.
+  if (!html.includes("/assets/get-app.js") && !process.argv.includes("--add")) continue;
   if (!html.includes("/assets/get-app.js")) {
     if (html.split("</body>").length !== 2) { counts.noBody.push(path.relative(ROOT, f)); continue; }
     html = html.replace("</body>", `${TAG}\n</body>`);

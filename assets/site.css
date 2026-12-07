@@ -497,6 +497,14 @@ a.pairpill:hover{border-color:rgba(123,30,59,.35); color:var(--wine); text-decor
 @media (min-width:560px){ .getbar:not(.is-desktop){left:50%; right:auto; width:420px; margin-left:-210px} }
 .getbar.is-desktop{left:auto; right:24px; bottom:24px; max-width:330px; align-items:center; padding:10px 6px 10px 10px}
 .getbar.is-desktop .gb-txt span{margin-top:2px}
+/* The course in the browser, offered by get-app.js where the iPhone app is no use (Android) or
+   out of reach (computers). */
+.getbar .gb-txt .gb-or{display:inline-block; margin-top:5px; font-size:12.5px; font-weight:600; color:var(--wine)}
+.appband .ab-get.is-course{flex-direction:column; align-items:flex-start; gap:10px}
+.appband .ab-note{font-size:12.5px; line-height:1.45; color:rgba(251,247,244,.78); max-width:30ch}
+.nav-cta .nav-start{padding:9px 16px; font-size:14px; line-height:1.2; white-space:nowrap}
+.foot-badge[hidden]{display:none}
+@media (max-width:400px){ .nav-cta .nav-start{display:none} }
 /* On phones the bottom bar takes over from the small badge in the header */
 @media (max-width:900px){
   .nav-badge{transition:opacity .3s ease}
