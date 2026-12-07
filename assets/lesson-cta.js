@@ -27,6 +27,7 @@
       return;
     }
     var href = a.getAttribute("href") || "";
+    if (a.hasAttribute("data-course-cta")) return; // counted by get-app.js, with the device
     if (href.indexOf("/course/") === 0) track("course-click", { path: location.pathname, cta: a.getAttribute("data-cta") || a.className || "link" });
   }, true);
 })();
