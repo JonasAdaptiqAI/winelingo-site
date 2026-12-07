@@ -61,6 +61,15 @@
         "Scan any label and Winelingo explains the wine in plain words, so you can tell your guests what they are drinking. Free to download on the App Store."
       ]
     },
+    "learn/sweet-red-wine/index.html": {
+      "lesson": "8a8a87bb-5b7b-43ef-8d3c-6f14fe6a4316",
+      "hook": "A fruity red and a sweet red are not the same thing. This lesson teaches you to tell dry from sweet in the glass.",
+      "before": "<h2>Is Merlot sweet? Cabernet, Pinot Noir, Zinfandel, Malbec and Shiraz</h2>",
+      "band": [
+        "Is this red sweet or dry?",
+        "Scan the label and Winelingo shows the wine’s sweetness, body, tannin and acidity, then explains what you are tasting. Free to download on the App Store."
+      ]
+    },
     "learn/sweet-wines-for-beginners/index.html": {
       "lesson": "8a8a87bb-5b7b-43ef-8d3c-6f14fe6a4316",
       "hook": "Reading about sweetness is one thing; tasting it is another. This lesson teaches you to tell dry from sweet in the glass.",
