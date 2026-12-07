@@ -42,11 +42,13 @@
     en: { start: 'Start the course free', go: 'Start', nav: 'Start free', free: 'Free',
       line: 'Start the wine course in your browser',
       note: 'The app is for iPhone. The course runs in any browser, and the first lesson needs no account.',
-      or: 'Or start the course in your browser' },
+      or: 'Or start the course in your browser',
+      cardK: 'No iPhone?', cardH: 'Start in your browser', cardGo: 'Start the first lesson' },
     da: { start: 'Start kurset gratis', go: 'Start', nav: 'Start gratis', free: 'Gratis',
       line: 'Start vinkurset i din browser',
       note: 'Appen er til iPhone. Kurset kører i alle browsere, og første lektion kræver ingen konto.',
-      or: 'Eller start kurset i din browser' }
+      or: 'Eller start kurset i din browser',
+      cardK: 'Ingen iPhone?', cardH: 'Start i browseren', cardGo: 'Start første lektion' }
   }[lang === 'da' ? 'da' : 'en'];
   // The course app lives at /course/ for every language; &lang= sets Danish, Spanish or German.
   function courseHref(place) { return '/course/?try=' + FIRST + (/^(da|es|de)$/.test(lang) ? '&lang=' + lang : '') + '&src=cta-' + place; }
@@ -125,6 +127,15 @@
       if (a.parentNode.querySelector('.hs-web-link')) { a.style.display = 'none'; return; }
       a.className = 'btn btn-primary btn-course';
       toCourse(a, a.getAttribute('data-cta') || 'badge', T.start);
+    });
+    // The homepage's "Scan a label" card sells the iPhone app. Here it says so and offers the
+    // first lesson instead; the card keeps its place name (paths-app) in the click count.
+    document.querySelectorAll('a.path[href*="apps.apple.com"]').forEach(function (a) {
+      var set = function (sel, text) { var n = a.querySelector(sel); if (n) n.textContent = text; };
+      set('.path-k', T.cardK); set('h3', T.cardH); set('p', T.note);
+      var go = a.querySelector('.path-go');
+      if (go) { go.textContent = T.cardGo + ' '; go.appendChild(h('span', { 'aria-hidden': 'true' }, ['→'])); }
+      toCourse(a, a.getAttribute('data-cta') || 'paths-app');
     });
     document.querySelectorAll('.foot-badge').forEach(function (a) { a.hidden = true; });
   }
