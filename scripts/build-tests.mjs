@@ -91,7 +91,7 @@ function load() {
   return tests;
 }
 
-function page({ path, title, desc, crumbs, body, data, lang = "en", alt = "" }) {
+function page({ path, title, desc, crumbs, body, data, lang = "en", alt = "", extraLd = null }) {
   const url = `https://winelingo.app${path}`;
   const ld = { "@context": "https://schema.org", "@type": "BreadcrumbList",
     itemListElement: crumbs.map((c, i) => ({ "@type": "ListItem", position: i + 1, name: c[0], ...(c[1] ? { item: `https://winelingo.app${c[1]}` } : {}) })) };
@@ -123,7 +123,7 @@ function page({ path, title, desc, crumbs, body, data, lang = "en", alt = "" }) 
 <link rel="stylesheet" href="${fontHref}">
 <link rel="stylesheet" href="/assets/site.css">
 <link rel="stylesheet" href="/assets/quiz.css?v=${CSS_V}">
-<script type="application/ld+json">${inlineJson(ld)}</script>
+<script type="application/ld+json">${inlineJson(ld)}</script>${extraLd ? `\n<script type="application/ld+json">${inlineJson(extraLd)}</script>` : ""}
 ${analytics}
 </head>
 <body>
@@ -264,6 +264,35 @@ for (const L of HUBS) {
   writeFileSync(join(dir, "index.html"), html);
 }
 
+// Below the quiz every test page lists each question with its answer folded away: the words are
+// then in the HTML for a search engine, and it is what someone looking for "wine quiz with answers"
+// came for. quiz.js hides the list when the visitor switches the page to another language.
+const PM = '<span class="pm" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>';
+const ANSWERS = {
+  en: { id: "answers", h: (n) => `All ${n} questions with answers`, p: "Rather read than click? The answer and the explanation are under each question.", a: "Answer:" },
+  da: { id: "svar", h: (n) => `Alle ${n} spørgsmål med svar`, p: "Vil du hellere læse end klikke? Svaret og forklaringen ligger under hvert spørgsmål.", a: "Svar:" },
+};
+const answerList = (qs, lang) => { const L = ANSWERS[lang]; return `
+<section class="wrap" data-qz-answers="${lang}"><div class="faq" id="${L.id}">
+  <h2>${L.h(qs.length)}</h2>
+  <p style="color:var(--sec);margin:8px 0 14px">${L.p}</p>
+  ${qs.map((q, i) => `<details><summary>${i + 1}. ${esc(q.q)}${PM}</summary><div class="a"><p><strong>${L.a}</strong> ${esc(q.opts[q.a])}</p><p>${esc(q.why)}</p></div></details>`).join("\n  ")}
+</div></section>`; };
+// The same questions as schema.org Quiz data, so a machine reads question, options, answer and
+// explanation without running the page.
+const LEVELS = { 1: "Beginner", 2: "Intermediate", 3: "Advanced" };
+const quizLd = (t, lang, path) => ({
+  "@context": "https://schema.org", "@type": "Quiz", name: t[lang].title, description: t[lang].summary,
+  url: `https://winelingo.app${path}`, inLanguage: lang, isAccessibleForFree: true, educationalLevel: LEVELS[t.level],
+  about: { "@type": "Thing", name: "Wine" },
+  provider: { "@type": "Organization", name: "Winelingo", url: "https://winelingo.app/" },
+  hasPart: t[lang].questions.map((q) => ({
+    "@type": "Question", eduQuestionType: "Multiple choice", text: q.q,
+    suggestedAnswer: q.opts.filter((_, k) => k !== q.a).map((o) => ({ "@type": "Answer", text: o })),
+    acceptedAnswer: { "@type": "Answer", text: q.opts[q.a], answerExplanation: { "@type": "Comment", text: q.why } },
+  })),
+});
+
 // One page per test. A test with a Danish page names both addresses in its data (`urls`), so
 // quiz.js can send a Danish visitor to the Danish page and move between the two.
 const testAlt = (slug) => (daPath(slug) ? `
@@ -273,29 +302,26 @@ const testAlt = (slug) => (daPath(slug) ? `
 const testData = (t) => (daPath(t.slug) ? { ...t, urls: { en: `/tests/${t.slug}/`, da: daPath(t.slug) } } : t);
 for (const t of tests) {
   const crumbs = [["Home", "/"], ["Wine tests", "/tests/"], [t.en.title]];
+  const path = `/tests/${t.slug}/`;
+  // Exam practice titles already say what they are ("…: 50 free practice questions"). A quiz takes
+  // the longest title and description that fit (60 and 160 characters).
+  const title = t.exam ? `${t.en.title} | Winelingo`
+    : [`${t.en.title}: Free Wine Quiz with Answers | Winelingo`, `${t.en.title}: Wine Quiz with Answers | Winelingo`, `${t.en.title}: Free Wine Quiz with Answers`, `${t.en.title}: Free Wine Quiz | Winelingo`].find((x) => x.length <= 60);
+  if (!title) throw new Error(`en/${t.slug}: no title fits in 60 characters`);
+  const desc = t.exam ? `${t.en.summary} Every answer explained. Free, no sign-up.`
+    : [`${t.en.summary} Ten questions with answers and explanations. Free, no sign-up.`, `${t.en.summary} Ten questions with answers and explanations.`, `${t.en.summary} Wine quiz with answers.`, t.en.summary].find((x, i) => x.length <= 160 || i === 3);
   mkdirSync(join(ROOT, "tests", t.slug), { recursive: true });
   writeFileSync(join(ROOT, "tests", t.slug, "index.html"), page({
-    path: `/tests/${t.slug}/`, alt: testAlt(t.slug),
-    // Exam practice titles already say what they are ("…: 50 free practice questions").
-    title: t.exam ? `${t.en.title} | Winelingo` : `${t.en.title}: Free Wine Quiz | Winelingo`,
-    desc: t.exam ? `${t.en.summary} Every answer explained. Free, no sign-up.` : `${t.en.summary} Ten questions with explanations. Free, no sign-up.`,
+    path, alt: testAlt(t.slug), title, desc,
     crumbs,
     body: hero(crumbs, t.exam ? "Exam practice" : "Wine test", t.en.title, t.en.summary, true) +
-      `\n<div class="qz-wrap" id="quiz"><noscript>Turn on JavaScript to take the test.</noscript></div>`,
-    data: testData(t),
+      `\n<div class="qz-wrap" id="quiz"><noscript>Turn on JavaScript to take the test, or read the questions and answers below.</noscript></div>` +
+      answerList(t.en.questions, "en"),
+    data: testData(t), extraLd: quizLd(t, "en", path),
   }));
 }
 
-// The same tests in Danish, each on its own address. Below the quiz the page lists every question
-// with its answer folded away: the words are then in the HTML for a search engine, and it is what
-// someone looking for "vin quiz med svar" came for.
-const PM = '<span class="pm" aria-hidden="true"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>';
-const answerList = (qs) => `
-<section class="wrap"><div class="faq" id="svar">
-  <h2>Alle ${qs.length} spørgsmål med svar</h2>
-  <p style="color:var(--sec);margin:8px 0 14px">Vil du hellere læse end klikke? Svaret og forklaringen ligger under hvert spørgsmål.</p>
-  ${qs.map((q, i) => `<details><summary>${i + 1}. ${esc(q.q)}${PM}</summary><div class="a"><p><strong>Svar:</strong> ${esc(q.opts[q.a])}</p><p>${esc(q.why)}</p></div></details>`).join("\n  ")}
-</div></section>`;
+// The same tests in Danish, each on its own address.
 const daBuilt = [];
 for (const t of tests) {
   const path = daPath(t.slug);
@@ -316,8 +342,8 @@ for (const t of tests) {
     crumbs,
     body: hero(crumbs, "Vinquiz", t.da.title, t.da.summary, true) +
       `\n<div class="qz-wrap" id="quiz" data-lang="da"><noscript>Slå JavaScript til for at tage quizzen, eller læs spørgsmålene og svarene herunder.</noscript></div>` +
-      answerList(t.da.questions),
-    data: testData(t),
+      answerList(t.da.questions, "da"),
+    data: testData(t), extraLd: quizLd(t, "da", path),
   }).replace('aria-label="Breadcrumb"', 'aria-label="Brødkrumme"'));
   daBuilt.push(path);
 }

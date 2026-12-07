@@ -153,3 +153,4 @@
   .qz-opt,.qz-mode,.tx-jump a,.tx-card,.tx-exam{transition:border-color .15s,background .15s}
   .qz-opt.sel,.qz-opt.right,.qz-opt.wrong,.qz-answer,.qz-card-play[data-state="done"]>*{animation:none}
 }
+[data-qz-answers][hidden]{display:none}
