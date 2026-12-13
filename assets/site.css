@@ -669,3 +669,55 @@ p.qz-biz{display:block}
   .shelf-cta .sc-qr img{border-radius:8px; background:#fff; padding:4px; border:1px solid var(--line)}
 }
 @media (max-width:520px){ .shelf-cta{margin:4px 16px 26px; padding:18px 16px 16px; gap:12px} .shelf-cta .sc-icon{width:44px; height:44px} .shelf-cta .sc-h{font-size:20px} }
+
+/* ---------- Motion, part 2: the small movements (assets/motion.js drives the ones CSS cannot) ---------- */
+/* Press: every pill and card gives a little, as the buttons already do. */
+.tab,.filt{transition:background .2s, color .2s, border-color .2s, transform .45s var(--spring)}
+.tab:active,.filt:active,.lg-btn:active{transform:scale(.95); transition-duration:.08s}
+.hub-card:active,.path:active,.tx-card:active{transform:scale(.985); transition-duration:.08s}
+
+/* Filter marker: one burgundy pill that slides to the chosen filter (motion.js adds .has-ind and the pill). */
+.filterbar.has-ind{position:relative}
+.filt-ind{position:absolute; left:0; top:0; z-index:0; border-radius:var(--r-pill); background:var(--wine); pointer-events:none; opacity:0;
+  transition:transform .5s var(--spring), width .35s var(--ease), height .35s var(--ease), opacity .2s}
+.filterbar.has-ind .filt{position:relative; z-index:1}
+.filterbar.has-ind .filt.on{background:transparent; border-color:transparent; transition-delay:0s,.1s,0s,0s}
+
+/* Glossary tabs are separate pages: the browser carries the highlight across to the new tab. */
+@media (prefers-reduced-motion:no-preference){
+  @view-transition{navigation:auto}
+  .tab.active{view-transition-name:wl-tab}
+  ::view-transition-group(wl-tab){animation-duration:.42s; animation-timing-function:cubic-bezier(.34,1.3,.64,1)}
+}
+
+/* Answers that fold out: the plus turns back as soon as the fold starts to close. */
+details.closing>summary .pm{transform:none; background:transparent}
+
+/* Menu button: the three lines turn into a cross and back. */
+.nt-ico path{transform-box:view-box; transform-origin:12px 12px; transition:transform .45s var(--spring), opacity .18s var(--ease)}
+.nav-toggle[aria-expanded="true"] .nt-a{transform:rotate(45deg) translateY(5px)}
+.nav-toggle[aria-expanded="true"] .nt-b{transform:scaleX(.1); opacity:0}
+.nav-toggle[aria-expanded="true"] .nt-c{transform:rotate(-45deg) translateY(-5px)}
+
+@media (hover:hover) and (pointer:fine){
+  /* Search: the label shows when the pointer or the keyboard is on the button. It opens over the gap to its left, so nothing moves. */
+  .nav-search{position:relative}
+  .nav-search svg{position:relative; z-index:1}
+  .nav-search[data-label]::before{content:attr(data-label); position:absolute; top:-1px; bottom:-1px; right:-1px; display:flex; align-items:center;
+    padding:0 44px 0 14px; border:1px solid rgba(123,30,59,.25); border-radius:11px; background:var(--paper); color:var(--wine-deep);
+    font:600 14px/1 var(--font-body); white-space:nowrap; opacity:0; clip-path:inset(0 0 0 calc(100% - 42px) round 11px);
+    transition:clip-path .22s var(--ease-in), opacity .12s linear .1s}
+  .nav-search:hover::before,.nav-search:focus-visible::before{opacity:1; clip-path:inset(0 round 11px); transition:clip-path .4s var(--ease), opacity .1s linear}
+
+  /* Spotlight: a warm light under the pointer (motion.js sets --sx and --sy). */
+  .hub-card,.path,.tx-card{position:relative}
+  .hub-card::after,.path::after,.tx-card::after{content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none; opacity:0;
+    transition:opacity .4s var(--ease); background:radial-gradient(260px circle at var(--sx,50%) var(--sy,50%), rgba(201,162,74,.16), transparent 70%)}
+  .path::after{background:radial-gradient(280px circle at var(--sx,50%) var(--sy,50%), rgba(232,200,119,.14), transparent 70%)}
+  .hub-card:hover::after,.path:hover::after,.tx-card:hover::after{opacity:1}
+}
+/* The same search label on the dark header (homepage, and the top of the story pages). */
+@media (hover:hover) and (pointer:fine){
+  header.site-header.on-story .nav-search[data-label]::before,
+  body.dark-page header.site-header .nav-search[data-label]::before{background:#1B100D; color:#F6EADB; border-color:rgba(246,234,219,.32)}
+}
