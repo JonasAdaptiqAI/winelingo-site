@@ -61,6 +61,24 @@
         "Scan any label and Winelingo explains the wine in plain words, so you can tell your guests what they are drinking. Free to download on the App Store."
       ]
     },
+    "learn/light-bodied-red-wine/index.html": {
+      "lesson": "15ebad76-d973-45e1-b752-9a8290bdcc36",
+      "hook": "Reading about body is one thing; feeling it is another. This lesson teaches you to tell a light red from a full one in the glass.",
+      "before": "<h2>Light-bodied Italian red wines</h2>",
+      "band": [
+        "Is this red light or full?",
+        "Scan the label and Winelingo shows the wine’s body, tannin and acidity, then explains what you are tasting. Free to download on the App Store."
+      ]
+    },
+    "learn/medium-bodied-red-wine/index.html": {
+      "lesson": "15ebad76-d973-45e1-b752-9a8290bdcc36",
+      "hook": "Light, medium or full? This lesson teaches you to feel a red wine’s body, so the chart above starts to make sense in the glass.",
+      "before": "<h2>The medium-bodied red grapes</h2>",
+      "band": [
+        "Is this red light or full?",
+        "Scan the label and Winelingo shows the wine’s body, tannin and acidity, then explains what you are tasting. Free to download on the App Store."
+      ]
+    },
     "learn/sweet-red-wine/index.html": {
       "lesson": "8a8a87bb-5b7b-43ef-8d3c-6f14fe6a4316",
       "hook": "A fruity red and a sweet red are not the same thing. This lesson teaches you to tell dry from sweet in the glass.",
