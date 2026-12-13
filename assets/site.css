@@ -684,8 +684,8 @@ p.qz-biz{display:block}
 .filterbar.has-ind .filt.on{background:transparent; border-color:transparent; transition-delay:0s,.1s,0s,0s}
 
 /* Glossary tabs are separate pages: the browser carries the highlight across to the new tab. */
+/* Only those pages opt in (build-chrome.mjs writes the opt-in into pages that have the tab bar), so the rest of the site changes page as before. */
 @media (prefers-reduced-motion:no-preference){
-  @view-transition{navigation:auto}
   .tab.active{view-transition-name:wl-tab}
   ::view-transition-group(wl-tab){animation-duration:.42s; animation-timing-function:cubic-bezier(.34,1.3,.64,1)}
 }
