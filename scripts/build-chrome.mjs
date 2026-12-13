@@ -122,6 +122,9 @@ const SEARCH = '<script src="/assets/search.js" defer></script>';
 const READ = '<script src="/assets/read-signal.js" defer></script>';
 // Small interface motion (sliding filter marker, counting numbers, unfolding answers…), see assets/motion.js.
 const MOTION = '<script src="/assets/motion.js" defer></script>';
+// Pages with the glossary tab bar opt in to cross-page view transitions, so the tab highlight slides
+// to the new tab. It has to be in the page itself: both the page you leave and the one you land on must opt in.
+const VT = '<style data-vt>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>';
 
 function* pages(dir) {
   for (const name of readdirSync(dir)) {
@@ -141,6 +144,7 @@ for (const file of pages(ROOT)) {
   html = html.replace(/<footer class="site-footer"[\s\S]*?<\/footer>/, () => (langOf(path) === "da" ? FOOTER_DA : FOOTER));
   if (html.includes('class="site-header"') && !html.includes(SEARCH)) html = html.replace("</body>", `${SEARCH}\n</body>`);
   if (html.includes('class="site-header"') && !html.includes(READ)) html = html.replace("</body>", `${READ}\n</body>`);
+  if (html.includes('class="tabbar') && !html.includes(VT)) html = html.replace("</head>", `${VT}\n</head>`);
   if (html.includes('class="site-header"') && !html.includes(MOTION)) html = html.replace("</body>", `${MOTION}\n</body>`);
   // Search: a page's own title should beat pages that only mention the word.
   html = html.replace(/<h1(?![^>]*data-pagefind-weight)(?=[\s>])/, '<h1 data-pagefind-weight="10"');
