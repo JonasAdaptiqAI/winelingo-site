@@ -22,7 +22,7 @@ const NAV = {
 };
 const BIZ = { en: ["/business/", "For restaurants"], da: ["/da/restauranter/", "Til restauranter"] };
 const SEARCH_ICON = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.5 4.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
-const MENU_ICON = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
+const MENU_ICON = '<svg class="nt-ico" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path class="nt-a" d="M4 7h16"/><path class="nt-b" d="M4 12h16"/><path class="nt-c" d="M4 17h16"/></svg>';
 
 // The section a page belongs to, for aria-current: /tests/ for /tests/serving-wine/ too.
 const sectionOf = (path) => {
@@ -47,8 +47,8 @@ function header(path) {
     ? `<a class="nav-lang" href="/${twin}" hreflang="en" lang="en">English</a>`
     : `<a class="nav-lang" href="/${twin}" hreflang="da" lang="da">Dansk</a>`;
   const T = L === "da"
-    ? { home: "Winelingo forside", search: "Søg på Winelingo", searchT: "Søg (/)", badge: "Hent Winelingo i App Store", menu: "Åbn menu", nav: "Hovedmenu" }
-    : { home: "Winelingo home", search: "Search Winelingo", searchT: "Search (/)", badge: "Download Winelingo on the App Store", menu: "Open menu", nav: "Primary" };
+    ? { home: "Winelingo forside", search: "Søg på Winelingo", searchT: "Søg (/)", searchL: "Søg", badge: "Hent Winelingo i App Store", menu: "Åbn menu", nav: "Hovedmenu" }
+    : { home: "Winelingo home", search: "Search Winelingo", searchT: "Search (/)", searchL: "Search", badge: "Download Winelingo on the App Store", menu: "Open menu", nav: "Primary" };
   return `<header class="site-header" id="site-header" data-pagefind-ignore="all">
   <div class="wrap nav">
     <a class="brand" href="${L === "da" ? "/da/" : "/"}" aria-label="${T.home}"><img src="/assets/logo.png" alt="" width="34" height="34"> Winelingo</a>
@@ -56,7 +56,7 @@ function header(path) {
 ${NAV[L].map(([h, t]) => `      <a href="${h}"${cur(h, here)}>${t}</a>`).join("\n")}
       <a class="nav-biz" href="${BIZ[L][0]}"${cur(BIZ[L][0], here)}>${BIZ[L][1]}</a>${lang ? "\n      " + lang : ""}
     </nav>
-    <div class="nav-cta"><button class="nav-search" type="button" aria-label="${T.search}" title="${T.searchT}" data-search-open>${SEARCH_ICON}</button><a class="badge-link nav-badge" href="https://apps.apple.com/app/id6785896824"><img src="/assets/appstore-badge.svg" alt="${T.badge}" width="120" height="40"></a><button class="nav-toggle" aria-label="${T.menu}" aria-expanded="false" aria-controls="navmenu">${MENU_ICON}</button></div>
+    <div class="nav-cta"><button class="nav-search" type="button" aria-label="${T.search}" title="${T.searchT}" data-label="${T.searchL}" data-search-open>${SEARCH_ICON}</button><a class="badge-link nav-badge" href="https://apps.apple.com/app/id6785896824"><img src="/assets/appstore-badge.svg" alt="${T.badge}" width="120" height="40"></a><button class="nav-toggle" aria-label="${T.menu}" aria-expanded="false" aria-controls="navmenu">${MENU_ICON}</button></div>
   </div>
 </header>`;
 }
@@ -120,6 +120,8 @@ const FOOTER_DA = `<footer class="site-footer" data-pagefind-ignore="all">
 const SEARCH = '<script src="/assets/search.js" defer></script>';
 // Reading measurement (scroll depth and time in view), see assets/read-signal.js.
 const READ = '<script src="/assets/read-signal.js" defer></script>';
+// Small interface motion (sliding filter marker, counting numbers, unfolding answers…), see assets/motion.js.
+const MOTION = '<script src="/assets/motion.js" defer></script>';
 
 function* pages(dir) {
   for (const name of readdirSync(dir)) {
@@ -139,6 +141,7 @@ for (const file of pages(ROOT)) {
   html = html.replace(/<footer class="site-footer"[\s\S]*?<\/footer>/, () => (langOf(path) === "da" ? FOOTER_DA : FOOTER));
   if (html.includes('class="site-header"') && !html.includes(SEARCH)) html = html.replace("</body>", `${SEARCH}\n</body>`);
   if (html.includes('class="site-header"') && !html.includes(READ)) html = html.replace("</body>", `${READ}\n</body>`);
+  if (html.includes('class="site-header"') && !html.includes(MOTION)) html = html.replace("</body>", `${MOTION}\n</body>`);
   // Search: a page's own title should beat pages that only mention the word.
   html = html.replace(/<h1(?![^>]*data-pagefind-weight)(?=[\s>])/, '<h1 data-pagefind-weight="10"');
   // The App Store band repeats on hundreds of pages; keep it out of the search index.
