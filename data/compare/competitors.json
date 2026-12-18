@@ -827,8 +827,8 @@
     "iPhone"
    ],
    "price": {
-    "free_tier": "The listing's 'What is free' list: 'Wine 101 and Bubbles 101, start to finish', 'Lesson 1 of every other course' and 'One guided tasting each month'.",
-    "paid": "Sommy Premium is listed at $8.99 and $49.99 (the listing says 'monthly or annual' but does not label which price is which). Course packs are sold separately from $12.99 to $29.99, for example 'California Wines' at $19.99 and 'Italy pack' at $29.99.",
+    "free_tier": "The listing's free list (version 1.1.1): 'Every Bubbles 101 lesson', 'The first lessons of Wine 101' and 'Lesson 1 of every other course'.",
+    "paid": "Sommy Premium is listed at $8.99 and $59.99 (the listing says 'monthly or annual' but does not label which price is which). Course packs are sold separately from $12.99 to $29.99.",
     "source": "https://apps.apple.com/us/app/id6761226260"
    },
    "features": {
@@ -852,14 +852,14 @@
    "scale": "The App Store description states '50+ short stops in six stages' per path and names about 15 courses; the website says 'Each course has 8 to 15 bite-sized lessons'. No user numbers are published. First released 21 August 2026; 3 ratings on the US App Store.",
    "app_store": {
     "url": "https://apps.apple.com/us/app/id6761226260",
-    "rating": 5.0,
+    "rating": 5,
     "ratings_count": 3,
     "last_updated": "2026-11-10",
     "version": "1.1.0"
    },
    "limits_or_tradeoffs": [
     "The App Store marks it 'Only for iPhone'; the website says Android is not released yet and offers a waitlist (source: https://sommy.wine).",
-    "Only Wine 101 and Bubbles 101 are free in full; every other course opens with one free lesson (source: https://apps.apple.com/us/app/id6761226260).",
+    "Only Bubbles 101 is free in full; Wine 101 opens with its first lessons free and every other course with one free lesson (source: https://apps.apple.com/us/app/id6761226260).",
     "Besides the subscription, some courses are sold as separate purchases of $12.99 to $29.99 (source: https://apps.apple.com/us/app/id6761226260).",
     "The exam path is described as 'Exam prep: Level 2' and the listing does not name an exam body such as WSET (source: https://apps.apple.com/us/app/id6761226260).",
     "The app is new: first released 21 August 2026, with 3 ratings on the US App Store on the checked date (source: https://itunes.apple.com/search?term=sommy+wine&country=us&entity=software&limit=15)."
@@ -878,8 +878,8 @@
    ],
    "short": {
     "best": "Short daily lessons on a chosen path, on iPhone",
-    "free": "Wine 101 and Bubbles 101, plus lesson 1 of other courses",
-    "paid": "Premium listed at $8.99 and $49.99; course packs from $12.99",
+    "free": "Bubbles 101, the first lessons of Wine 101, lesson 1 of other courses",
+    "paid": "Premium listed at $8.99 and $59.99; course packs from $12.99",
     "notes": {
      "label_scan": "Starts a guided tasting; one a month is free",
      "structured_lessons_or_course": "50+ short stops per path",
@@ -888,7 +888,7 @@
    },
    "lesson_count": "'Each path has 50+ short stops in six stages' (App Store); no total stated",
    "exam_prep": "A 'Level 2 wine exam' path with stages in exam order; no exam body is named and no mock exam is described",
-   "checked": "2026-11-16"
+   "checked": "2026-12-18"
   },
   {
    "id": "vinyo",
@@ -928,7 +928,7 @@
    "scale": "No lesson, user or wine counts are published. US App Store: 12 ratings; Google Play: 100+ downloads and no rating shown. First released on the App Store 16 June 2024.",
    "app_store": {
     "url": "https://apps.apple.com/us/app/id6504428243",
-    "rating": 5.0,
+    "rating": 5,
     "ratings_count": 12,
     "last_updated": "2026-09-12",
     "version": "1.1.7"
@@ -1071,7 +1071,7 @@
    "scale": "The App Store description states 'Explore 250+ Wine Regions'; the website states 250+ grape varieties and 7 learning tracks. The listing says 'Trusted by thousands of wine enthusiasts, sommeliers, and hospitality professionals'; the US App Store shows 1 rating. First released 5 March 2025.",
    "app_store": {
     "url": "https://apps.apple.com/us/app/id6742377394",
-    "rating": 3.0,
+    "rating": 3,
     "ratings_count": 1,
     "last_updated": "2025-04-15",
     "version": "1.1"
@@ -1292,7 +1292,7 @@
    "scale": "The website lists 9 available courses totalling 60 lessons (sum of the per-course counts) and 5 upcoming courses. Learning content in English, Spanish, French, Italian, Portuguese and German. No user numbers are published. US App Store: 1 rating; Google Play: 1K+ downloads, no rating shown. First released on the App Store 11 September 2025.",
    "app_store": {
     "url": "https://apps.apple.com/us/app/id6743863754",
-    "rating": 5.0,
+    "rating": 5,
     "ratings_count": 1,
     "last_updated": "2026-10-03",
     "version": "2.0.0"
@@ -1474,6 +1474,866 @@
    "lesson_count": "No lessons; 'over 4,700 questions'",
    "exam_prep": "Flashcard questions aimed at 'WSET & sommelier exams'; no level is named and no mock exam is described",
    "checked": "2026-11-16"
+  },
+  {
+   "id": "tomo",
+   "name": "Tomo: Level Up Your Knowledge",
+   "maker": "Mohannad Mohamed Ali (App Store seller; 'Mohannad Ali' on Google Play); website heytomo.app",
+   "what_it_is": "A general learning app, not a wine app: 'Tomo uses AI to build a structured course on anything you type'. Courses are played like a game with 'short daily lessons, quick quizzes, XP, streaks and leagues'. Wine is one topic among many; its wine page lists '20+ free wine courses' in the public catalogue.",
+   "best_for": "People who want short, game-style daily lessons on many topics, wine included, and like to generate their own course on a topic.",
+   "platforms": [
+    "iPhone",
+    "Android"
+   ],
+   "price": {
+    "free_tier": "'A free plan that doesn't expire. No credit card, no trial clock.' (App Store listing). The wine page says 'Free forever · No credit card'.",
+    "paid": "US App Store in-app purchases: Tomo Pro $9.99 a month or $59.99 a year; Tomo Max $19.99 a month or $119.99 a year; 'Sparks' packs at $9.99 (50), $14.99 (120) and $29.99 (300); 'Vault Key' $4.99. The website gives no Pro price ('A paid plan exists if you want more').",
+    "source": "https://apps.apple.com/us/app/id6760721273"
+   },
+   "features": {
+    "label_scan": false,
+    "wine_list_scan": false,
+    "ratings_reviews": false,
+    "buy_wine_in_app": false,
+    "cellar_tracking": false,
+    "structured_lessons_or_course": true,
+    "quizzes_or_games": true,
+    "tasting_journal": false,
+    "food_pairing": false
+   },
+   "feature_notes": {
+    "structured_lessons_or_course": "AI-built courses on any topic: 'Tomo's AI builds a full course in 2-3 minutes'. The wine page lists wine courses such as 'Mastering French Wine' (170 levels), 'Beyond the Label: Mastering Wine' (54 levels) and 'How to Taste Wine' (12 levels).",
+    "quizzes_or_games": "'Play it like a game: short daily lessons, quick quizzes, XP, streaks and leagues.'",
+    "food_pairing": "Pairing appears only as course content (e.g. 'Wine Essentials: Flavors and Pairings', 25 levels); no pairing tool is described."
+   },
+   "scale": "Wine page: '20+ free wine courses'. US App Store: 4.7 from 42 ratings, first released 18 May 2026. Google Play: 4.4 from 41 reviews, 1K+ downloads. English only on the App Store. The App Store description does not mention wine.",
+   "app_store": {
+    "url": "https://apps.apple.com/us/app/id6760721273",
+    "rating": 4.7,
+    "ratings_count": 42,
+    "last_updated": "2026-12-16",
+    "version": "1.3.14"
+   },
+   "limits_or_tradeoffs": [
+    "It is a general learning app; wine is one of many topics and the App Store description does not mention wine (source: https://itunes.apple.com/lookup?id=6760721273&country=us).",
+    "Courses are built by AI: 'Tomo uses AI to build a structured course on anything you type'; the site does not say who wrote or checked the wine courses (source: https://heytomo.app/vs/duolingo).",
+    "Deeper courses need a paid tier: 'Optional Tomo PRO and MAX for deeper courses and more' (source: https://itunes.apple.com/lookup?id=6760721273&country=us).",
+    "No label scanning, wine journal or pairing tool is described (source: https://heytomo.app/duolingo-for/wine)."
+   ],
+   "sources": [
+    "https://heytomo.app/duolingo-for/wine",
+    "https://heytomo.app/vs/duolingo",
+    "https://heytomo.app/learn/food-drink",
+    "https://itunes.apple.com/lookup?id=6760721273&country=us",
+    "https://apps.apple.com/us/app/id6760721273",
+    "https://play.google.com/store/apps/details?id=app.heytomo.mobile&hl=en_US&gl=US"
+   ],
+   "unverified": [
+    "Which wine courses (or how many levels of each) are free and which need Pro; the catalogue does not label courses as free or Pro.",
+    "Whether the catalogue wine courses were written or reviewed by people, or generated by AI.",
+    "Level counts differ between pages: 'The Architecture of Wine' shows 9 levels on the wine page and 21 levels on the Food & Drink catalogue page.",
+    "The website states '4.7 on the App Store and Google Play'; Google Play showed 4.4 (41 reviews) on the checked date.",
+    "What 'Sparks' and the 'Vault Key' purchase unlock (third-party sites describe Sparks as a currency for building more courses)."
+   ],
+   "short": {
+    "best": "Game-style AI courses on any topic, wine among them",
+    "free": "Free plan that does not expire; 20+ wine courses listed",
+    "paid": "Pro $9.99/month or $59.99/year; Max $19.99/month or $119.99/year",
+    "notes": {
+     "structured_lessons_or_course": "AI-built courses; wine is one topic of many",
+     "quizzes_or_games": "Quizzes, XP, streaks, leagues"
+    }
+   },
+   "lesson_count": null,
+   "exam_prep": "No formal exam prep is described; the catalogue lists a course titled 'Court of Master Sommeliers Prep' (24 levels), with no stated link to the Court.",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "truffle-wine",
+   "name": "truffle.wine",
+   "maker": "Not stated on the website.",
+   "what_it_is": "A landing page for a wine-learning product pitched as 'The Duolingo for wine': 'tiny daily lessons and playful challenges' on grapes, regions, pairing and tasting notes, with a boar guide called The Vinophile. Visitors can 'Reserve early access'.",
+   "best_for": "Not yet available to use; the page collects early-access interest.",
+   "platforms": [],
+   "price": {
+    "free_tier": "Not stated.",
+    "paid": "Not stated.",
+    "source": "https://truffle.wine"
+   },
+   "features": {
+    "label_scan": false,
+    "wine_list_scan": false,
+    "ratings_reviews": false,
+    "buy_wine_in_app": false,
+    "cellar_tracking": false,
+    "structured_lessons_or_course": true,
+    "quizzes_or_games": true,
+    "tasting_journal": false,
+    "food_pairing": false
+   },
+   "feature_notes": {
+    "structured_lessons_or_course": "Planned: 'Short, memorable lessons teach grapes, regions, aroma families, and pairings'; '5 min daily lessons'; '120+ grapes and regions'.",
+    "quizzes_or_games": "Planned: 'tasting prompts, memory drills, and repeatable exercises' and 'playful challenges'.",
+    "food_pairing": "Pairing appears only as lesson content (the sample lesson lists a 'Common pairing')."
+   },
+   "scale": "Pre-launch. The page states '5 min daily lessons' and '120+ grapes and regions'. No app listing was found on the US App Store.",
+   "app_store": {
+    "url": null,
+    "rating": null,
+    "ratings_count": null,
+    "last_updated": null,
+    "version": null
+   },
+   "limits_or_tradeoffs": [
+    "Not released: the page offers 'Reserve early access' and says updates 'live here for now' on Instagram (source: https://truffle.wine).",
+    "No platform, price or maker is stated (source: https://truffle.wine)."
+   ],
+   "sources": [
+    "https://truffle.wine",
+    "https://itunes.apple.com/search?term=truffle+wine&entity=software&country=us&limit=10"
+   ],
+   "unverified": [
+    "Whether an app exists on any platform; no App Store listing was found and no store links are on the site.",
+    "Who makes it, when it will launch, and what it will cost."
+   ],
+   "short": {
+    "best": "Not launched; early-access sign-up only",
+    "free": "Not stated",
+    "paid": "Not stated",
+    "notes": {
+     "structured_lessons_or_course": "Planned 5-minute daily lessons"
+    }
+   },
+   "lesson_count": null,
+   "exam_prep": null,
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "winology",
+   "name": "Quiz Culture Vin - Winology",
+   "maker": "Colin Lazarini (App Store seller); developer shown as 'Winology' on Google Play",
+   "what_it_is": "A free wine quiz app: 'Winology is the wine quiz that turns your revision into a game.' Questions cover tasting, grape varieties, winemaking, appellations, regions and food and wine pairing, across '13 levels to unlock, with badges to earn', named after bottle sizes 'From Piccolo to Melchior'.",
+   "best_for": "French-speaking wine lovers and WSET Level 1-3 students who want a large, free multiple-choice question bank.",
+   "platforms": [
+    "Android",
+    "iPhone (French App Store)"
+   ],
+   "price": {
+    "free_tier": "All of it. Google Play: 'Free quiz: no hidden subscription' and 'No intrusive ads'. French App Store: '100% gratuit = pas d'abonnement caché'.",
+    "paid": "None described; the App Store lists the app as free and no in-app purchases are mentioned.",
+    "source": "https://play.google.com/store/apps/details?id=com.winology.app&hl=en_US&gl=US"
+   },
+   "features": {
+    "label_scan": false,
+    "wine_list_scan": false,
+    "ratings_reviews": false,
+    "buy_wine_in_app": false,
+    "cellar_tracking": false,
+    "structured_lessons_or_course": false,
+    "quizzes_or_games": true,
+    "tasting_journal": false,
+    "food_pairing": false
+   },
+   "feature_notes": {
+    "quizzes_or_games": "'thousands of interactive questions'; 'Solo quizzes, quick quizzes, daily quizzes'; '13 LEVELS FROM PICCOLO TO MELCHIOR'; 'Challenge your friends, share your scores'.",
+    "structured_lessons_or_course": "Quiz only; the listing calls each quiz 'an educational game' but describes no lessons.",
+    "food_pairing": "Food and wine pairing is a quiz theme, not a pairing tool."
+   },
+   "scale": "Google Play: '5,000+ questions', 5K+ downloads, no rating shown. French App Store: '+4 000 questions', 4.9 from 465 ratings, first released 20 December 2023. The listing claims '+25,000 WINE LOVERS'. The App Store figures are from the French storefront; the app was not found on the US App Store.",
+   "app_store": {
+    "url": "https://apps.apple.com/fr/app/id6474510495",
+    "rating": 4.9,
+    "ratings_count": 465,
+    "last_updated": "2026-12-10",
+    "version": "1.12.0"
+   },
+   "limits_or_tradeoffs": [
+    "Not available on the US App Store; the iPhone version is listed in the French store, in French only (source: https://itunes.apple.com/lookup?id=6474510495&country=fr).",
+    "A quiz bank, not a course: no lessons are described (source: https://play.google.com/store/apps/details?id=com.winology.app&hl=en_US&gl=US).",
+    "Levels unlock in order: '13 levels to unlock' (source: https://play.google.com/store/apps/details?id=com.winology.app&hl=en_US&gl=US)."
+   ],
+   "sources": [
+    "https://play.google.com/store/apps/details?id=com.winology.app&hl=en_US&gl=US",
+    "https://itunes.apple.com/lookup?id=6474510495&country=fr",
+    "https://itunes.apple.com/lookup?id=6474510495&country=us"
+   ],
+   "unverified": [
+    "The exact question count: Google Play says '5,000+ questions' while the French App Store says '+4 000 questions'.",
+    "Which languages the app itself supports; the App Store lists French only, and the English Google Play text may be a translation.",
+    "Whether the app shows any ads ('No intrusive ads' does not say none)."
+   ],
+   "short": {
+    "best": "Free French wine quiz bank with 13 levels",
+    "free": "Everything; no subscription",
+    "paid": "None",
+    "notes": {
+     "quizzes_or_games": "4,000-5,000+ questions, 13 levels",
+     "structured_lessons_or_course": "Quiz only, no lessons"
+    }
+   },
+   "lesson_count": null,
+   "exam_prep": "WSET Levels 1-3: 'Our quizzes cover WSET levels 1, 2, and 3' (Google Play); question practice only, no mock exams described.",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "vinonia",
+   "name": "VINONIA. BECOME A WINE EXPERT.",
+   "maker": "praxiskom GmbH",
+   "what_it_is": "A wine quiz and reference app: 'The pedagogical quiz on 4 levels — novice, enthusiast, connoisseur, expert — is at the heart of the VINONIA experience', plus profiles of 200+ grape varieties, 500+ appellations with interactive maps, aromas, 100 iconic wines, winemaker videos and a label scanner that suggests food pairings.",
+   "best_for": "WSET students and enthusiasts who want a levelled quiz backed by a grape, aroma and appellation database with maps.",
+   "platforms": [
+    "iPhone",
+    "Android",
+    "Web"
+   ],
+   "price": {
+    "free_tier": "Website: Beginner level (90 questions) and Enthusiast level (230 questions), each bonus quiz once, '3 scans in total', winemaker video trailers. 'The quiz and the scanner require a free account.'",
+    "paid": "VINONIA Premium, 'a monthly or annual subscription that you can cancel at any time'. US App Store: $5.99 a month or $59.99 a year. The website says 'You will find the current prices in the app.'",
+    "source": "https://www.vinonia.app/en/free-vs-premium/"
+   },
+   "features": {
+    "label_scan": true,
+    "wine_list_scan": false,
+    "ratings_reviews": false,
+    "buy_wine_in_app": false,
+    "cellar_tracking": false,
+    "structured_lessons_or_course": false,
+    "quizzes_or_games": true,
+    "tasting_journal": false,
+    "food_pairing": true
+   },
+   "feature_notes": {
+    "label_scan": "'Scan a label: Wine information and food pairing suggestions tailored to your dishes'; free '3 scans in total', Premium '100 scans per month'.",
+    "food_pairing": "Through the scanner: 'the scanner suggests personalised pairings tailored to your tastes and your cooking level'.",
+    "quizzes_or_games": "Four levels 'aligned with the WSET programme'; bonus quizzes on '100 iconic wines', '30 emblematic french wines' and '25 prestige Champagne cuvées'; partner quizzes where you can win bottles.",
+    "structured_lessons_or_course": "No lessons or course are described; learning is through the quiz and reference sections (grapes, appellations, regions, aromas, glossary).",
+    "tasting_journal": "'My scanned wines' keeps a list of scanned wines; no tasting notes journal is described."
+   },
+   "scale": "Website: Premium has 230+ Beginner, 580+ Enthusiast, 1,090+ Connoisseur and 300+ Expert questions; 'More than 200 grape profiles', 'Over 500 appellations worldwide with detailed maps', 'More than 150 aromas', '20 wine countries'. Five languages: 'English, French, German, Spanish, Italian'. US App Store: no ratings yet; first released 23 April 2025. Google Play: 100+ downloads, updated 17 October 2026.",
+   "app_store": {
+    "url": "https://apps.apple.com/us/app/id6738843054",
+    "rating": null,
+    "ratings_count": 0,
+    "last_updated": "2026-12-15",
+    "version": "2.0.6"
+   },
+   "limits_or_tradeoffs": [
+    "The Connoisseur and Expert quiz levels need Premium (source: https://www.vinonia.app/en/free-vs-premium/).",
+    "The free plan includes 3 label scans in total (source: https://www.vinonia.app/en/free-vs-premium/).",
+    "The grape, appellation, region and aroma sections are marked 'Not included' in the free plan on the home page table (source: https://www.vinonia.app/en/).",
+    "It is a quiz and reference app; no lessons are described (source: https://play.google.com/store/apps/details?id=com.praxiskom.vinonia&hl=en_US&gl=US).",
+    "No ratings on the US App Store on the checked date (source: https://itunes.apple.com/lookup?id=6738843054&country=us)."
+   ],
+   "sources": [
+    "https://itunes.apple.com/lookup?id=6738843054&country=us",
+    "https://apps.apple.com/us/app/id6738843054",
+    "https://play.google.com/store/apps/details?id=com.praxiskom.vinonia&hl=en_US&gl=US",
+    "https://www.vinonia.app/en/",
+    "https://www.vinonia.app/en/free-vs-premium/"
+   ],
+   "unverified": [
+    "Whether a free trial is offered; a search result quoted the German App Store as offering 15 days free, but the US listing and website do not mention a trial.",
+    "Grape counts differ: the website intro says 'more than 550 grape varieties', other parts of the site and the store listings say 'more than 200'.",
+    "Whether the WSET alignment is endorsed by WSET; the listing says only 'Designed in line with the WSET programmes'."
+   ],
+   "short": {
+    "best": "WSET-aligned 4-level quiz with grape and appellation maps",
+    "free": "Beginner and Enthusiast quiz levels; 3 label scans",
+    "paid": "$5.99/month or $59.99/year (US App Store)",
+    "notes": {
+     "label_scan": "3 free scans; 100/month with Premium",
+     "food_pairing": "Pairings from the label scanner",
+     "structured_lessons_or_course": "Quiz and reference, no lessons"
+    }
+   },
+   "lesson_count": null,
+   "exam_prep": "WSET: four quiz levels 'aligned with the WSET programme'; about 2,200 questions with Premium (website figures); a downloadable certificate per completed level.",
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "landed-wine-quiz",
+   "name": "Landed Wine Quiz",
+   "maker": "Hugh Gilmore (App Store seller), who also makes Landed (wine and spirits pricing) and Landed Wine Atlas",
+   "what_it_is": "'a daily wine quiz in three steps: wine basics, the great regions, and their vineyards'. 'Each day has three quizzes of ten questions', and place questions are answered by tapping a map: 'Tap the place on the map.' Everyone gets the same questions each day.",
+   "best_for": "People who want a short daily wine quiz built around maps of classic regions and their vineyards.",
+   "platforms": [
+    "iPhone",
+    "iPad",
+    "Mac (Apple silicon)",
+    "Apple Vision"
+   ],
+   "price": {
+    "free_tier": "'Landed Wine Quiz is free with ads.'",
+    "paid": "'A one-time No Ads purchase removes them': $4.99 on the US App Store. No subscription.",
+    "source": "https://landedwineapp.com/quiz/"
+   },
+   "features": {
+    "label_scan": false,
+    "wine_list_scan": false,
+    "ratings_reviews": false,
+    "buy_wine_in_app": false,
+    "cellar_tracking": false,
+    "structured_lessons_or_course": false,
+    "quizzes_or_games": true,
+    "tasting_journal": false,
+    "food_pairing": false
+   },
+   "feature_notes": {
+    "quizzes_or_games": "Three levels: 'Beginner is wine basics: grapes, styles, labels, and serving. Intermediate covers eight regions, from Burgundy and Bordeaux to Napa. Advanced is their vineyards.' Streaks ('A perfect score earns a streak freeze') and a shareable score card.",
+    "structured_lessons_or_course": "Quiz only. The website's sample question shows a short explanation after the answer, but no lessons are described."
+   },
+   "scale": "Eight regions: 'Burgundy, Piedmont, Bordeaux, Champagne, Rhône, Tuscany, Napa, and Sonoma.' Three quizzes of ten questions a day. Website: 'The maps and facts come from Landed Wine Atlas and are checked against the official appellation registers.' First released 7 December 2026; 1 rating on the US App Store. English only.",
+   "app_store": {
+    "url": "https://apps.apple.com/us/app/id6843825869",
+    "rating": 5,
+    "ratings_count": 1,
+    "last_updated": "2026-12-13",
+    "version": "1.2"
+   },
+   "limits_or_tradeoffs": [
+    "Free with ads; removing them is a one-time $4.99 purchase (source: https://apps.apple.com/us/app/id6843825869).",
+    "Apple devices only; no Android version is mentioned (source: https://landedwineapp.com/quiz/).",
+    "Region questions cover eight regions (source: https://itunes.apple.com/lookup?id=6843825869&country=us).",
+    "Very new: first released 7 December 2026, with 1 rating on the checked date (source: https://itunes.apple.com/lookup?id=6843825869&country=us)."
+   ],
+   "sources": [
+    "https://itunes.apple.com/lookup?id=6843825869&country=us",
+    "https://apps.apple.com/us/app/id6843825869",
+    "https://landedwineapp.com/quiz/"
+   ],
+   "unverified": [
+    "Whether every question comes with an explanation (the website sample shows one)."
+   ],
+   "short": {
+    "best": "Daily map-based wine quiz, three levels",
+    "free": "Everything, with ads",
+    "paid": "No Ads $4.99 one-time",
+    "notes": {
+     "quizzes_or_games": "3 quizzes of 10 questions a day; 8 regions on maps"
+    }
+   },
+   "lesson_count": null,
+   "exam_prep": null,
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "vyncircl",
+   "name": "vyncircl",
+   "maker": "DRZ Labs GmbH, Germany ('Founded by wine enthusiasts and software builders at DRZ Labs GmbH in Germany')",
+   "what_it_is": "'The wine tasting app for blind tastings with friends. Guess the grape, region & vintage — get scored, reveal & crown the wine of the night.' A host scans a bottle so it becomes a 'Mystery Wine', players rate aromas and guess grape, country and vintage, then the answer is revealed.",
+   "best_for": "Groups of friends, clubs or colleagues running blind tastings who want scoring and leaderboards.",
+   "platforms": [
+    "Web"
+   ],
+   "price": {
+    "free_tier": "'vyncircl is currently free to use'; the home page says 'Free to use. Set up your first tasting in under 2 minutes.'",
+    "paid": "None at present; the pricing page says core features 'do not require a paid subscription or one-time purchase at this time' and that paid features may come later.",
+    "source": "https://vyncircl.app/pricing"
+   },
+   "features": {
+    "label_scan": true,
+    "wine_list_scan": false,
+    "ratings_reviews": false,
+    "buy_wine_in_app": false,
+    "cellar_tracking": false,
+    "structured_lessons_or_course": false,
+    "quizzes_or_games": true,
+    "tasting_journal": true,
+    "food_pairing": true
+   },
+   "feature_notes": {
+    "label_scan": "'AI Sommelier: Scan any label for instant wine insights, tasting notes, food pairings & smart wine recommendations.' Scanning is also how a bottle is added to a round.",
+    "quizzes_or_games": "Blind tasting rounds in 'Private Circles'; 'Leaderboards & Tiers' ('Climb from Grape Newbie to Sommelier Elite'); a 'Wine vs wine' mode: 'two glasses, one question'.",
+    "tasting_journal": "The changelog mentions a tasting journal; players 'Rate aromas, flavors' in each round.",
+    "food_pairing": "Through the AI Sommelier label scan.",
+    "buy_wine_in_app": "The changelog mentions affiliate wine recommendations on the reveal page; no in-app purchase of wine is described."
+   },
+   "scale": "No user numbers could be read. The changelog entries are all dated June 2026. No App Store or Google Play listing was found; it appears to run in the browser.",
+   "app_store": {
+    "url": null,
+    "rating": null,
+    "ratings_count": null,
+    "last_updated": null,
+    "version": null
+   },
+   "limits_or_tradeoffs": [
+    "Built for group tastings: you need bottles and other players for the main mode (source: https://vyncircl.app/).",
+    "No App Store or Google Play app was found; the site names no native apps (source: https://vyncircl.app/about).",
+    "Paid features may be added later (source: https://vyncircl.app/pricing).",
+    "The site asks visitors to confirm they are of legal drinking age (source: https://vyncircl.app/)."
+   ],
+   "sources": [
+    "https://vyncircl.app/",
+    "https://vyncircl.app/pricing",
+    "https://vyncircl.app/about",
+    "https://vyncircl.app/changelog",
+    "https://play.google.com/store/search?q=vyncircl&c=apps&hl=en_US&gl=US"
+   ],
+   "unverified": [
+    "When it launched and how many people use it (the community counters on the home page did not show numbers).",
+    "Whether it can be installed as an app (PWA); no platform is named on the site.",
+    "The pages behind the age gate were not opened, since entering means accepting the terms of service."
+   ],
+   "short": {
+    "best": "Blind tastings with friends, scored with leaderboards",
+    "free": "Free to use for now",
+    "paid": "None yet",
+    "notes": {
+     "label_scan": "AI label scan with notes and pairings",
+     "quizzes_or_games": "Blind-tasting game, leaderboards, tiers",
+     "tasting_journal": "Tasting journal mentioned in changelog"
+    }
+   },
+   "lesson_count": null,
+   "exam_prep": null,
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "swirl",
+   "name": "Swirl: Wine Label Scanner",
+   "maker": "Swirl AB, Stockholm, Sweden (App Store seller; Google Play developer name 'Swirl your wines')",
+   "what_it_is": "A wine label scanner and personal wine matcher. You scan or search a bottle, see its grapes, region, vintage, producer and style, and get a personal match score built from a short taste questionnaire and the wines you rate. It also has a private tasting journal, a wine library, a Learn tab with articles and quizzes, and a shop of wines from partner merchants.",
+   "best_for": "People who want to know, in the shop, whether a bottle suits their own taste, without crowd ratings.",
+   "platforms": [
+    "iPhone",
+    "iPad",
+    "Android"
+   ],
+   "price": {
+    "free_tier": "Free to download. The listing says 'Pro features may require additional subscription' and '1 year of Swirl Pro is free in the app, claim now before is over.' The website says new users 'currently get their first year free by claiming it in the app.'",
+    "paid": "Swirl Pro. The US App Store lists 'Swirl Pro Monthly' $5.99, 'Swirl Pro Annual' $49.99 and 'Premium access to Swirl' $39.99. The website says full access 'runs on an annual subscription of roughly 30 to 40 euros a year, depending on your region.'",
+    "source": "https://apps.apple.com/us/app/swirl-wine-label-scanner/id6670340798"
+   },
+   "features": {
+    "label_scan": true,
+    "wine_list_scan": false,
+    "ratings_reviews": false,
+    "buy_wine_in_app": true,
+    "cellar_tracking": true,
+    "structured_lessons_or_course": false,
+    "quizzes_or_games": true,
+    "tasting_journal": true,
+    "food_pairing": true
+   },
+   "feature_notes": {
+    "label_scan": "'Snap a photo of a wine label, or search by name'; 'Instantly see grape varieties, region, vintage, and producer'.",
+    "ratings_reviews": "Ratings are private by design: 'Your ratings and tasting notes stay private. There is no public scoreboard.' A personal match score replaces crowd ratings.",
+    "buy_wine_in_app": "'Explore over 1,000 wines from selected wine shops across 22 countries' and 'Purchase directly from the partner wine shops'.",
+    "cellar_tracking": "Described on the website: 'See the bottles you have at home and the ones you have already opened, all in one place.' The App Store description does not describe a cellar.",
+    "structured_lessons_or_course": "A Learn tab with 'bite-sized articles' and quizzes 'across 3 levels: Lover, Enthusiast, and Expert' (version 2.0.9 notes, 21 Oct 2025). No course or lesson sequence is described.",
+    "quizzes_or_games": "Quizzes in the Learn tab, per the App Store version history (2.0.9 and later); the current description does not mention them.",
+    "tasting_journal": "'Build a wine journal that is yours, not a feed of strangers' reviews'.",
+    "food_pairing": "'Get food pairing suggestions' per scanned wine."
+   },
+   "scan_explains": "Per the listing, a scan lets you 'Instantly see grape varieties, region, vintage, and producer' and 'Understand sweetness, acidity, body, tannins, and winemaking techniques', with food pairing suggestions and a personal match score; context comes 'from producer technical sheets, not public reviews'. No crowd rating or price is described.",
+   "scale": "The website states '4,210,000+ wines in the catalogue' and the shop lists over 1,000 wines from partner shops in 22 countries. First released on the US App Store 2 October 2024; 8 ratings there. Google Play shows 1K+ downloads. English only.",
+   "app_store": {
+    "url": "https://apps.apple.com/us/app/swirl-wine-label-scanner/id6670340798",
+    "rating": 5,
+    "ratings_count": 8,
+    "last_updated": "2026-12-07",
+    "version": "3.0.173"
+   },
+   "limits_or_tradeoffs": [
+    "Some features need Swirl Pro; the listing says 'Pro features may require additional subscription' without saying which (source: https://apps.apple.com/us/app/swirl-wine-label-scanner/id6670340798).",
+    "There are no public ratings or reviews from other drinkers; the match score is based only on your own taste profile (source: https://apps.apple.com/us/app/swirl-wine-label-scanner/id6670340798).",
+    "The app includes a shop of partner wine merchants, so it is both a recommendation tool and a place to buy (source: https://apps.apple.com/us/app/swirl-wine-label-scanner/id6670340798).",
+    "English only (source: https://itunes.apple.com/lookup?id=6670340798&country=us)."
+   ],
+   "sources": [
+    "https://itunes.apple.com/lookup?id=6670340798&country=us",
+    "https://apps.apple.com/us/app/swirl-wine-label-scanner/id6670340798",
+    "https://play.google.com/store/apps/details?id=com.swirl.yourwines&hl=en&gl=US",
+    "https://www.swirlyourwines.com"
+   ],
+   "unverified": [
+    "Which features are free and which need Pro, and whether label scanning has a free limit; neither the listing nor the website says.",
+    "How long the 'first year free' launch offer runs.",
+    "Whether wine is bought inside the app or the app hands you off to the partner shop's site.",
+    "A different iPhone app with a similar name exists ('AI Wine Identifier', also seen as 'Swirl: AI Wine Identifier', seller Priyank Sharma, id 6776935297). This record is the Swirl AB app, which matches 'learns your palate'."
+   ],
+   "short": {
+    "best": "Knowing if a bottle suits your own taste, from a label scan",
+    "free": "Free download; first year of Pro free as a launch offer",
+    "paid": "$5.99/month or $49.99/year (US App Store)",
+    "notes": {
+     "label_scan": "Grapes, region, style and a personal match score",
+     "ratings_reviews": "Private ratings only, by design",
+     "quizzes_or_games": "Learn tab with articles and quizzes in 3 levels"
+    }
+   },
+   "lesson_count": null,
+   "exam_prep": null,
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "aboutwine",
+   "name": "Aboutwine",
+   "maker": "Pacifiq (App Store seller)",
+   "what_it_is": "A label scanner matched against a catalogue of 200,000+ wines. A scan shows the wine's taste on four gauges (sweetness, acidity, body, tannin), aromas, grapes, food pairings and the estate behind it. It adds an AI sommelier, a 'Wine Atlas' map of regions and estates, and a collection for saving and rating bottles.",
+   "best_for": "iPhone users who want a quick read on how a bottle tastes and a place to remember the ones they liked.",
+   "platforms": [
+    "iPhone",
+    "iPad"
+   ],
+   "price": {
+    "free_tier": "The website lists as free ('$0 forever'): label scanning, taste gauges, aromas, grapes and pairings, the full catalogue, the Wine Atlas, a collection for saving and rating, and '3 AI sommelier questions a day'.",
+    "paid": "Aboutwine Premium: the US App Store lists 'Premium Monthly' $5.99 and 'Premium Annual' $39.99. The website says Premium raises the sommelier to '50 AI sommelier questions a day', adds recommendations from your ratings and saves, and 'The wine-list scanner when it ships'.",
+    "source": "https://aboutwine.app"
+   },
+   "features": {
+    "label_scan": true,
+    "wine_list_scan": false,
+    "ratings_reviews": false,
+    "buy_wine_in_app": false,
+    "cellar_tracking": false,
+    "structured_lessons_or_course": false,
+    "quizzes_or_games": false,
+    "tasting_journal": true,
+    "food_pairing": true
+   },
+   "feature_notes": {
+    "label_scan": "'Point your camera at the label and you'll know the wine in seconds: how it tastes, what it goes with, and who made it.'",
+    "wine_list_scan": "Not available yet: the website lists 'The wine-list scanner when it ships' under Premium.",
+    "buy_wine_in_app": "The website states 'No ads, no marketplace'.",
+    "cellar_tracking": "The listing calls your saved wines a cellar ('Save bottles, rate them, write your own notes'); no bottle counts or drinking windows are described.",
+    "tasting_journal": "Save, rate and write notes on bottles; 'Every scan is filed by date' (website).",
+    "food_pairing": "Pairings are shown on every scanned wine, and the AI sommelier answers questions about a dish, mood or budget."
+   },
+   "scan_explains": "Per the listing, a scan tells you 'how it tastes, what it goes with, and who made it': sweetness, acidity, body and tannin, 'plus the aromas and grapes'. The website adds that for a label not in the catalogue, the card says so and 'calls the details estimates — no borrowed ratings, no made-up prices.'",
+   "scale": "The website states '200,000+ wines and 37,000+ estates'. First released on the US App Store 22 July 2026; no ratings there yet. English and Korean. Requires iOS 26 or later.",
+   "app_store": {
+    "url": "https://apps.apple.com/us/app/aboutwine/id6781219943",
+    "rating": null,
+    "ratings_count": 0,
+    "last_updated": "2026-10-12",
+    "version": "2.3"
+   },
+   "limits_or_tradeoffs": [
+    "iPhone and iPad only, and it requires iOS 26 or later; the website says an Android version is 'Not yet' available (source: https://aboutwine.app).",
+    "The free tier allows 3 AI sommelier questions a day; Premium allows 50 (source: https://aboutwine.app).",
+    "The restaurant wine-list scanner is announced for Premium but not yet released (source: https://aboutwine.app).",
+    "The app is new: first released 22 July 2026, with no ratings on the US App Store on the checked date (source: https://itunes.apple.com/lookup?id=6781219943&country=us)."
+   ],
+   "sources": [
+    "https://itunes.apple.com/lookup?id=6781219943&country=us",
+    "https://apps.apple.com/us/app/aboutwine/id6781219943",
+    "https://aboutwine.app"
+   ],
+   "unverified": [
+    "Whether the scan shows a rating or a price for wines that are in the catalogue; the listing does not mention either.",
+    "Whether the free trial mentioned on the website is offered on every plan; the price and trial length are 'shown in the app'.",
+    "Who is behind the seller name 'Pacifiq'; the website names no company."
+   ],
+   "short": {
+    "best": "A quick read on how a bottle tastes, with a free scanner",
+    "free": "Scanning, catalogue, Atlas and collection; 3 sommelier questions a day",
+    "paid": "$5.99/month or $39.99/year (US App Store)",
+    "notes": {
+     "label_scan": "Taste gauges, aromas, grapes, pairings, estate",
+     "wine_list_scan": "Announced for Premium, not yet released",
+     "buy_wine_in_app": "No marketplace, by design"
+    }
+   },
+   "lesson_count": null,
+   "exam_prep": null,
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "vino-ai",
+   "name": "Vino AI: Food & Wine Pairing",
+   "maker": "ProductShake, LLC (App Store seller and Google Play developer)",
+   "what_it_is": "An AI label and food scanner. Snap a wine label to see grapes, region, tasting notes, serving details, price range and drink window; snap a dish or a restaurant menu to get three wines that suit it. It also counts the bottles in your cellar, keeps a dated scan journal and answers follow-up questions.",
+   "best_for": "People who want a quick wine pick for a dish, plus a simple bottle count for their cellar.",
+   "platforms": [
+    "iPhone",
+    "Android",
+    "Web (cellar view)"
+   ],
+   "price": {
+    "free_tier": "Free to download. The listing says a free account 'backs up your scans and cellar' and shows the cellar in a browser at app.getvinoai.com. Free scan and cellar limits are not stated.",
+    "paid": "Vino AI Premium: 'unlimited label and dish scans, a cellar without limits and your full scan history', as a weekly or yearly subscription or 'a one-time lifetime purchase'. The US App Store lists 'Premium Weekly' $2.99 and 'Premium Annual' $29.99; no lifetime price is shown.",
+    "source": "https://apps.apple.com/us/app/vino-ai-food-wine-pairing/id6757657337"
+   },
+   "features": {
+    "label_scan": true,
+    "wine_list_scan": false,
+    "ratings_reviews": false,
+    "buy_wine_in_app": false,
+    "cellar_tracking": true,
+    "structured_lessons_or_course": false,
+    "quizzes_or_games": false,
+    "tasting_journal": true,
+    "food_pairing": true
+   },
+   "feature_notes": {
+    "wine_list_scan": "It scans a food menu or a plate ('snap your dish or the restaurant menu') and suggests three wines; scanning a restaurant wine list is not described.",
+    "cellar_tracking": "'Add a wine straight from the scan and set how many bottles you own'; shows what is ready now, what to hold and what is past its best.",
+    "tasting_journal": "'Every scan is saved with its date'; notes and favourites on cellar wines.",
+    "food_pairing": "Food mode gives 'three wines that suit it, each with the reason it works, the region and a price level'."
+   },
+   "scan_explains": "Per the listing, a label scan shows 'Grapes and blend, region and terroir, color, nose, palate and finish', 'Serving temperature, decanting time and the right glass' and 'Alcohol, price range, drink window and cellar potential', plus dishes that suit the wine; you can 'Ask follow-up questions about any wine you scanned'.",
+   "scale": "First released on the US App Store 12 January 2026; no ratings there yet. Google Play shows 10+ downloads. Results in 10 languages, per the listing.",
+   "app_store": {
+    "url": "https://apps.apple.com/us/app/vino-ai-food-wine-pairing/id6757657337",
+    "rating": null,
+    "ratings_count": 0,
+    "last_updated": "2026-12-18",
+    "version": "3.0.2"
+   },
+   "limits_or_tradeoffs": [
+    "Unlimited scans and an unlimited cellar need Premium; the free limits are not stated in the listing (source: https://apps.apple.com/us/app/vino-ai-food-wine-pairing/id6757657337).",
+    "The listing warns that 'a detail can occasionally be off: check anything important on the bottle' (source: https://apps.apple.com/us/app/vino-ai-food-wine-pairing/id6757657337).",
+    "The Google Play listing is marked 'Contains ads' (source: https://play.google.com/store/apps/details?id=com.productshake.wineid&hl=en&gl=US).",
+    "The iPhone app is listed for iPhone only, not iPad (source: https://apps.apple.com/us/app/vino-ai-food-wine-pairing/id6757657337)."
+   ],
+   "sources": [
+    "https://itunes.apple.com/lookup?id=6757657337&country=us",
+    "https://apps.apple.com/us/app/vino-ai-food-wine-pairing/id6757657337",
+    "https://play.google.com/store/apps/details?id=com.productshake.wineid&hl=en&gl=US"
+   ],
+   "unverified": [
+    "The name: search engines index this app (id 6757657337) as 'Vino AI: Wine Scanner', but on 2026-12-18 the US and UK App Store name is 'Vino AI: Food & Wine Pairing'. A different app, 'Vino AI: Wine Recommendations' (Vino AI LTD, id 1546024059), does not describe label scanning.",
+    "How many free scans the app allows and the lifetime purchase price.",
+    "The developer website getvinoai.com could not be read (it returned a bot check), so nothing here comes from it."
+   ],
+   "short": {
+    "best": "Wine picks for a dish or menu, plus a bottle count",
+    "free": "Free download; free scan limit not stated",
+    "paid": "$2.99/week or $29.99/year; lifetime option (price not listed)",
+    "notes": {
+     "label_scan": "Grapes, region, tasting notes, price range, drink window",
+     "wine_list_scan": "Scans food menus, not wine lists",
+     "food_pairing": "Three wines per dish, with the reason"
+    }
+   },
+   "lesson_count": null,
+   "exam_prep": null,
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "wine-whiz",
+   "name": "Wine Whiz: AI Wine Sommelier",
+   "maker": "UNLIMITAL, K.K. (App Store seller; developer shown as Unlimital, Inc.)",
+   "what_it_is": "A label scanner built around a chat sommelier called Whizy. A scan identifies the wine and Whizy explains its grapes, region, vintage, producer and food pairings, and you can keep asking questions. Logged wines light up a world map with 80+ awards, and a paid 'Journey with Whizy' builds a step-by-step learning plan around your goals.",
+   "best_for": "People who want to ask follow-up questions about the bottle in front of them and learn by tasting.",
+   "platforms": [
+    "iPhone",
+    "Android"
+   ],
+   "price": {
+    "free_tier": "The website's Free plan: label scans '30/month through the month after signup, 5/month after', '5 chat tickets total' with Whizy, Journey 'Through leg 1', 3 wine-list additions; journal, map and awards have no limits.",
+    "paid": "Plus Plan: unlimited scans, unlimited questions, all journey legs and cellar management. The US App Store lists 'Plus Plan' $11.99 and 'Plus Plan (Yearly)' $119.99; the listing states JPY 980 a month in Japan.",
+    "source": "https://wine-whiz.com/en"
+   },
+   "features": {
+    "label_scan": true,
+    "wine_list_scan": false,
+    "ratings_reviews": false,
+    "buy_wine_in_app": false,
+    "cellar_tracking": true,
+    "structured_lessons_or_course": true,
+    "quizzes_or_games": false,
+    "tasting_journal": true,
+    "food_pairing": true
+   },
+   "feature_notes": {
+    "label_scan": "Front and back label slots (version 2.7.0); 'scans that couldn't be read no longer count toward your free scans'. The website says Japanese labels are supported.",
+    "wine_list_scan": "The app's 'wine list' (Storage mode) is your own list of bottles to open later, not a restaurant wine-list scanner.",
+    "cellar_tracking": "Plus only: 'cellar management for the bottles you own'.",
+    "structured_lessons_or_course": "'Journey with Whizy' (Plus beyond leg 1): 'Tell Whizy what you want to get better at and it builds an itinerary'; a journey can be 'built on study alone' without drinking. It is an AI-built plan, not a fixed course.",
+    "quizzes_or_games": "No quizzes are described; there is a world map covering 44 countries and '80+ different awards'.",
+    "tasting_journal": "'A journal that writes itself': date and wine details are saved automatically.",
+    "food_pairing": "Food pairings are part of each wine explanation."
+   },
+   "scan_explains": "Per the listing, 'Whizy, your AI sommelier, identifies the wine and explains its grape varieties, region, vintage, producer, and food pairings', 'from tasting notes to the producer's history', and you can 'Ask whatever you want to know.' No rating or price is described.",
+   "scale": "First released on the US App Store 26 August 2026; no ratings there yet. Google Play shows 10+ downloads. English and Japanese. Map covers 44 countries.",
+   "app_store": {
+    "url": "https://apps.apple.com/us/app/wine-whiz-ai-wine-sommelier/id6765805607",
+    "rating": null,
+    "ratings_count": 0,
+    "last_updated": "2026-12-15",
+    "version": "2.8.0"
+   },
+   "limits_or_tradeoffs": [
+    "Free label scans drop from 30 a month to 5 a month after the month following signup, and the free plan has 5 Whizy chat tickets in total (source: https://wine-whiz.com/en).",
+    "Cellar management and the full learning journey need the Plus plan (source: https://apps.apple.com/us/app/wine-whiz-ai-wine-sommelier/id6765805607).",
+    "The website says the web version has been discontinued; the app is the only way to use it (source: https://wine-whiz.com/en).",
+    "The iPhone app is listed for iPhone only, not iPad (source: https://apps.apple.com/us/app/wine-whiz-ai-wine-sommelier/id6765805607)."
+   ],
+   "sources": [
+    "https://itunes.apple.com/lookup?id=6765805607&country=us",
+    "https://apps.apple.com/us/app/wine-whiz-ai-wine-sommelier/id6765805607",
+    "https://play.google.com/store/apps/details?id=com.winewhiz.app&hl=en&gl=US",
+    "https://wine-whiz.com/en"
+   ],
+   "unverified": [
+    "The free-plan numbers come from the website's pricing table, which states Japan prices; whether the same scan limits apply in every country is not stated.",
+    "Whether a free trial is offered; the listing only says 'If a free trial is offered'.",
+    "The statement that the web version is discontinued comes from a summary of the website and was not re-read word for word."
+   ],
+   "short": {
+    "best": "Asking an AI sommelier about the bottle in your hand",
+    "free": "30 scans/month at first, then 5/month; 5 chat questions total",
+    "paid": "$11.99/month or $119.99/year (US App Store)",
+    "notes": {
+     "label_scan": "Explains grapes, region, vintage, producer, pairings",
+     "structured_lessons_or_course": "AI-built learning journey (Plus)",
+     "cellar_tracking": "Plus only"
+    }
+   },
+   "lesson_count": null,
+   "exam_prep": null,
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "grapeguru",
+   "name": "GrapeGuru – Wine App & Scanner",
+   "maker": "Grape Guru UG (haftungsbeschränkt), Germany ('built by three wine lovers from Germany', per the listing)",
+   "what_it_is": "An AI wine scanner, cellar manager and food-pairing app with short video wine courses and adaptive quizzes. A label scan returns flavour profile, aromas, origin, grape variety, drinking window and serving advice; a restaurant mode reads the wine list against your dish; XP and achievements track progress.",
+   "best_for": "Wine drinkers who want a free scanner plus a cellar and bite-sized courses in one app.",
+   "platforms": [
+    "iPhone",
+    "iPad",
+    "Android"
+   ],
+   "price": {
+    "free_tier": "The listing: 'Unlimited wine scanner, up to 25 bottles in your cellar, starter courses, and the full gamification system – all free.'",
+    "paid": "Premium 'for collectors: Unlimited cellar, all courses, advanced analytics, unlimited food pairing, and restaurant mode.' The US App Store lists 'Monthly Subscription' $8.99, 'Yearly Subscription' $69.99 and 'Lifetime Premium' $199.99.",
+    "source": "https://apps.apple.com/us/app/grapeguru-wine-app-scanner/id6739455163"
+   },
+   "features": {
+    "label_scan": true,
+    "wine_list_scan": true,
+    "ratings_reviews": false,
+    "buy_wine_in_app": false,
+    "cellar_tracking": true,
+    "structured_lessons_or_course": true,
+    "quizzes_or_games": true,
+    "tasting_journal": false,
+    "food_pairing": true
+   },
+   "feature_notes": {
+    "label_scan": "'Scan any wine label and get everything you need to know in 4 seconds'; front and back labels can be scanned.",
+    "wine_list_scan": "Restaurant mode: 'Scan the wine list, select your dish from the menu' and it recommends a wine. Listed as a Premium feature in the App Store description.",
+    "ratings_reviews": "The website FAQ says you can 'view ratings'; the App Store listing does not describe ratings or reviews, or where ratings come from.",
+    "buy_wine_in_app": "The website FAQ describes the app as 'ad-free and with no wine sales'.",
+    "cellar_tracking": "'Manage your entire wine collection in one place' with a green/yellow/red drinking-window indicator; 25 bottles free, unlimited with Premium.",
+    "structured_lessons_or_course": "'Short video lessons in Instagram-style instead of hour-long lectures. Wine knowledge in 60 seconds'; starter courses free, all courses with Premium. No lesson count is stated.",
+    "quizzes_or_games": "'adaptive quizzes that adjust to your level' and 'Earn XP, unlock achievements'; a daily quiz is mentioned in the 2.5.0 notes.",
+    "food_pairing": "'Photograph your meal and get instant wine recommendations – straight from your own wine cellar', with an explanation of why the match works."
+   },
+   "scan_explains": "Per the listing, a label scan returns 'flavor profile, aromas, origin, grape variety, drinking window, and serving recommendations'. The website adds that the scanner 'tells you whether you'll like it, what it pairs with and when to drink it.'",
+   "scale": "The website says 'Over 15,000 wine lovers already use Grape Guru' and shows '4.9 stars' without naming the source. German App Store: 4.73 from 256 ratings; German Google Play: 4.7 from 123 reviews, 5K+ downloads. US App Store: 5.0 from 2 ratings. First released 2 April 2025. Seven languages.",
+   "app_store": {
+    "url": "https://apps.apple.com/us/app/grapeguru-wine-app-scanner/id6739455163",
+    "rating": 5,
+    "ratings_count": 2,
+    "last_updated": "2026-12-04",
+    "version": "2.5.0"
+   },
+   "limits_or_tradeoffs": [
+    "The free cellar holds up to 25 bottles; restaurant mode, unlimited food pairing and the full course set need Premium (source: https://apps.apple.com/us/app/grapeguru-wine-app-scanner/id6739455163).",
+    "Most of its ratings are on the German store; it has 2 ratings on the US App Store (source: https://itunes.apple.com/lookup?id=6739455163&country=de).",
+    "Premium is priced higher than most scanners in this group: $8.99 a month, $69.99 a year or $199.99 lifetime on the US App Store (source: https://apps.apple.com/us/app/grapeguru-wine-app-scanner/id6739455163)."
+   ],
+   "sources": [
+    "https://itunes.apple.com/lookup?id=6739455163&country=us",
+    "https://itunes.apple.com/lookup?id=6739455163&country=de",
+    "https://apps.apple.com/us/app/grapeguru-wine-app-scanner/id6739455163",
+    "https://play.google.com/store/apps/details?id=com.grapeguru.app&hl=en&gl=DE",
+    "https://grapeguru.de/en/wine-app"
+   ],
+   "unverified": [
+    "Whether the Android app can be installed in the US: the US Google Play page showed no Install button on the checked date, while the German page did.",
+    "Whether scanning a restaurant wine list is free: the website presents it as part of the scanner, the App Store lists restaurant mode under Premium.",
+    "How many courses and lessons there are, and whether the video lessons are in English (the listing says they are presented by 'one of Germany's most popular wine creators').",
+    "The source of the '4.9 stars' and '15,000+ users' figures on the website."
+   ],
+   "short": {
+    "best": "Free unlimited scanner plus cellar and short video courses",
+    "free": "Unlimited scans, 25-bottle cellar, starter courses",
+    "paid": "$8.99/month, $69.99/year or $199.99 lifetime (US App Store)",
+    "notes": {
+     "label_scan": "Flavour, aromas, grape, origin, drinking window",
+     "wine_list_scan": "Restaurant mode, Premium per the App Store",
+     "structured_lessons_or_course": "Short video lessons; no count stated"
+    }
+   },
+   "lesson_count": null,
+   "exam_prep": null,
+   "checked": "2026-12-18"
+  },
+  {
+   "id": "wine-scanner-kawaii",
+   "name": "Wine Scanner",
+   "maker": "Kawaii, Incorporated (App Store seller; 'Kawaii Inc' on Google Play); website scanner.wine",
+   "what_it_is": "An AI label reader that turns one photo into a plain-language profile of the bottle: name, producer, region, vintage, grapes, a tasting profile, food pairings, serving advice, an estimated price range and similar wines to try. It saves bottles to a cellar and has a public feed of other people's scans.",
+   "best_for": "A quick, plain-language profile of a bottle from one photo.",
+   "platforms": [
+    "iPhone",
+    "Android"
+   ],
+   "price": {
+    "free_tier": "Free to download. The website says 'Free to Try'. The App Store listing does not describe free limits.",
+    "paid": "The US App Store lists 'Wine Scanner Pro (Weekly)' $4.99 and 'Wine Scanner Pro (Yearly)' $29.99. The Google Play listing describes Premium as 'Unlimited Sommelier chats, unlimited cellar, on-demand recommendations, unlimited meal pairings, and priority drinking-window alerts. 3-day free trial.'",
+    "source": "https://apps.apple.com/us/app/wine-scanner/id6761401836"
+   },
+   "features": {
+    "label_scan": true,
+    "wine_list_scan": false,
+    "ratings_reviews": false,
+    "buy_wine_in_app": false,
+    "cellar_tracking": true,
+    "structured_lessons_or_course": false,
+    "quizzes_or_games": false,
+    "tasting_journal": false,
+    "food_pairing": true
+   },
+   "feature_notes": {
+    "ratings_reviews": "The listing says results 'are not professional appraisals, critic scores or authentication'. A 'Discover' feed lets you browse other people's public scans.",
+    "cellar_tracking": "iPhone: 'Your Cellar: save the bottles you want to remember'. The Android listing describes fuller tracking: purchase price, storage location, quantity and drinking window.",
+    "tasting_journal": "Scan History keeps every bottle scanned; the Android listing mentions personal notes. No tasting journal is described on iPhone.",
+    "food_pairing": "Pairings on every scan; Android adds 'Pair with a Meal — describe a dish, get the right bottle'."
+   },
+   "scan_explains": "Per the listing, a scan gives 'The wine's name, producer, region, country, vintage and grapes', 'A tasting profile: aroma, taste, body, acidity, tannins and sweetness', food pairings, serving temperature and glass, how long it may keep, and 'An estimated price range, clearly marked as an AI estimate'.",
+   "scale": "First released on the US App Store 6 April 2026; 1 rating there. Google Play shows 100+ downloads. The website says 'Join thousands of collectors' without a number. English only on iPhone.",
+   "app_store": {
+    "url": "https://apps.apple.com/us/app/wine-scanner/id6761401836",
+    "rating": 5,
+    "ratings_count": 1,
+    "last_updated": "2026-11-27",
+    "version": "1.0.1"
+   },
+   "limits_or_tradeoffs": [
+    "The listing warns that 'Results are AI-generated from a single photo and can be wrong' and that prices and tasting notes are AI estimates (source: https://apps.apple.com/us/app/wine-scanner/id6761401836).",
+    "The iPhone listing does not say what Pro unlocks or whether scans are limited without it (source: https://apps.apple.com/us/app/wine-scanner/id6761401836).",
+    "The Android app has a different name ('Wine Scan: Sommelier & Cellar') and a longer feature list than the iPhone app, so features may differ by platform (source: https://play.google.com/store/apps/details?id=com.kawaii.winescanner&hl=en&gl=US).",
+    "The iPhone app is listed for iPhone only, not iPad (source: https://apps.apple.com/us/app/wine-scanner/id6761401836)."
+   ],
+   "sources": [
+    "https://itunes.apple.com/lookup?id=6761401836&country=us",
+    "https://apps.apple.com/us/app/wine-scanner/id6761401836",
+    "https://play.google.com/store/apps/details?id=com.kawaii.winescanner&hl=en&gl=US",
+    "https://scanner.wine"
+   ],
+   "unverified": [
+    "Whether label scans are limited on the free tier; neither store listing nor the website says.",
+    "The 'Wine Scanner AI' name is also used by other apps, for example 'Wine Scanner AI: Remember Wine' (Kappital, Google Play id ai.winescanner.app). This record is the app that scanner.wine links to.",
+    "The 'Join thousands of collectors' wording comes from a summary of the website and was not re-read word for word."
+   ],
+   "short": {
+    "best": "A plain-language bottle profile from one photo",
+    "free": "Free to try; limits not stated",
+    "paid": "$4.99/week or $29.99/year (US App Store)",
+    "notes": {
+     "label_scan": "Grapes, tasting profile, pairings, estimated price",
+     "cellar_tracking": "Saved bottles on iPhone; fuller tracking on Android"
+    }
+   },
+   "lesson_count": null,
+   "exam_prep": null,
+   "checked": "2026-12-18"
   }
  ],
  "also_found_not_included": [

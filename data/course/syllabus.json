@@ -800,6 +800,46 @@
 }
 },
 {
+"id": "3ff09505-8643-44a9-bf5b-996c0efb30bf",
+"unit": "Argentina",
+"s": 7,
+"t": "Six Argentine producers to know",
+"sum": "Six Argentine houses, from Mendoza to Salta to Patagonia, that make an unfamiliar wine list friendlier: where each one is and the wine to know.",
+"out": [
+"Name six Argentine producers and where they are",
+"Match each house to the wine it is known for",
+"Choose an everyday bottle and an icon to compare"
+],
+"n": 16,
+"da": {
+"t": "Seks argentinske vinhuse, du bør kende",
+"sum": "Seks argentinske vinhuse, fra Mendoza til Salta og Patagonien, der gør et ukendt vinkort venligere: hvor hvert hus ligger, og hvilken vin du skal kende.",
+"out": [
+"Nævn seks argentinske vinhuse og hvor de ligger",
+"Match hvert vinhus med den vin, det er kendt for",
+"Vælg en hverdagsflaske og et ikon at sammenligne med"
+]
+},
+"es": {
+"t": "Seis productores argentinos que conviene conocer",
+"sum": "Seis casas argentinas, de Mendoza a Salta y la Patagonia, que hacen más amable una carta de vinos desconocida: dónde está cada una y el vino que hay que conocer.",
+"out": [
+"Nombrar seis productores argentinos y dónde están",
+"Relacionar cada casa con el vino por el que es conocida",
+"Elegir una botella de diario y un icono para comparar"
+]
+},
+"de": {
+"t": "Sechs argentinische Erzeuger, die du kennen solltest",
+"sum": "Sechs argentinische Häuser, von Mendoza über Salta bis Patagonien, die eine fremde Weinkarte freundlicher machen: wo jedes liegt und welchen Wein du kennen solltest.",
+"out": [
+"Sechs argentinische Erzeuger nennen und sagen, wo sie liegen",
+"Jedem Haus den Wein zuordnen, für den es bekannt ist",
+"Eine Flasche für den Alltag und eine Ikone zum Vergleichen wählen"
+]
+}
+},
+{
 "id": "d6b0b33c-db01-c18c-ae1f-86dbd304c057",
 "unit": "Australia",
 "s": 1,
@@ -1040,6 +1080,46 @@
 }
 },
 {
+"id": "2d10c3ca-04a9-4c4d-9ed5-18af3976c19a",
+"unit": "Australia",
+"s": 7,
+"t": "Six Australian producers to know",
+"sum": "Six Australian wine names that make a list or a shelf feel familiar, with the one wine to know from each and what makes it worth knowing.",
+"out": [
+"Name six Australian producers and where each one makes wine",
+"Match each house to the wine it is known for",
+"Choose everyday bottles first, then use big names as guides"
+],
+"n": 17,
+"da": {
+"t": "Seks australske vinhuse, du bør kende",
+"sum": "Seks australske navne, der gør en vinkort eller en hylde genkendelig, med den ene vin at kende fra hver og hvorfor den er værd at kende.",
+"out": [
+"Nævn seks australske vinhuse og hvor hver af dem laver vin",
+"Match hvert hus med den vin, det er kendt for",
+"Vælg hverdagsflasker først, og brug så de store navne som guide"
+]
+},
+"es": {
+"t": "Seis productores australianos que conviene conocer",
+"sum": "Seis nombres del vino australiano que hacen más familiar una carta o una estantería, con el vino que conocer de cada uno y por qué merece la pena.",
+"out": [
+"Nombrar seis productores australianos y dónde hace vino cada uno",
+"Relacionar cada casa con el vino por el que se la conoce",
+"Elegir primero botellas de diario y usar los grandes nombres como guía"
+]
+},
+"de": {
+"t": "Sechs australische Erzeuger, die du kennen solltest",
+"sum": "Sechs australische Weinnamen, die eine Weinkarte oder ein Regal vertraut wirken lassen: je ein Wein zum Merken und was ihn wissenswert macht.",
+"out": [
+"Sechs australische Erzeuger nennen und sagen, wo jeder Wein macht",
+"Jedes Haus dem Wein zuordnen, für den es bekannt ist",
+"Zuerst Alltagsflaschen wählen und die großen Namen als Wegweiser nutzen"
+]
+}
+},
+{
 "id": "43dc1739-620e-0f5e-aaec-d184d21790bc",
 "unit": "Austria",
 "s": 1,
@@ -1276,6 +1356,46 @@
 "Einen sicheren, trockenen österreichischen Weißwein am Etikett erkennen",
 "Von einer DAC-Region bis zu einem Weingarten aufsteigen",
 "Einen österreichischen Wein zu einem Gericht wählen"
+]
+}
+},
+{
+"id": "37b65ce2-bb20-47fe-9ebd-f18a46f36613",
+"unit": "Austria",
+"s": 7,
+"t": "Six Austrian producers to know",
+"sum": "Six Austrian names that make a wine list feel familiar: where each is, the wine to know, and why it matters.",
+"out": [
+"Name six Austrian producers and where each one is",
+"Match each house to the wine to know",
+"Use everyday bottles as a place to start"
+],
+"n": 17,
+"da": {
+"t": "Seks østrigske vinhuse, du bør kende",
+"sum": "Seks østrigske navne, der gør et vinkort mere genkendeligt: hvor hvert hus ligger, hvilken vin du skal kende, og hvorfor den betyder noget.",
+"out": [
+"Nævn seks østrigske producenter og hvor hver af dem ligger",
+"Match hvert vinhus med den vin, du skal kende",
+"Brug hverdagsflaskerne som sted at begynde"
+]
+},
+"es": {
+"t": "Seis productores austriacos que conviene conocer",
+"sum": "Seis nombres austriacos que hacen más familiar una carta de vinos: dónde está cada uno, el vino que hay que conocer y por qué importa.",
+"out": [
+"Nombrar seis productores austriacos y dónde está cada uno",
+"Relacionar cada casa con el vino que hay que conocer",
+"Usar las botellas de diario como punto de partida"
+]
+},
+"de": {
+"t": "Sechs österreichische Erzeuger, die du kennen solltest",
+"sum": "Sechs österreichische Namen, bei denen dir eine Weinkarte vertraut vorkommt: wo jeder liegt, welchen Wein du kennen solltest und warum er wichtig ist.",
+"out": [
+"Sechs österreichische Erzeuger nennen und sagen, wo jeder liegt",
+"Jedem Haus den Wein zuordnen, den du kennen solltest",
+"Flaschen für den Alltag als Startpunkt nutzen"
 ]
 }
 },
@@ -1640,6 +1760,46 @@
 }
 },
 {
+"id": "ffac838b-7a0f-4f7c-8b18-b06e6e93c489",
+"unit": "Chile",
+"s": 7,
+"t": "Six Chilean producers to know",
+"sum": "Six Chilean houses to recognise on a list, each with one wine to know, a reason it matters and a price level in words.",
+"out": [
+"Name six Chilean producers and their valleys",
+"Pick the everyday bottle on a Chilean list",
+"Explain why a producer name helps a beginner"
+],
+"n": 17,
+"da": {
+"t": "Seks chilenske vinhuse, du bør kende",
+"sum": "Seks chilenske vinhuse, du kan genkende på et vinkort: hver med én vin at kende, en grund til at den betyder noget og et prisniveau i ord.",
+"out": [
+"Nævne seks chilenske vinhuse og deres dale",
+"Vælge hverdagsflasken på et chilensk vinkort",
+"Forklare, hvorfor et vinhus' navn hjælper en begynder"
+]
+},
+"es": {
+"t": "Seis productores chilenos que conviene conocer",
+"sum": "Seis casas chilenas que reconocer en una carta de vinos, cada una con un vino que conocer, un motivo por el que importa y un nivel de precio en palabras.",
+"out": [
+"Nombrar seis productores chilenos y sus valles",
+"Elegir la botella de diario en una carta chilena",
+"Explicar por qué el nombre de un productor ayuda a un principiante"
+]
+},
+"de": {
+"t": "Sechs chilenische Erzeuger, die du kennen solltest",
+"sum": "Sechs chilenische Weingüter, die du auf einer Weinkarte wiedererkennst: je ein Wein zum Merken, ein Grund, warum er wichtig ist, und ein Preisniveau in Worten.",
+"out": [
+"Sechs chilenische Erzeuger und ihre Täler nennen",
+"Die Alltagsflasche auf einer chilenischen Weinkarte wählen",
+"Erklären, warum der Name eines Erzeugers Anfängern hilft"
+]
+}
+},
+{
 "id": "897dfe40-6a5b-4a6f-862b-58feb8cc7d7c",
 "unit": "Food & wine",
 "s": 1,
@@ -1960,9 +2120,49 @@
 }
 },
 {
-"id": "a27a9d77-d41f-4407-aacb-93e44e436c9a",
+"id": "7659052f-98c7-4a04-87a6-d7d3f878a03d",
 "unit": "Foundations",
 "s": 4,
+"t": "Why the right glass matters, and the two you need",
+"sum": "A glass adds no flavour, but its shape steers aroma to your nose: how to pour, hold and swirl, and the two glasses that cover almost every wine.",
+"out": [
+"Explain how a glass's shape changes what you smell",
+"Pour, hold and swirl a glass the way tasters do",
+"Choose the two glasses that cover almost every wine"
+],
+"n": 18,
+"da": {
+"t": "Derfor betyder det rigtige glas noget, og de to glas, du behøver",
+"sum": "Et glas giver ingen smag, men formen styrer duften op til din næse: sådan skænker, holder og svinger du, og de to glas, der klarer næsten al vin.",
+"out": [
+"Forklare, hvordan glassets form ændrer det, du dufter",
+"Skænke, holde og svinge et glas, som smagere gør",
+"Vælge de to glas, der klarer næsten al vin"
+]
+},
+"es": {
+"t": "Por qué importa la copa adecuada, y las dos que necesitas",
+"sum": "Una copa no aporta sabor, pero su forma guía el aroma hasta tu nariz: cómo servir, sujetar y girar la copa, y las dos copas que cubren casi cualquier vino.",
+"out": [
+"Explicar cómo la forma de la copa cambia lo que hueles",
+"Servir, sujetar y girar la copa como los catadores",
+"Elegir las dos copas que cubren casi cualquier vino"
+]
+},
+"de": {
+"t": "Warum das richtige Glas zählt, und welche zwei du brauchst",
+"sum": "Ein Glas fügt keinen Geschmack hinzu, aber seine Form lenkt den Duft zu deiner Nase: wie du einschenkst, hältst und schwenkst, und die zwei Gläser, die fast jeden Wein abdecken.",
+"out": [
+"Erklären, wie die Glasform verändert, was du riechst",
+"Ein Glas einschenken, halten und schwenken wie die Profis",
+"Die zwei Gläser wählen, die fast jeden Wein abdecken"
+]
+}
+},
+{
+"id": "a27a9d77-d41f-4407-aacb-93e44e436c9a",
+"unit": "Foundations",
+"s": 5,
 "t": "From grape to glass: the winery's year, step by step",
 "sum": "Follow grapes through the winery, from crushing and fermenting to the quiet finishing steps that make wine clear, stable and ready to bottle.",
 "out": [
@@ -2002,7 +2202,7 @@
 {
 "id": "e750ea47-e866-4a6d-9a09-835a6191997f",
 "unit": "Foundations",
-"s": 5,
+"s": 6,
 "t": "How red, white and rosé differ",
 "sum": "A wine's colour and its drying tannin come from time on the grape skins: the whole range from white through pink to red, and orange wine beside it.",
 "out": [
@@ -2042,7 +2242,7 @@
 {
 "id": "6f15b4dc-40ba-4442-8708-39ef56e61bf9",
 "unit": "Foundations",
-"s": 6,
+"s": 7,
 "t": "Cool climate vs warm climate: how warmth shapes wine",
 "sum": "Why the warmth of a region sets its wine's style: the vine belt, life at the cool edge, the fixes growers and winemakers use, and a wine map on the move.",
 "out": [
@@ -2082,7 +2282,7 @@
 {
 "id": "8fd0c519-6836-42a1-b46d-07aa374ef141",
 "unit": "Foundations",
-"s": 7,
+"s": 8,
 "t": "What terroir really means, and how to taste it",
 "sum": "Terroir put to the test: how soil really works through water, why 'mineral' is not the taste of rock, and how to taste a place side by side.",
 "out": [
@@ -2122,7 +2322,7 @@
 {
 "id": "45d7d75c-3229-4520-a10b-a29d10fa38d6",
 "unit": "Foundations",
-"s": 8,
+"s": 9,
 "t": "The grapes to know first: eight that fill most wine lists",
 "sum": "Four reds and four whites, lined up from light to full: how each tastes, where it is famous, a food it suits, and how to describe it to a guest.",
 "out": [
@@ -2162,7 +2362,7 @@
 {
 "id": "374684d1-e0aa-4524-a76d-720efb03392d",
 "unit": "Foundations",
-"s": 9,
+"s": 10,
 "t": "How to read a wine label: the wine's ID card",
 "sum": "A label is the wine's ID card: who made it, where it is from, the harvest year and its strength tell you enough to make a smart guess.",
 "out": [
@@ -2202,7 +2402,7 @@
 {
 "id": "b3f3bfef-41a0-4c59-a53c-95c597f1dfd2",
 "unit": "Foundations",
-"s": 10,
+"s": 11,
 "t": "The one rule: match the weight",
 "sum": "If you remember nothing else about pairing, match the weight of the wine to the weight of the food, so that neither one flattens the other.",
 "out": [
@@ -2640,6 +2840,46 @@
 }
 },
 {
+"id": "a8ca7769-66b3-432e-8196-9cf103c4f491",
+"unit": "France",
+"s": 11,
+"t": "Six French producers to know",
+"sum": "A producer's name is a shortcut when a wine region is new to you. Meet six French houses, from everyday bottles to collector icons, and why each one matters.",
+"out": [
+"Match six famous French houses to their regions",
+"Name an everyday bottle from three of the houses",
+"Explain the difference between a domaine and a négociant"
+],
+"n": 18,
+"da": {
+"t": "Seks franske vinhuse, du bør kende",
+"sum": "Et vinhus' navn er en genvej, når et vinområde er nyt for dig. Mød seks franske huse, fra hverdagsflasker til samlerikoner, og se, hvorfor hvert af dem er værd at kende.",
+"out": [
+"Finde de seks berømte franske huse på kortet over vinområder",
+"Nævne en hverdagsflaske fra tre af husene",
+"Forklare forskellen på et domaine og en négociant"
+]
+},
+"es": {
+"t": "Seis productores franceses que conviene conocer",
+"sum": "Cuando una región es nueva para ti, un nombre de productor es un atajo. Conoce seis casas francesas, de las botellas de diario a los iconos de coleccionista, y por qué importa cada una.",
+"out": [
+"Relacionar seis casas francesas famosas con sus regiones",
+"Nombrar una botella de diario de tres de las casas",
+"Explicar la diferencia entre un domaine y un négociant"
+]
+},
+"de": {
+"t": "Sechs französische Erzeuger, die du kennen solltest",
+"sum": "Ein Erzeugername ist eine Abkürzung, wenn dir eine Weinregion neu ist. Lerne sechs französische Häuser kennen, vom Alltagswein bis zur Sammlerikone, und warum jedes wichtig ist.",
+"out": [
+"Sechs berühmte französische Häuser ihren Regionen zuordnen",
+"Bei drei der Häuser eine Alltagsflasche nennen",
+"Den Unterschied zwischen Domaine und Négociant erklären"
+]
+}
+},
+{
 "id": "05572f05-23e4-b351-246a-1f97191ba38d",
 "unit": "Germany",
 "s": 1,
@@ -2916,6 +3156,46 @@
 "Am Regal eine trockene oder süße deutsche Flasche erkennen",
 "Eine deutsche Region nach dem gewünschten Stil wählen",
 "Eine besondere Flasche, einen Sekt und einen Essenspartner wählen"
+]
+}
+},
+{
+"id": "b87c9a51-ac02-49ee-ac34-e6be8f0faed1",
+"unit": "Germany",
+"s": 8,
+"t": "Six German producers to know",
+"sum": "Six German names, from an everyday Riesling to a collector's slope, that make a wine list or a shop shelf feel familiar.",
+"out": [
+"Name a German producer for each of six places",
+"Choose an everyday bottle to start with",
+"Use famous houses as reference points when reading"
+],
+"n": 17,
+"da": {
+"t": "Seks tyske vinhuse, du bør kende",
+"sum": "Seks tyske navne, fra en Riesling til hverdagen til en samlervin fra én berømt skråning, så en vinkort eller en hylde i butikken føles kendt.",
+"out": [
+"Nævn en tysk producent for hvert af seks steder",
+"Vælg en flaske til hverdagen at starte med",
+"Brug berømte vinhuse som pejlemærker, når du læser"
+]
+},
+"es": {
+"t": "Seis productores alemanes que conviene conocer",
+"sum": "Seis nombres alemanes, desde un Riesling de diario hasta una ladera de coleccionista, que hacen más familiar una carta de vinos o el estante de una tienda.",
+"out": [
+"Nombrar un productor alemán para cada uno de seis lugares",
+"Elegir una botella de diario para empezar",
+"Usar las casas famosas como referencia al leer"
+]
+},
+"de": {
+"t": "Sechs deutsche Erzeuger, die du kennen solltest",
+"sum": "Sechs deutsche Namen, vom Riesling für jeden Tag bis zur Lage für Sammler, bei denen dir Weinkarte und Ladenregal gleich vertrauter vorkommen.",
+"out": [
+"Für sechs Orte je einen deutschen Erzeuger nennen",
+"Eine Flasche für den Alltag zum Einstieg wählen",
+"Berühmte Häuser beim Lesen als Orientierungspunkte nutzen"
 ]
 }
 },
@@ -3200,49 +3480,89 @@
 }
 },
 {
-"id": "3ff032f2-9d5a-4e86-a22f-555d1dfe9346",
+"id": "5899ae99-cc86-4493-891f-73523b47e5f9",
 "unit": "In the vineyard",
 "s": 1,
-"t": "The vine's year, from bud to harvest",
-"sum": "A grapevine repeats the same six stages every year, from budburst to winter sleep, and where it is in that cycle decides what the grower is doing.",
+"t": "Meet the vine: from root to bunch",
+"sum": "Meet the grapevine part by part: a tamed climber with roots, trunk, arms, buds, shoots, leaves and bunches, and three common shapes growers give it.",
 "out": [
-"Name the six stages of a vine's year in order",
-"Explain why flowering decides the size of the crop",
-"Read the season in a vineyard, north or south"
+"Name the main parts of a grapevine and their jobs",
+"Explain why one spring frost can shrink a harvest",
+"Match Guyot, bush vines and pergolas to their places"
 ],
 "n": 18,
 "da": {
-"t": "Vinstokkens år, fra knop til høst",
-"sum": "En vinstok går gennem de samme seks stadier hvert år, fra knopskydning til vinterhvile. Hvor langt den er nået, afgør, hvad vindyrkeren har travlt med.",
+"t": "Mød vinstokken: fra rod til klase",
+"sum": "Mød vinstokken del for del: en tæmmet klatreplante med rødder, stamme, arme, knopper, skud, blade og klaser, og tre almindelige former, vindyrkerne giver den.",
 "out": [
-"Nævne vinstokkens seks stadier i rækkefølge",
-"Forklare, hvorfor blomstringen afgør høstens størrelse",
-"Se årstiden i en vinmark, nord eller syd for ækvator"
+"Nævne vinstokkens vigtigste dele og deres opgaver",
+"Forklare, hvorfor én forårsfrost kan gøre høsten mindre",
+"Forbinde guyot, buskvinstokke og pergolaer med deres steder"
 ]
 },
 "es": {
-"t": "El año de la vid, de la yema a la vendimia",
-"sum": "Cada año, la vid repite las mismas seis etapas, de la brotación al reposo invernal, y el punto del ciclo en que está decide en qué anda ocupado el viticultor.",
+"t": "Conoce la vid: de la raíz al racimo",
+"sum": "Conoce la vid parte por parte: una trepadora domesticada con raíces, tronco, brazos, yemas, brotes, hojas y racimos, y tres formas habituales que le dan los viticultores.",
 "out": [
-"Nombrar en orden las seis etapas del año de la vid",
-"Explicar por qué la floración decide el tamaño de la cosecha",
-"Leer la estación en un viñedo, en el norte o en el sur"
+"Nombrar las partes principales de la vid y su función",
+"Explicar por qué una helada de primavera puede reducir la cosecha",
+"Relacionar Guyot, vaso y pérgola con sus lugares"
 ]
 },
 "de": {
-"t": "Das Jahr der Rebe, von der Knospe bis zur Lese",
-"sum": "Eine Rebe durchläuft jedes Jahr dieselben sechs Stadien, vom Austrieb bis zur Winterruhe, und wo sie in diesem Zyklus steht, bestimmt, was der Winzer gerade tut.",
+"t": "Lerne die Rebe kennen: von der Wurzel bis zur Traube",
+"sum": "Die Weinrebe Teil für Teil: eine gezähmte Kletterpflanze mit Wurzeln, Stamm, Armen, Knospen, Trieben, Blättern und Trauben, und drei gängige Formen, die Winzer ihr geben.",
 "out": [
-"Die sechs Stadien im Jahr einer Rebe der Reihe nach nennen",
-"Erklären, warum die Blüte über die Größe der Ernte entscheidet",
-"Die Jahreszeit in einem Weinberg ablesen, im Norden wie im Süden"
+"Die wichtigsten Teile einer Rebe und ihre Aufgaben nennen",
+"Erklären, warum ein Frühjahrsfrost die Ernte schmälern kann",
+"Guyot, Buschreben und Pergolen ihren Orten zuordnen"
+]
+}
+},
+{
+"id": "3ff032f2-9d5a-4e86-a22f-555d1dfe9346",
+"unit": "In the vineyard",
+"s": 2,
+"t": "A year in the vineyard: the vine leads, the grower follows",
+"sum": "A vine's year runs on warmth, not the calendar: from winter rest to harvest, each stage it reaches gives the grower a new job.",
+"out": [
+"Name the vine's six main stages in order",
+"Match each season to the grower's main job",
+"Explain why weather at flowering decides the crop"
+],
+"n": 18,
+"da": {
+"t": "Et år i vinmarken: vinstokken fører, vindyrkeren følger efter",
+"sum": "En vinstoks år følger varmen, ikke kalenderen: fra vinterhvile til høst giver hvert stadie, den når, vindyrkeren en ny opgave.",
+"out": [
+"Nævne vinstokkens seks hovedstadier i rækkefølge",
+"Forbinde hver årstid med vindyrkerens vigtigste opgave",
+"Forklare, hvorfor vejret i blomstringen afgør høsten"
+]
+},
+"es": {
+"t": "Un año en el viñedo: la vid manda, el viticultor la sigue",
+"sum": "El año de la vid se rige por el calor, no por el calendario: del reposo invernal a la vendimia, cada etapa que alcanza le da al viticultor una tarea nueva.",
+"out": [
+"Nombrar en orden las seis etapas principales de la vid",
+"Relacionar cada estación con la tarea principal del viticultor",
+"Explicar por qué el tiempo en la floración decide la cosecha"
+]
+},
+"de": {
+"t": "Ein Jahr im Weinberg: Die Rebe gibt den Takt vor, der Winzer folgt",
+"sum": "Das Jahr einer Rebe richtet sich nach der Wärme, nicht nach dem Kalender: Von der Winterruhe bis zur Lese bringt jedes Stadium dem Winzer eine neue Aufgabe.",
+"out": [
+"Die sechs Hauptstadien der Rebe in der richtigen Reihenfolge nennen",
+"Jeder Jahreszeit die wichtigste Aufgabe des Winzers zuordnen",
+"Erklären, warum das Wetter zur Blüte über die Ernte entscheidet"
 ]
 }
 },
 {
 "id": "629dcd55-7bca-490f-907c-8b294ec973ab",
 "unit": "In the vineyard",
-"s": 2,
+"s": 3,
 "t": "Why most vines are two plants",
 "sum": "Most vines are a European variety grafted onto American roots: why those roots survive a root-eating insect, how grafting works and how growers pick one.",
 "out": [
@@ -3282,7 +3602,7 @@
 {
 "id": "320f43bb-a2be-4b9c-8729-f0d7e571974a",
 "unit": "In the vineyard",
-"s": 3,
+"s": 4,
 "t": "Fewer grapes, better grapes: how growers steer quality",
 "sum": "Cutting vines back in winter, managing leaves in summer and spacing vines at planting: three ways to get fewer, riper, tastier grapes per vine.",
 "out": [
@@ -3320,9 +3640,49 @@
 }
 },
 {
+"id": "bc453069-1a2b-4bb0-a188-b9e7a61423fc",
+"unit": "In the vineyard",
+"s": 5,
+"t": "Old vines, young vines: what age really changes",
+"sum": "How a vine changes from its first crop to old age, what research really says about old vines' fruit and wine, and what old vines means on a label.",
+"out": [
+"Describe how a vine changes from planting to old age",
+"Explain why old vines do not always give less fruit",
+"Read old-vine words and ranks on a wine label"
+],
+"n": 16,
+"da": {
+"t": "Gamle vinstokke, unge vinstokke: hvad alderen virkelig ændrer",
+"sum": "Sådan ændrer en vinstok sig fra den første høst til alderdommen, hvad forskningen virkelig siger om gamle vinstokkes frugt og vin, og hvad »gamle vinstokke« betyder på en etiket.",
+"out": [
+"Beskrive, hvordan en vinstok ændrer sig fra plantning til alderdom",
+"Forklare, hvorfor gamle vinstokke ikke altid giver mindre frugt",
+"Læse ord og rangtrin for gamle vinstokke på en etiket"
+]
+},
+"es": {
+"t": "Viñas viejas, viñas jóvenes: lo que cambia de verdad la edad",
+"sum": "Cómo cambia una cepa desde su primera cosecha hasta la vejez, qué dice de verdad la investigación sobre la fruta y el vino de las viñas viejas, y qué significa «viñas viejas» en una etiqueta.",
+"out": [
+"Describir cómo cambia una cepa desde la plantación hasta la vejez",
+"Explicar por qué las viñas viejas no siempre dan menos fruta",
+"Leer las palabras y los rangos de viñas viejas en una etiqueta"
+]
+},
+"de": {
+"t": "Alte Reben, junge Reben: was das Alter wirklich verändert",
+"sum": "Wie sich eine Rebe von ihrer ersten Ernte bis ins hohe Alter verändert, was die Forschung wirklich über Frucht und Wein alter Reben sagt und was alte Reben auf dem Etikett bedeuten.",
+"out": [
+"Beschreiben, wie sich eine Rebe von der Pflanzung bis ins Alter verändert",
+"Erklären, warum alte Reben nicht immer weniger tragen",
+"Wörter und Stufen für alte Reben auf dem Etikett lesen"
+]
+}
+},
+{
 "id": "e71797e9-63dc-461b-ad0e-a308f07cc90b",
 "unit": "In the vineyard",
-"s": 4,
+"s": 6,
 "t": "What goes wrong in the vineyard, and why vintages differ",
 "sum": "Frost, hail, heat, mould and rot: how one year's weather decides the crop, and why the same vineyard makes a different wine every year.",
 "out": [
@@ -3362,7 +3722,7 @@
 {
 "id": "28754dfc-e2e4-4597-8d07-91a14fe725ed",
 "unit": "In the vineyard",
-"s": 5,
+"s": 7,
 "t": "Harvest day: when to pick, and by hand or machine",
 "sum": "Why harvest day is the grower's hardest call, with sugar, acidity and flavour on different clocks, and how the grapes come in: by hand or by machine.",
 "out": [
@@ -3402,7 +3762,7 @@
 {
 "id": "6a787f1d-620b-43a3-88c4-3f499d7922bc",
 "unit": "In the vineyard",
-"s": 6,
+"s": 8,
 "t": "Organic, biodynamic, natural, sustainable: what they promise",
 "sum": "Four label words describe how a wine is grown or made, not how good it tastes: what organic, biodynamic, natural and sustainable really promise.",
 "out": [
@@ -3760,6 +4120,46 @@
 }
 },
 {
+"id": "f551e1c0-a565-4f83-bc5f-609430bc0235",
+"unit": "Italy",
+"s": 9,
+"t": "Six Italian producers to know",
+"sum": "Six Italian houses make wine lists feel familiar: Antinori, Tenuta San Guido, Gaja, Produttori del Barbaresco, Biondi-Santi and Masi, and why each one matters.",
+"out": [
+"Name six Italian houses and where they sit",
+"Match each house to the idea it stands for",
+"Choose everyday bottles first, famous ones as reference points"
+],
+"n": 17,
+"da": {
+"t": "Seks italienske vinhuse, du bør kende",
+"sum": "Seks italienske vinhuse gør et vinkort mere velkendt: Antinori, Tenuta San Guido, Gaja, Produttori del Barbaresco, Biondi-Santi og Masi, og hvorfor hvert navn er værd at kende.",
+"out": [
+"Nævn seks italienske vinhuse og hvor de ligger",
+"Match hvert vinhus med den idé, det står for",
+"Vælg hverdagsflasker først og brug de store navne som pejlemærker"
+]
+},
+"es": {
+"t": "Seis productores italianos que conviene conocer",
+"sum": "Seis casas italianas hacen que una carta de vinos resulte familiar: Antinori, Tenuta San Guido, Gaja, Produttori del Barbaresco, Biondi-Santi y Masi, y por qué importa cada una.",
+"out": [
+"Nombrar seis casas italianas y dónde están",
+"Relacionar cada casa con la idea que representa",
+"Elegir primero botellas de diario, las famosas como referencia"
+]
+},
+"de": {
+"t": "Sechs italienische Erzeuger, die du kennen solltest",
+"sum": "Sechs italienische Häuser machen Weinkarten vertraut: Antinori, Tenuta San Guido, Gaja, Produttori del Barbaresco, Biondi-Santi und Masi, und warum jedes wichtig ist.",
+"out": [
+"Sechs italienische Häuser nennen und sagen, wo sie liegen",
+"Jedes Haus der Idee zuordnen, für die es steht",
+"Zuerst Alltagsflaschen wählen, berühmte als Orientierungspunkte nutzen"
+]
+}
+},
+{
 "id": "d8ae29d5-1d20-c061-bfde-6b3f1bb10938",
 "unit": "New Zealand",
 "s": 1,
@@ -3996,6 +4396,46 @@
 "Einen neuseeländischen Sauvignon Blanc nach Stil auswählen",
 "Fruchtigen Pinot aus Central Otago von herzhaftem aus Martinborough unterscheiden",
 "Neuseeländische Flaschen zu Gerichten wählen und gut einkaufen"
+]
+}
+},
+{
+"id": "0c6b5adb-d0ef-472c-9698-eab154baf4b4",
+"unit": "New Zealand",
+"s": 7,
+"t": "Six New Zealand producers to know",
+"sum": "Six New Zealand names that make a wine list feel familiar: where each house is, the one wine to know, why it matters, and a price level in words.",
+"out": [
+"Link six producers to their regions and wines",
+"Choose an everyday bottle to start from",
+"Explain what a producer's name can tell you"
+],
+"n": 17,
+"da": {
+"t": "Seks vinhuse fra New Zealand, du bør kende",
+"sum": "Seks navne fra New Zealand, der gør en vinkort mere genkendelig: hvor hvert vinhus ligger, den ene vin at kende, hvorfor den betyder noget, og et prisniveau i ord.",
+"out": [
+"Knytte seks vinhuse til deres regioner og vine",
+"Vælge en hverdagsflaske at starte med",
+"Forklare, hvad et producentnavn kan fortælle dig"
+]
+},
+"es": {
+"t": "Seis productores de Nueva Zelanda que conviene conocer",
+"sum": "Seis nombres de Nueva Zelanda que hacen más familiar una carta de vinos: dónde está cada casa, el vino que conocer, por qué importa y un nivel de precio en palabras.",
+"out": [
+"Relacionar seis productores con sus regiones y vinos",
+"Elegir una botella de diario para empezar",
+"Explicar qué te puede decir el nombre de un productor"
+]
+},
+"de": {
+"t": "Sechs neuseeländische Erzeuger, die du kennen solltest",
+"sum": "Sechs neuseeländische Namen, die eine Weinkarte vertraut wirken lassen: wo jedes Haus liegt, der Wein zum Merken, warum er wichtig ist und ein Preisniveau in Worten.",
+"out": [
+"Sechs Erzeuger ihren Regionen und Weinen zuordnen",
+"Eine Alltagsflasche zum Einstieg wählen",
+"Erklären, was der Name eines Erzeugers verrät"
 ]
 }
 },
@@ -4316,6 +4756,46 @@
 "Für jeden Moment einer Mahlzeit einen portugiesischen Wein wählen",
 "Einen Portweinstil passend zum Anlass aussuchen",
 "Erklären, wie lange sich jeder geöffnete Portwein hält"
+]
+}
+},
+{
+"id": "8c369abb-9c04-4d86-b4d8-de1173c9d851",
+"unit": "Portugal",
+"s": 9,
+"t": "Six Portuguese producers to know",
+"sum": "Six house names that make a Portuguese wine list or shop shelf feel familiar: where each is, the wine to know and why it matters.",
+"out": [
+"Name six Portuguese houses and where they sit",
+"Pick an everyday bottle from the list",
+"Use famous names as reference points"
+],
+"n": 17,
+"da": {
+"t": "Seks portugisiske vinhuse, du bør kende",
+"sum": "Seks navne, der gør en portugisisk vinkort eller en butikshylde mere velkendt: hvor hvert vinhus ligger, hvilken vin du skal kende, og hvorfor den betyder noget.",
+"out": [
+"Nævn seks portugisiske vinhuse og hvor de ligger",
+"Vælg en hverdagsflaske fra listen",
+"Brug de store navne som pejlemærker"
+]
+},
+"es": {
+"t": "Seis productores portugueses que conviene conocer",
+"sum": "Seis nombres de casas que hacen que una carta o una estantería de vinos portugueses resulte familiar: dónde está cada una, el vino que hay que conocer y por qué importa.",
+"out": [
+"Nombrar seis casas portuguesas y dónde están",
+"Elegir una botella de diario de la lista",
+"Usar los nombres famosos como puntos de referencia"
+]
+},
+"de": {
+"t": "Sechs portugiesische Erzeuger, die du kennen solltest",
+"sum": "Sechs Hausnamen, die eine portugiesische Weinkarte oder ein Ladenregal vertraut machen: wo jedes liegt, welchen Wein du kennen solltest und warum er wichtig ist.",
+"out": [
+"Sechs portugiesische Häuser nennen und sagen, wo sie liegen",
+"Eine Alltagsflasche aus der Liste wählen",
+"Berühmte Namen als Orientierungspunkte nutzen"
 ]
 }
 },
@@ -4960,49 +5440,9 @@
 }
 },
 {
-"id": "49e3eacd-4d51-4e5f-8d2a-27de5b68d7e9",
-"unit": "Serving & glassware",
-"s": 2,
-"t": "Why glass shape matters, and the glasses you need",
-"sum": "A glass's bowl and rim steer how a wine's smells reach your nose, which is why shape matters and why two good glasses cover almost every wine.",
-"out": [
-"Explain how a glass's shape changes what you taste",
-"Match reds, whites and sparkling wine to the right glass",
-"Choose the two glasses that cover almost every wine"
-],
-"n": 18,
-"da": {
-"t": "Derfor betyder glassets form noget, og de glas, du behøver",
-"sum": "Glassets form styrer, hvordan vinens duft når din næse. Derfor betyder formen noget, og derfor klarer to gode glas næsten al vin.",
-"out": [
-"Forklare, hvordan glassets form ændrer det, du smager",
-"Finde det rette glas til rødvin, hvidvin og bobler",
-"Vælge de to glas, der klarer næsten al vin"
-]
-},
-"es": {
-"t": "Por qué importa la forma de la copa, y las copas que necesitas",
-"sum": "El cáliz y el borde de una copa guían cómo llegan los olores del vino a tu nariz: por eso importa la forma y por eso dos buenas copas cubren casi cualquier vino.",
-"out": [
-"Explicar cómo la forma de la copa cambia lo que saboreas",
-"Relacionar tintos, blancos y espumosos con la copa adecuada",
-"Elegir las dos copas que cubren casi cualquier vino"
-]
-},
-"de": {
-"t": "Warum die Glasform zählt, und welche Gläser du brauchst",
-"sum": "Kelch und Rand eines Glases steuern, wie die Gerüche eines Weins deine Nase erreichen. Deshalb zählt die Form, und deshalb decken zwei gute Gläser fast jeden Wein ab.",
-"out": [
-"Erklären, wie die Glasform verändert, was du schmeckst",
-"Rot-, Weiß- und Schaumweinen das richtige Glas zuordnen",
-"Die zwei Gläser wählen, die fast jeden Wein abdecken"
-]
-}
-},
-{
 "id": "5452c7cf-335a-410f-b953-5c4a7cf720e0",
 "unit": "Serving & glassware",
-"s": 3,
+"s": 2,
 "t": "How much to pour, and in what order",
 "sum": "Pour about a third of a glass (roughly 150 ml) so the wine has room to swirl, and when tasting several, go from lighter to bolder so nothing gets overpowered.",
 "out": [
@@ -5042,7 +5482,7 @@
 {
 "id": "bafe1dc9-5359-47e0-8495-d29e6ed893f6",
 "unit": "Serving & glassware",
-"s": 4,
+"s": 3,
 "t": "Opening bottles: corks, screwcaps and bubbles",
 "sum": "Steady hands beat strength: twist the bottle for a screwcap, pull a cork in two calm steps, rescue a crumbling one, and ease bubbles out with a sigh.",
 "out": [
@@ -5082,7 +5522,7 @@
 {
 "id": "b86e0e1c-8c1f-4170-a666-78b3dde2c2ab",
 "unit": "Serving & glassware",
-"s": 5,
+"s": 4,
 "t": "Decanting: why, when and how to do it",
 "sum": "Decanting means pouring wine into another container for one of two reasons: to give a young, harsh red some air so it softens, or to leave an old red's gritty sediment behind.",
 "out": [
@@ -5122,7 +5562,7 @@
 {
 "id": "9e982407-23e3-4d01-9dbf-f30f723a53fb",
 "unit": "Serving & glassware",
-"s": 6,
+"s": 5,
 "t": "Keeping an open bottle fresh for days",
 "sum": "Why air slowly tires an open wine, how a cork and the fridge buy you 3 to 5 days, which wines fade fastest, and how to keep bubbles fizzy.",
 "out": [
@@ -5162,7 +5602,7 @@
 {
 "id": "49d33ad3-b506-494e-a5e2-3e95796d14cc",
 "unit": "Serving & glassware",
-"s": 7,
+"s": 6,
 "t": "Storing wine at home: cool, dark, still and soon",
 "sum": "Why wine fears heat, swings, light and shaking, where to keep bottles at home, why corks lie down, and why most wine is best opened soon.",
 "out": [
@@ -5436,6 +5876,46 @@
 "Einen Chenin-Blanc-Stil anhand der Etikettenwörter wählen",
 "Coffee Pinotage von fruchtbetontem Pinotage unterscheiden",
 "Eine Kap-Verkostung und eine Flasche zum Braai planen"
+]
+}
+},
+{
+"id": "9b93fb7c-9aa6-455f-85c1-b6e76456ed16",
+"unit": "South Africa",
+"s": 7,
+"t": "Six South African producers to know",
+"sum": "Six names that make a South African wine list familiar: where each house is, the one wine to know, and why it is worth knowing.",
+"out": [
+"Name six South African producers and a wine from each",
+"Match each house to its place on the map",
+"Choose an everyday bottle to start exploring"
+],
+"n": 17,
+"da": {
+"t": "Seks sydafrikanske vinhuse, du bør kende",
+"sum": "Seks navne, der gør en sydafrikansk vinkort genkendeligt: hvor hvert vinhus ligger, den ene vin du skal kende, og hvorfor den er værd at kende.",
+"out": [
+"Nævn seks sydafrikanske vinhuse og en vin fra hvert",
+"Match hvert vinhus med dets sted på kortet",
+"Vælg en hverdagsflaske at begynde at udforske med"
+]
+},
+"es": {
+"t": "Seis productores sudafricanos que conviene conocer",
+"sum": "Seis nombres que hacen más familiar una carta de vinos sudafricana: dónde está cada casa, el vino que conocer y por qué merece la pena conocerlo.",
+"out": [
+"Nombrar seis productores sudafricanos y un vino de cada uno",
+"Relacionar cada casa con su lugar en el mapa",
+"Elegir una botella de diario para empezar a explorar"
+]
+},
+"de": {
+"t": "Sechs südafrikanische Erzeuger, die du kennen solltest",
+"sum": "Sechs Namen, die eine südafrikanische Weinkarte vertraut machen: wo jedes Haus liegt, der Wein zum Merken und warum er sich lohnt.",
+"out": [
+"Sechs südafrikanische Erzeuger und je einen Wein nennen",
+"Jedes Haus seinem Ort auf der Karte zuordnen",
+"Eine Alltagsflasche zum Einstieg wählen"
 ]
 }
 },
@@ -5756,6 +6236,46 @@
 "Einen spanischen Rotwein nach Altersstufe und Stimmung wählen",
 "Rioja, Ribera und Priorat direkt vergleichen",
 "Preiswerte Flaschen finden und spanische Weine zum Essen wählen"
+]
+}
+},
+{
+"id": "8b3e80c0-76f2-4643-8390-4f63b25262c5",
+"unit": "Spain",
+"s": 9,
+"t": "Six Spanish producers to know",
+"sum": "Six Spanish wine houses that make a wine list or shop shelf feel familiar: where each is, the wine to know, and what it is worth knowing for.",
+"out": [
+"Name a Spanish producer for each of five regions",
+"Pick an everyday bottle from a Spanish list",
+"Explain why a familiar name helps on a list"
+],
+"n": 17,
+"da": {
+"t": "Seks spanske vinhuse, du bør kende",
+"sum": "Seks spanske vinhuse, der gør et vinkort eller en butikshylde mere velkendt: hvor hvert hus ligger, hvilken vin du skal kende, og hvad det er kendt for.",
+"out": [
+"Nævn et spansk vinhus for hvert af fem områder",
+"Vælg en hverdagsflaske fra et spansk vinkort",
+"Forklar, hvorfor et kendt navn hjælper på et vinkort"
+]
+},
+"es": {
+"t": "Seis productores españoles que conviene conocer",
+"sum": "Seis casas de vino españolas que hacen que una carta o una estantería resulte familiar: dónde está cada una, el vino que hay que conocer y por qué merece la pena.",
+"out": [
+"Nombrar un productor español para cada una de cinco regiones",
+"Elegir una botella de diario en una carta española",
+"Explicar por qué un nombre conocido ayuda en una carta"
+]
+},
+"de": {
+"t": "Sechs spanische Erzeuger, die du kennen solltest",
+"sum": "Sechs spanische Weinhäuser, die eine Weinkarte oder ein Ladenregal vertraut machen: wo jedes liegt, welchen Wein du kennen solltest und wofür es steht.",
+"out": [
+"Für fünf Regionen je einen spanischen Erzeuger nennen",
+"Auf einer spanischen Karte eine Alltagsflasche wählen",
+"Erklären, warum ein vertrauter Name auf einer Karte hilft"
 ]
 }
 },
@@ -6356,6 +6876,46 @@
 "Einen US-Wein nach Rebsorte und Herkunft auswählen",
 "Weine der Westküste zu Steak, Lachs, Curry und Barbecue kombinieren",
 "Eine amerikanische Einkaufsliste vom Verwöhnwein bis zum Alltagswein planen"
+]
+}
+},
+{
+"id": "d3d73dbe-fe45-4f61-9d60-7460550587ff",
+"unit": "USA",
+"s": 8,
+"t": "Six American producers to know",
+"sum": "Six American wine names, from Napa to Oregon to Washington, that make a wine list or shop shelf feel familiar, with the one wine to know from each.",
+"out": [
+"Match six American houses to their regions",
+"Name the wine to know from each house",
+"Choose an everyday bottle to start with"
+],
+"n": 16,
+"da": {
+"t": "Seks amerikanske vinhuse, du bør kende",
+"sum": "Seks amerikanske vinnavne, fra Napa til Oregon og Washington, der får et vinkort eller en butikshylde til at føles kendt, med den ene vin at kende fra hver.",
+"out": [
+"Match seks amerikanske vinhuse med deres regioner",
+"Nævn den vin, du skal kende fra hvert vinhus",
+"Vælg en hverdagsflaske at starte med"
+]
+},
+"es": {
+"t": "Seis productores estadounidenses que conviene conocer",
+"sum": "Seis nombres del vino estadounidense, de Napa a Oregón y Washington, que hacen más familiar una carta de vinos o un estante de tienda, con el vino que hay que conocer de cada uno.",
+"out": [
+"Relacionar seis casas estadounidenses con sus regiones",
+"Nombrar el vino que hay que conocer de cada casa",
+"Elegir una botella de diario para empezar"
+]
+},
+"de": {
+"t": "Sechs amerikanische Erzeuger, die du kennen solltest",
+"sum": "Sechs amerikanische Weinnamen von Napa über Oregon bis Washington, bei denen dir Weinkarte und Ladenregal vertrauter vorkommen, mit je dem einen Wein, den du kennen solltest.",
+"out": [
+"Sechs amerikanische Häuser ihren Regionen zuordnen",
+"Von jedem Haus den Wein nennen, den du kennen solltest",
+"Eine Flasche für den Alltag zum Einstieg wählen"
 ]
 }
 },
