@@ -77,7 +77,7 @@
         "https://apps.apple.com/app/id6785896824",
         "https://www.producthunt.com/products/winelingo",
         "https://www.indiehackers.com/product/winelingo",
-        "https://www.tiktok.com/@winelingo.wine.sc"
+        "https://www.instagram.com/winelingo.app/"
       ]
     },
     {
@@ -439,6 +439,22 @@
   .paths-note{max-width:640px; margin:26px auto 0; text-align:center; font-size:14px; color:rgba(246,234,219,.6)}
   .paths-note strong{color:rgba(246,234,219,.85); font-weight:600}
   #start-here + #reviews.dark-band{padding-top:56px}
+  /* Come back tomorrow: the games and the habit loop, between the ways in and the reviews. */
+  #come-back.dark-band{padding:56px 0 40px}
+  #come-back .section-head{margin-bottom:36px}
+  #come-back .section-head p.cb-intro{max-width:56ch; margin:14px auto 0; color:rgba(246,234,219,.72); font-size:17px; line-height:1.55}
+  .habit-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; list-style:none; margin:0; padding:0}
+  .habit{display:flex; flex-direction:column; gap:8px; padding:24px 22px 22px; border-radius:var(--r-card); border:1px solid rgba(246,234,219,.12); background:rgba(246,234,219,.045)}
+  .habit .path-ico{margin-bottom:6px}
+  .habit h3{font:600 21px/1.2 var(--font-display); color:#FFF6EC; margin:0}
+  .habit p{margin:0; color:rgba(246,234,219,.72); font-size:15px; line-height:1.5}
+  .habit-get{display:flex; align-items:center; justify-content:center; gap:14px 26px; flex-wrap:wrap; margin-top:30px; text-align:center}
+  .habit-get .badge-link img{height:48px; display:block}
+  .habit-get p{margin:0; color:rgba(246,234,219,.6); font-size:14.5px}
+  .habit-get a.habit-web{color:#E8C877; font-weight:600}
+  #come-back + #reviews.dark-band{padding-top:56px}
+  @media (max-width:1000px){ .habit-grid{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:560px){ #come-back.dark-band{padding:44px 0 28px} .habit-grid{grid-template-columns:1fr} .habit{padding:20px 18px 18px} }
   @media (max-width:1000px){ .path-grid{grid-template-columns:repeat(2,1fr)} }
   @media (max-width:560px){ #start-here.dark-band{padding:64px 0 28px} .path-grid{grid-template-columns:1fr} .path{padding:20px 18px 18px} }
 
@@ -561,7 +577,7 @@ setInterval(function(){if(!document.hidden)tick()},60000);})();
     <div class="hs-copy" id="hs-hero">
       <span class="hs-eyebrow">Vinappen til iPhone</span>
       <h1 data-pagefind-weight="10">Bliv den, der <em>kender</em> vinen.</h1>
-      <p class="hs-lede">Korte lektioner, en etiketscanner og en smagsprofil, der lærer dig at kende. Winelingo gør hver flaske til en historie, du kan fortælle.</p>
+      <p class="hs-lede">Lavet til begyndere: korte lektioner fra dit allerførste glas, en etiketscanner og en smagsprofil, der lærer dig at kende. Winelingo gør hver flaske til en historie, du kan fortælle.</p>
       <div class="hs-ctas">
         <a href="https://apps.apple.com/app/id6785896824"><img src="/assets/appstore-badge-white.svg" alt="Hent i App Store"></a>
         <a class="hs-web-link" href="/da/vinkursus/">Start gratis i browseren →</a>
@@ -648,6 +664,47 @@ setInterval(function(){if(!document.hidden)tick()},60000);})();
   </div>
 </section>
 
+<!-- ============ COME BACK TOMORROW: games and the habit loop ============ -->
+<section class="section dark-band" id="come-back" aria-labelledby="come-back-h">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow center">Spil</p>
+      <h2 id="come-back-h">En grund til at komme tilbage i morgen</h2>
+      <p class="cb-intro">Vin sætter sig fast, når det bliver en lille daglig vane. Under Spil i appen er der noget nyt at spille hver dag.</p>
+    </div>
+    <ul class="habit-grid">
+      <li class="habit">
+        <span class="path-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="8" width="5.5" height="8" rx="1.2"/><rect x="9.25" y="8" width="5.5" height="8" rx="1.2"/><rect x="16" y="8" width="5.5" height="8" rx="1.2"/><path d="M4.5 12.5h1.5M11.25 12.5h1.5"/></svg></span>
+        <span class="path-k">Hver dag</span>
+        <h3>Dagens vinord</h3>
+        <p>Ét skjult vinord om dagen og seks forsøg. Alle får det samme ord, og bagefter får du en kort lektion om det.</p>
+      </li>
+      <li class="habit">
+        <span class="path-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></svg></span>
+        <span class="path-k">Lær kortet</span>
+        <h3>Vinkortet</h3>
+        <p>Sæt nålen på et vindistrikt, læs kortet om det, og svar så på tre spørgsmål.</p>
+      </li>
+      <li class="habit">
+        <span class="path-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v4.5a4 4 0 0 1-8 0Z"/><path d="M8 5.5H5.2A2.2 2.2 0 0 0 7.6 9M16 5.5h2.8A2.2 2.2 0 0 1 16.4 9"/><path d="M12 12.5V16M9 20h6M10 16h4v4h-4z"/></svg></span>
+        <span class="path-k">Med venner</span>
+        <h3>Ugens liga og dyster</h3>
+        <p>Dine lektioner og spil giver point i en liga, der slutter hver søndag ved midnat. Eller udfordr en ven til en dyst, én tur ad gangen.</p>
+      </li>
+      <li class="habit">
+        <span class="path-ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-3.6 0-6-2.5-6-5.8 0-3.6 3-5.2 3.6-8.7 2 1.1 3.1 2.8 3.2 4.6 1-.8 1.6-2 1.7-3.4 2.4 1.7 3.5 4.5 3.5 7.4C18 18.5 15.6 21 12 21Z"/><path d="M12 21c-1.5 0-2.6-1.1-2.6-2.6 0-1.7 1.4-2.4 2.6-4 1.2 1.6 2.6 2.3 2.6 4 0 1.5-1.1 2.6-2.6 2.6Z"/></svg></span>
+        <span class="path-k">Hold den i live</span>
+        <h3>Din stime</h3>
+        <p>Din stime tæller, hvor mange dage i træk du lærer noget. Du kan også holde en stime i live sammen med en ven.</p>
+      </li>
+    </ul>
+    <div class="habit-get">
+      <a class="badge-link" href="https://apps.apple.com/app/id6785896824" data-cta="habit-games"><img src="/assets/appstore-badge-white.svg" alt="Hent Winelingo i App Store" width="144" height="48" loading="lazy"></a>
+      <p>Spillene er i iPhone-appen. <a class="habit-web" href="/da/vinquiz/">Eller tag en gratis vinquiz i din browser →</a></p>
+    </div>
+  </div>
+</section>
+
 <!-- ============ REVIEWS ============ -->
 <section class="section dark-band" id="reviews">
   <div class="wrap">
@@ -683,10 +740,10 @@ setInterval(function(){if(!document.hidden)tick()},60000);})();
       <p class="eyebrow reveal">Verden rundt</p>
       <h2 class="reveal">Vinelskere overalt</h2>
       <p class="reveal d1">Folk læser winelingo.app fra hele verden. Hver lysende prik er et land, et besøg kom fra, og hver ring et land, hvor nogen har hentet appen.</p>
-      <div class="globe-stats" data-vg-ready="false">
-        <p class="globe-big"><span data-vg="visitors"></span> <span data-vg-unit="visitors" data-one="besøg" data-many="besøg">besøg</span></p>
-        <p class="globe-sub">fra <span data-vg="countries"></span> <span data-vg-unit="countries" data-one="land" data-many="lande">lande</span><span data-vg-when-active hidden> · <span data-vg="active"></span> her lige nu</span></p>
-        <p class="globe-dl" data-vg-when-downloads hidden><span data-vg="downloads"></span> <span data-vg-unit="downloads" data-one="download" data-many="downloads">downloads</span> af appen fra <span data-vg="download-countries"></span> <span data-vg-unit="download-countries" data-one="land" data-many="lande">lande</span></p>
+      <div class="globe-stats" data-vg-ready="true">
+        <p class="globe-big"><span data-vg="visitors">3.157</span> <span data-vg-unit="visitors" data-one="besøg" data-many="besøg">besøg</span></p>
+        <p class="globe-sub">fra <span data-vg="countries">120</span> <span data-vg-unit="countries" data-one="land" data-many="lande">lande</span><span data-vg-when-active hidden> · <span data-vg="active"></span> her lige nu</span></p>
+        <p class="globe-dl" data-vg-when-downloads><span data-vg="downloads">199</span> <span data-vg-unit="downloads" data-one="download" data-many="downloads">downloads</span> af appen fra <span data-vg="download-countries">30</span> <span data-vg-unit="download-countries" data-one="land" data-many="lande">lande</span></p>
         <p class="globe-legend" data-vg-when-downloads hidden role="group" aria-label="Fremhæv på globussen"><button type="button" class="lg-btn" data-vg-focus="visits"><span class="lg lg-dot" aria-hidden="true"></span>Besøg på sitet</button><button type="button" class="lg-btn" data-vg-focus="downloads"><span class="lg lg-ring" aria-hidden="true"></span>Downloads af appen</button></p>
         <p class="globe-note">Besøg tælles anonymt, ét pr. browsersession: vi gemmer landet og antallet, intet andet. Ingen cookies, ingen IP-adresser. Downloads er første-gangs-downloads af Winelingo fra App Store, fra Apples daglige rapport.</p>
       </div>
@@ -717,7 +774,7 @@ setInterval(function(){if(!document.hidden)tick()},60000);})();
         <a href="/da/restauranter/">Personaletræning</a><a href="/partner/">Indløs en holdkode</a><a href="mailto:hello@winelingo.app?subject=Winelingo%20til%20vores%20hold">Book en demo</a>
       </div>
       <div class="foot-col"><h3>Winelingo</h3>
-        <a href="/about/" hreflang="en">Om os</a><a href="/pricing/" hreflang="en">Priser</a><a href="/faq/" hreflang="en">Spørgsmål og svar</a><a href="/compare/" hreflang="en">Sammenlign vinapps</a><a href="/support/" hreflang="en">Hjælp</a><a href="/privacy">Privatlivspolitik</a><a href="/terms">Vilkår</a><a href="mailto:hello@winelingo.app">Kontakt</a>
+        <a href="/about/" hreflang="en">Om os</a><a href="/editorial-standards/" hreflang="en">Sådan skriver vi</a><a href="/pricing/" hreflang="en">Priser</a><a href="/faq/" hreflang="en">Spørgsmål og svar</a><a href="/compare/" hreflang="en">Sammenlign vinapps</a><a href="/support/" hreflang="en">Hjælp</a><a href="/privacy">Privatlivspolitik</a><a href="/terms">Vilkår</a><a href="mailto:hello@winelingo.app">Kontakt</a>
       </div>
     </div>
     <div class="foot-bottom">

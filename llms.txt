@@ -105,4 +105,5 @@
 
 ## About
 - [About Winelingo and Jonas Egeskov](https://winelingo.app/about/)
+- [How we write our guides](https://winelingo.app/editorial-standards/): who writes the guides (Jonas Egeskov, with AI assistance), how they are fact-checked against primary sources, and how to report a mistake.
 - [Support](https://winelingo.app/support/)

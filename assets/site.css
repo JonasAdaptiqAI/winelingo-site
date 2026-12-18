@@ -196,6 +196,9 @@ section{position:relative}
 .facts .fact.wide{grid-column:1 / -1}
 .facts .fact dt{font-size:11px; font-weight:700; letter-spacing:.09em; text-transform:uppercase; color:var(--muted); margin:0 0 5px}
 .facts .fact dd{margin:0; font-size:15.5px; color:var(--ink); font-weight:500; line-height:1.4}
+/* Answer first (scripts/build-answer-first.mjs): the fact grid as a sentence, above the grid. */
+.answer-first p{margin:28px 0 18px; font-size:18px; line-height:1.6; color:var(--ink)}
+@media (max-width:560px){ .answer-first p{font-size:17px; margin:22px 0 14px} }
 .pairs h2{font-size:22px; color:var(--wine-deep); margin-bottom:14px}
 .pairwrap{display:flex; flex-wrap:wrap; gap:10px}
 .pairpill{background:var(--paper-raised); border:1px solid var(--line); border-radius:var(--r-pill); padding:9px 16px; font-size:14.5px; color:var(--ink); box-shadow:var(--shadow-sm)}
