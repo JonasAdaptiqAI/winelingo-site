@@ -827,8 +827,8 @@
     "iPhone"
    ],
    "price": {
-    "free_tier": "The listing's 'What is free' list: 'Wine 101 and Bubbles 101, start to finish', 'Lesson 1 of every other course' and 'One guided tasting each month'.",
-    "paid": "Sommy Premium is listed at $8.99 and $49.99 (the listing says 'monthly or annual' but does not label which price is which). Course packs are sold separately from $12.99 to $29.99, for example 'California Wines' at $19.99 and 'Italy pack' at $29.99.",
+    "free_tier": "The listing's free list (version 1.1.1): 'Every Bubbles 101 lesson', 'The first lessons of Wine 101' and 'Lesson 1 of every other course'.",
+    "paid": "Sommy Premium is listed at $8.99 and $59.99 (the listing says 'monthly or annual' but does not label which price is which). Course packs are sold separately from $12.99 to $29.99.",
     "source": "https://apps.apple.com/us/app/id6761226260"
    },
    "features": {
@@ -859,7 +859,7 @@
    },
    "limits_or_tradeoffs": [
     "The App Store marks it 'Only for iPhone'; the website says Android is not released yet and offers a waitlist (source: https://sommy.wine).",
-    "Only Wine 101 and Bubbles 101 are free in full; every other course opens with one free lesson (source: https://apps.apple.com/us/app/id6761226260).",
+    "Only Bubbles 101 is free in full; Wine 101 opens with its first lessons free and every other course with one free lesson (source: https://apps.apple.com/us/app/id6761226260).",
     "Besides the subscription, some courses are sold as separate purchases of $12.99 to $29.99 (source: https://apps.apple.com/us/app/id6761226260).",
     "The exam path is described as 'Exam prep: Level 2' and the listing does not name an exam body such as WSET (source: https://apps.apple.com/us/app/id6761226260).",
     "The app is new: first released 21 August 2026, with 3 ratings on the US App Store on the checked date (source: https://itunes.apple.com/search?term=sommy+wine&country=us&entity=software&limit=15)."
@@ -878,8 +878,8 @@
    ],
    "short": {
     "best": "Short daily lessons on a chosen path, on iPhone",
-    "free": "Wine 101 and Bubbles 101, plus lesson 1 of other courses",
-    "paid": "Premium listed at $8.99 and $49.99; course packs from $12.99",
+    "free": "Bubbles 101, the first lessons of Wine 101, lesson 1 of other courses",
+    "paid": "Premium listed at $8.99 and $59.99; course packs from $12.99",
     "notes": {
      "label_scan": "Starts a guided tasting; one a month is free",
      "structured_lessons_or_course": "50+ short stops per path",
@@ -888,7 +888,7 @@
    },
    "lesson_count": "'Each path has 50+ short stops in six stages' (App Store); no total stated",
    "exam_prep": "A 'Level 2 wine exam' path with stages in exam order; no exam body is named and no mock exam is described",
-   "checked": "2026-11-16"
+   "checked": "2026-12-18"
   },
   {
    "id": "vinyo",
