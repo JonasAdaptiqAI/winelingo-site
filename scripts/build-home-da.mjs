@@ -9,6 +9,7 @@
 // slipping through in English. build-chrome.mjs then gives /da/ the Danish header and footer.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
+import { stamp, stamped } from "./visitor-globe/stamp-snapshot.mjs";
 
 const ROOT = new URL("..", import.meta.url).pathname;
 const T = JSON.parse(readFileSync(join(ROOT, "data/home-da.json"), "utf8"));
@@ -32,6 +33,10 @@ en = withAlternates(en, `${SITE}/`);
 writeFileSync(join(ROOT, "index.html"), en);
 
 let da = withAlternates(en, `${SITE}/da/`).replace('<html lang="en"', '<html lang="da"');
+// The globe numbers stamped into index.html (visitor-globe/stamp-snapshot.mjs) are taken out before
+// the text swap, so the Danish snippets still match, and put back afterwards in Danish number format.
+const snapshot = stamped(en);
+da = da.replace(/(<span data-vg="[\w-]+">)[^<]*(<\/span>)/g, "$1$2");
 
 // Head: title, description and the social cards.
 const setMeta = (html, attr, key, val) => html.replace(new RegExp(`(<meta ${attr}="${key}" content=")[^"]*(")`), `$1${escAttr(val)}$2`);
@@ -68,6 +73,7 @@ if (missing.size) {
   console.error("Untranslated on the Danish homepage (add them to data/home-da.json):\n  " + [...missing].join("\n  "));
   process.exit(1);
 }
+if (snapshot) da = stamp(da, snapshot, "da");
 mkdirSync(join(ROOT, "da"), { recursive: true });
 writeFileSync(join(ROOT, "da/index.html"), da);
 console.log("Built /da/ from index.html");

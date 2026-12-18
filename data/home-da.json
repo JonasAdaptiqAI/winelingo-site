@@ -39,7 +39,6 @@
     "Be the one who": "Bliv den, der",
     "knows": "kender",
     "the wine.": "vinen.",
-    "Short lessons, a label scanner and a palate that learns you. Winelingo turns every bottle into a story you can tell.": "Korte lektioner, en etiketscanner og en smagsprofil, der lærer dig at kende. Winelingo gør hver flaske til en historie, du kan fortælle.",
     "Start free on the web →": "Start gratis i browseren →",
     "Skip the story": "Spring historien over",
     "A month ago, he’d have said": "For en måned siden havde han sagt",
@@ -105,7 +104,25 @@
     "App downloads": "Downloads af appen",
     "Visits are counted anonymously, one per browser session: we keep the country and the count, nothing else. No cookies, no IP addresses. Downloads are first-time App Store downloads of Winelingo, from Apple’s daily report.": "Besøg tælles anonymt, ét pr. browsersession: vi gemmer landet og antallet, intet andet. Ingen cookies, ingen IP-adresser. Downloads er første-gangs-downloads af Winelingo fra App Store, fra Apples daglige rapport.",
     "Now you know": "Nu ved du,",
-    "what you’re pouring.": "hvad du skænker."
+    "what you’re pouring.": "hvad du skænker.",
+    "Built for beginners: short lessons from your very first glass, a label scanner and a palate that learns you. Winelingo turns every bottle into a story you can tell.": "Lavet til begyndere: korte lektioner fra dit allerførste glas, en etiketscanner og en smagsprofil, der lærer dig at kende. Winelingo gør hver flaske til en historie, du kan fortælle.",
+    "Games": "Spil",
+    "A reason to come back tomorrow": "En grund til at komme tilbage i morgen",
+    "Wine sticks when it becomes a small daily habit. The Games tab in the app gives you something new to play every day.": "Vin sætter sig fast, når det bliver en lille daglig vane. Under Spil i appen er der noget nyt at spille hver dag.",
+    "Every day": "Hver dag",
+    "Today’s wine word": "Dagens vinord",
+    "One hidden wine word a day and six tries. Everyone gets the same word, and a short lesson about it follows.": "Ét skjult vinord om dagen og seks forsøg. Alle får det samme ord, og bagefter får du en kort lektion om det.",
+    "Learn the map": "Lær kortet",
+    "Wine map": "Vinkortet",
+    "Drop a pin on a wine district, read its card, then answer three questions about it.": "Sæt nålen på et vindistrikt, læs kortet om det, og svar så på tre spørgsmål.",
+    "With friends": "Med venner",
+    "Weekly league and duels": "Ugens liga og dyster",
+    "Your lessons and games earn points in a league that ends every Sunday at midnight. Or challenge a friend to a duel, one turn at a time.": "Dine lektioner og spil giver point i en liga, der slutter hver søndag ved midnat. Eller udfordr en ven til en dyst, én tur ad gangen.",
+    "Keep it going": "Hold den i live",
+    "Streaks": "Din stime",
+    "Your streak counts the days in a row you learn something. Keep one going with a friend, too.": "Din stime tæller, hvor mange dage i træk du lærer noget. Du kan også holde en stime i live sammen med en ven.",
+    "The games are in the iPhone app.": "Spillene er i iPhone-appen.",
+    "Or take a free wine quiz in your browser →": "Eller tag en gratis vinquiz i din browser →"
   },
   "attr": {
     "Winelingo, in a scroll": "Winelingo, fortalt mens du scroller",
@@ -115,7 +132,8 @@
     "QR code that opens Winelingo on the App Store": "QR-kode, der åbner Winelingo i App Store",
     "5 out of 5 stars": "5 ud af 5 stjerner",
     "Highlight on the globe": "Fremhæv på globussen",
-    "The Winelingo wine page for Château de la Lanterne 2020: red, Cabernet Sauvignon, Merlot and Cabernet Franc from the Médoc, and why it tastes this way": "Winelingos vinside for Château de la Lanterne 2020: rød, Cabernet Sauvignon, Merlot og Cabernet Franc fra Médoc, og hvorfor den smager sådan"
+    "The Winelingo wine page for Château de la Lanterne 2020: red, Cabernet Sauvignon, Merlot and Cabernet Franc from the Médoc, and why it tastes this way": "Winelingos vinside for Château de la Lanterne 2020: rød, Cabernet Sauvignon, Merlot og Cabernet Franc fra Médoc, og hvorfor den smager sådan",
+    "Download Winelingo on the App Store": "Hent Winelingo i App Store"
   },
   "html": [
     [

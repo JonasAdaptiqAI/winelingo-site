@@ -79,7 +79,7 @@ const FOOTER = `<footer class="site-footer" data-pagefind-ignore="all">
         <a href="/business/">Staff training</a><a href="/partner/">Redeem a team code</a><a href="mailto:hello@winelingo.app?subject=Winelingo%20for%20our%20team">Book a demo</a>
       </div>
       <div class="foot-col"><h3>Company</h3>
-        <a href="/about/">About</a><a href="/pricing/">Pricing</a><a href="/faq/">FAQ</a><a href="/compare/">Compare wine apps</a><a href="/support/">Support</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Use</a><a href="mailto:hello@winelingo.app">Contact</a>
+        <a href="/about/">About</a><a href="/editorial-standards/">How we write</a><a href="/pricing/">Pricing</a><a href="/faq/">FAQ</a><a href="/compare/">Compare wine apps</a><a href="/support/">Support</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Use</a><a href="mailto:hello@winelingo.app">Contact</a>
       </div>
     </div>
     <div class="foot-bottom">
@@ -107,7 +107,7 @@ const FOOTER_DA = `<footer class="site-footer" data-pagefind-ignore="all">
         <a href="/da/restauranter/">Personaletræning</a><a href="/partner/">Indløs en holdkode</a><a href="mailto:hello@winelingo.app?subject=Winelingo%20til%20vores%20hold">Book en demo</a>
       </div>
       <div class="foot-col"><h3>Winelingo</h3>
-        <a href="/about/" hreflang="en">Om os</a><a href="/pricing/" hreflang="en">Priser</a><a href="/faq/" hreflang="en">Spørgsmål og svar</a><a href="/compare/" hreflang="en">Sammenlign vinapps</a><a href="/support/" hreflang="en">Hjælp</a><a href="/privacy">Privatlivspolitik</a><a href="/terms">Vilkår</a><a href="mailto:hello@winelingo.app">Kontakt</a>
+        <a href="/about/" hreflang="en">Om os</a><a href="/editorial-standards/" hreflang="en">Sådan skriver vi</a><a href="/pricing/" hreflang="en">Priser</a><a href="/faq/" hreflang="en">Spørgsmål og svar</a><a href="/compare/" hreflang="en">Sammenlign vinapps</a><a href="/support/" hreflang="en">Hjælp</a><a href="/privacy">Privatlivspolitik</a><a href="/terms">Vilkår</a><a href="mailto:hello@winelingo.app">Kontakt</a>
       </div>
     </div>
     <div class="foot-bottom">
@@ -125,6 +125,15 @@ const MOTION = '<script src="/assets/motion.js" defer></script>';
 // Pages with the glossary tab bar opt in to cross-page view transitions, so the tab highlight slides
 // to the new tab. It has to be in the page itself: both the page you leave and the one you land on must opt in.
 const VT = '<style data-vt>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>';
+
+// Every byline links to the editorial standards page (who writes the guides, how they are checked,
+// how to report a mistake). Added after the date, once.
+const BYLINE = /(<p class="byline">By <a href="\/about\/">Jonas Egeskov<\/a> · Updated <time[^>]*>[^<]*<\/time>)(<\/p>)/g;
+const EDITORIAL = ' · <a href="/editorial-standards/">How we write</a>';
+// Pages that carry no Organization in their JSON-LD get a small one pointing at the homepage's
+// full entity (same @id), so every indexable page names its publisher. Noindex pages are left alone.
+const ORG = '<script type="application/ld+json">\n{"@context":"https://schema.org","@type":"Organization","@id":"https://winelingo.app/#organization","name":"Winelingo","url":"https://winelingo.app/","logo":"https://winelingo.app/assets/icon-512.png","email":"hello@winelingo.app","sameAs":["https://apps.apple.com/app/id6785896824","https://www.instagram.com/winelingo.app/"]}\n</script>';
+const hasOrg = (html) => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].some((m) => /"@type"\s*:\s*"Organization"/.test(m[1]));
 
 function* pages(dir) {
   for (const name of readdirSync(dir)) {
@@ -146,6 +155,8 @@ for (const file of pages(ROOT)) {
   if (html.includes('class="site-header"') && !html.includes(READ)) html = html.replace("</body>", `${READ}\n</body>`);
   if (html.includes('class="tabbar') && !html.includes(VT)) html = html.replace("</head>", `${VT}\n</head>`);
   if (html.includes('class="site-header"') && !html.includes(MOTION)) html = html.replace("</body>", `${MOTION}\n</body>`);
+  if (!path.startsWith("editorial-standards/")) html = html.replace(BYLINE, (m, head, close) => (m.includes("/editorial-standards/") ? m : head + EDITORIAL + close));
+  if (html.includes('class="site-header"') && html.includes("</head>") && !/<meta name="robots" content="[^"]*noindex/.test(html) && !hasOrg(html)) html = html.replace("</head>", `${ORG}\n</head>`);
   // Search: a page's own title should beat pages that only mention the word.
   html = html.replace(/<h1(?![^>]*data-pagefind-weight)(?=[\s>])/, '<h1 data-pagefind-weight="10"');
   // The App Store band repeats on hundreds of pages; keep it out of the search index.
