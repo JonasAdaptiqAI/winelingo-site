@@ -79,6 +79,60 @@
         "Scan the label and Winelingo shows the wine’s body, tannin and acidity, then explains what you are tasting. Free to download on the App Store."
       ]
     },
+    "learn/french-grape-varieties/index.html": {
+      "lesson": "374684d1-e0aa-4524-a76d-720efb03392d",
+      "hook": "A French label names a place, not a grape. This lesson teaches you to read the whole label, so the table below starts to make sense.",
+      "before": "<h2>Which grape is in which French wine?</h2>",
+      "band": [
+        "Which grape is in this French wine?",
+        "Scan the label and Winelingo tells you what the wine is, which grapes are in it and how it tastes, in plain words. Free to download on the App Store."
+      ]
+    },
+    "learn/dry-sparkling-wine/index.html": {
+      "lesson": "05a9a73c-2b4f-47e3-8d6c-c796c9944fcd",
+      "hook": "Bubbles, sweetness and strength in one short lesson, so Brut and Extra Dry stop being a guess.",
+      "before": "<h2>Why Extra Dry is sweeter than Brut</h2>",
+      "band": [
+        "Is this sparkling wine dry?",
+        "Scan the label and Winelingo shows the wine’s sweetness, body and acidity, then explains what you are tasting. Free to download on the App Store."
+      ]
+    },
+    "learn/cabernet-tasting-notes/index.html": {
+      "lesson": "846abba3-91f6-4bb8-b2d0-05155e77868f",
+      "hook": "Noticing blackcurrant and tannin is half the job; saying it is the other half. This lesson teaches you to write a simple tasting note.",
+      "before": "<h2>Cabernet vs Merlot</h2>",
+      "band": [
+        "Cabernet or Merlot?",
+        "Scan the label and Winelingo shows the wine’s body, tannin and acidity, then explains what you are tasting. Free to download on the App Store."
+      ]
+    },
+    "learn/is-moscato-sweet/index.html": {
+      "lesson": "8a8a87bb-5b7b-43ef-8d3c-6f14fe6a4316",
+      "hook": "A grapey smell is not the same as sugar. This lesson teaches you to tell sweet from dry in the glass.",
+      "before": "<h2>How sweet is each style of Moscato?</h2>",
+      "band": [
+        "Is this bottle sweet or dry?",
+        "Scan the label and Winelingo shows the wine’s sweetness, body, tannin and acidity, then explains what you are tasting. Free to download on the App Store."
+      ]
+    },
+    "learn/muscadine-grapes/index.html": {
+      "lesson": "45d7d75c-3229-4520-a10b-a29d10fa38d6",
+      "hook": "Muscadines are the odd one out. This lesson introduces the eight grapes that fill most wine lists, so you know what they are being compared with.",
+      "before": "<h2>Bronze and black muscadines</h2>",
+      "band": [
+        "What grape is in this bottle?",
+        "Scan any label and Winelingo tells you the grape, the style and how the wine tastes, in plain words. Free to download on the App Store."
+      ]
+    },
+    "learn/semi-sweet-italian-wine/index.html": {
+      "lesson": "8a8a87bb-5b7b-43ef-8d3c-6f14fe6a4316",
+      "hook": "Amabile on the label is a promise of sweetness. This lesson teaches you to taste where a wine sits between dry and sweet.",
+      "before": "<h2>The semi-sweet Italian wines to know</h2>",
+      "band": [
+        "Is this Italian wine sweet?",
+        "Scan the label and Winelingo shows the wine’s sweetness, body and acidity, then explains what you are tasting. Free to download on the App Store."
+      ]
+    },
     "learn/sweet-red-wine/index.html": {
       "lesson": "8a8a87bb-5b7b-43ef-8d3c-6f14fe6a4316",
       "hook": "A fruity red and a sweet red are not the same thing. This lesson teaches you to tell dry from sweet in the glass.",
