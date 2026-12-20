@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<title>Admin · Winelingo</title>
+<meta name="theme-color" content="#7b1e3b">
+<meta name="color-scheme" content="light">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="/admin/admin.css?v=1">
+</head>
+<body>
+<!--
+  Winelingo admin (docs/PARTNER-BYGGEPLAN.md, block M). Not linked from the site, not indexed, no
+  analytics. Data comes only from the admin_* functions (migration 0189), which check that the
+  logged-in account is in admin_owners. Without that account the page shows nothing.
+  ?demo=1 shows EXAMPLE data from /admin/demo.json (made by prototype/supabase/scripts/admin-demo.mjs).
+-->
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="/admin/">Winelingo <span>admin</span></a>
+    <div class="who" id="who" hidden>
+      <span id="who-email"></span>
+      <button type="button" class="link" id="logout">Log ud</button>
+    </div>
+  </div>
+</header>
+
+<div class="demo-banner" id="demo-banner" hidden>
+  <strong>EKSEMPELDATA.</strong> Opdigtede personer, bedømmelser, scanninger og klik, kørt gennem de rigtige funktioner. Intet her er rigtige tal.
+  <a href="/admin/">Til den rigtige side</a>
+</div>
+
+<main id="app" class="wrap" aria-live="polite">
+  <p class="muted" id="boot">Indlæser …</p>
+</main>
+
+<noscript><p class="wrap">Siden kræver JavaScript.</p></noscript>
+<script src="/assets/course/vendor/supabase-2.117.3.js"></script>
+<script src="/admin/admin.js?v=1"></script>
+</body>
+</html>
