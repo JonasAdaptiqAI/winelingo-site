@@ -94,7 +94,7 @@
 - [82 wine region guides](https://winelingo.app/wine-regions/)
 - [15 wine country overviews](https://winelingo.app/countries/)
 - [45 wine style guides](https://winelingo.app/wine-styles/)
-- [Food and wine pairing (131 pairings)](https://winelingo.app/food-and-wine-pairing/)
+- [Food and wine pairing (143 pairings)](https://winelingo.app/food-and-wine-pairing/)
 - [Wine classifications explained (13 systems)](https://winelingo.app/wine-classifications/)
 - [Wine glossary (199 terms)](https://winelingo.app/wine-glossary/)
 
