@@ -18,6 +18,9 @@
       deeper: "Go deeper", again: "Take the test again", all: "All tests", score: "Your score",
       m3: "Excellent. You could run the floor tonight.", m2: "Solid. One more round and it sticks.", m1: "Good start. Read the explanations and try again.",
       appT: "Keep learning in the app", appP: "Scan any label, take short lessons and build your palate. Free to download on the App Store.", appB: "Download Winelingo",
+      webT: "Keep learning in your browser", webP: "The Winelingo wine course runs in any browser, in short interactive lessons, and the first lesson needs no account.", webB: "Start the course free",
+      qrB: "On a computer?", qrP: "Point your iPhone camera here to get the app.",
+      weakT: "Weakest topic: ", weakP: "The Winelingo course has a unit on it, in short interactive lessons. The first units are free.", unit: "See the unit: ",
       bizT: "For restaurants", bizP: "We build tests on your own wine list, so new staff learn exactly the wines you pour. Write to ",
       lvl: ["", "Beginner", "Confident", "Advanced"], qs: "questions" },
     da: { hubH: "Vinquiz og øvetests til sommelier- og WSET-eksamener", hubP: "Gratis tests med en forklaring efter hvert svar: øv dig til WSET- og sommeliereksamener, træn som restaurantpersonale, eller test din vinviden.",
@@ -35,6 +38,8 @@
       deeper: "Nørd dybere", again: "Tag testen igen", all: "Alle tests", score: "Din score",
       m3: "Flot. Du kan tage gulvet i aften.", m2: "Godt fundament. En runde mere, så sidder det.", m1: "God start. Læs forklaringerne og prøv igen.",
       appT: "Lær videre i appen", appP: "Scan en etiket, tag korte lektioner og byg din smag. Gratis at hente i App Store.", appB: "Hent Winelingo",
+      webT: "Lær videre i din browser", webP: "Winelingos vinkursus kører i alle browsere, i korte interaktive lektioner, og første lektion kræver ingen konto.", webB: "Start kurset gratis",
+      qrB: "På en computer?", qrP: "Peg dit iPhone-kamera her for at hente appen.",
       bizT: "Til restauranter", bizP: "Vi bygger tests på jeres eget vinkort, så nyt personale lærer præcis de vine, I skænker. Skriv til ",
       lvl: ["", "Begynder", "Øvet", "Ekspert"], qs: "spørgsmål" },
     de: { hubH: "Weinquiz und Übungstests für WSET und Sommelier", hubP: "Kostenlose Tests mit einer Erklärung nach jeder Antwort: Übung für WSET- und Sommelierprüfungen, Training für Servicekräfte und Weinwissen für alle.",
@@ -47,6 +52,8 @@
       deeper: "Tiefer eintauchen", again: "Test wiederholen", all: "Alle Tests", score: "Dein Ergebnis",
       m3: "Ausgezeichnet. Du bist bereit für den Service.", m2: "Solide. Noch eine Runde, dann sitzt es.", m1: "Guter Anfang. Lies die Erklärungen und versuch es noch einmal.",
       appT: "Lerne weiter in der App", appP: "Scanne jedes Etikett, mache kurze Lektionen und entwickle deinen Gaumen. Kostenlos im App Store.", appB: "Winelingo laden",
+      webT: "Lerne weiter im Browser", webP: "Der Weinkurs von Winelingo läuft in jedem Browser, in kurzen interaktiven Lektionen, und die erste Lektion braucht kein Konto.", webB: "Kurs kostenlos starten",
+      qrB: "Am Computer?", qrP: "Richte die iPhone-Kamera hierauf, um die App zu laden.",
       bizT: "Für Restaurants", bizP: "Wir erstellen Tests zu eurer eigenen Weinkarte, damit neue Mitarbeitende genau eure Weine kennenlernen. Schreibt an ",
       lvl: ["", "Einsteiger", "Fortgeschritten", "Profi"], qs: "Fragen" },
     es: { hubH: "Quiz de vino y tests de práctica para WSET y sumiller", hubP: "Tests gratuitos con una explicación tras cada respuesta: práctica para exámenes de WSET y de sumiller, formación para el personal de sala y cultura del vino para todos.",
@@ -59,6 +66,8 @@
       deeper: "Profundiza", again: "Repetir el test", all: "Todos los tests", score: "Tu puntuación",
       m3: "Excelente. Estás listo para la sala.", m2: "Buena base. Una ronda más y lo tendrás.", m1: "Buen comienzo. Lee las explicaciones y vuelve a intentarlo.",
       appT: "Sigue aprendiendo en la app", appP: "Escanea cualquier etiqueta, haz lecciones cortas y entrena tu paladar. Gratis en la App Store.", appB: "Descargar Winelingo",
+      webT: "Sigue aprendiendo en tu navegador", webP: "El curso de vino de Winelingo funciona en cualquier navegador, en lecciones interactivas cortas, y la primera lección no necesita cuenta.", webB: "Empieza el curso gratis",
+      qrB: "¿En un ordenador?", qrP: "Apunta la cámara del iPhone aquí para descargar la app.",
       bizT: "Para restaurantes", bizP: "Creamos tests sobre vuestra propia carta de vinos, para que el nuevo personal aprenda exactamente los vinos que servís. Escribid a ",
       lvl: ["", "Principiante", "Intermedio", "Avanzado"], qs: "preguntas" }
   };
@@ -68,6 +77,32 @@
   // Languages whose test hub is a page of its own (the same paths as HUBS in build-tests.mjs).
   var HUB_PAGES = { en: "/tests/", da: "/da/vinquiz/" };
   var APP = "https://apps.apple.com/app/id6785896824";
+  // The card after a result. Winelingo is an iPhone app, so only an iPhone (or iPad) gets the App
+  // Store; a computer or an Android phone gets the wine course in the browser (the first lesson of
+  // the free unit, no account), and a computer also a QR code for the app. Same tests as get-app.js.
+  var ANDROID = /Android/i.test(navigator.userAgent || "");
+  var DESKTOP = !ANDROID && !!window.matchMedia && window.matchMedia("(hover:hover) and (pointer:fine) and (min-width:901px)").matches;
+  var DEVICE = ANDROID ? "android" : DESKTOP ? "desktop" : "phone";
+  var FIRST = "d7170656-caab-47b9-85c2-d15fbf5fc6b1";
+  function courseHref(lang) { return "/course/?try=" + FIRST + (/^(da|es|de)$/.test(lang) ? "&lang=" + lang : "") + "&src=cta-test-result"; }
+  // Exam-practice topics (English only) that have a unit in the course, for "Weakest topic: …".
+  var GRAPES = [["/course/red-wine-grapes/", "Red wine grapes"], ["/course/white-wine-grapes/", "White wine grapes"]];
+  var FR = [["/course/french-wine/", "French wine"]], FORT = [["/course/dessert-wine-and-digestifs/", "After dinner: dessert wine and port"]];
+  var UNITS = {
+    "Grapes": GRAPES, "Winemaking": [["/course/how-wine-is-made/", "How wine is made"]],
+    "Viticulture": [["/course/in-the-vineyard/", "In the vineyard"]], "Vineyard factors": [["/course/in-the-vineyard/", "In the vineyard"]],
+    "Labelling terms": [["/course/reading-wine-labels/", "Reading wine labels"]],
+    "Service": [["/course/serving-wine/", "Serving wine"]], "Storage and service": [["/course/serving-wine/", "Serving wine"]],
+    "Food and wine": [["/course/food-and-wine-pairing/", "Food and wine pairing"]],
+    "Fortified": FORT, "Fortified wine": FORT, "Sweet wine": FORT, "Port": [["/course/portuguese-wine/", "Portuguese wine"]], "Madeira": [["/course/portuguese-wine/", "Portuguese wine"]],
+    "France": FR, "Bordeaux": FR, "Burgundy": FR, "Loire": FR, "Northern Rhône": FR, "Alsace": FR, "Champagne": FR,
+    "Italy": [["/course/italian-wine/", "Italian wine"]], "Prosecco": [["/course/italian-wine/", "Italian wine"]],
+    "Spain": [["/course/spanish-wine/", "Spanish wine"]], "Sherry": [["/course/spanish-wine/", "Spanish wine"]],
+    "Germany": [["/course/german-wine/", "German wine"]], "Austria": [["/course/austrian-wine/", "Austrian wine"]],
+    "USA": [["/course/american-wine/", "American wine"]], "Australia": [["/course/australian-wine/", "Australian wine"]],
+    "New Zealand": [["/course/new-zealand-wine/", "New Zealand wine"]], "South Africa": [["/course/south-african-wine/", "South African wine"]],
+    "Chile": [["/course/chilean-wine/", "Chilean wine"]], "Argentina": [["/course/argentinian-wine/", "Argentinian wine"]]
+  };
 
   function pickLang(available) {
     var q = new URLSearchParams(location.search).get("lang");
@@ -304,6 +339,8 @@
       if (order.length < 2) return null;
       // Weakest first, and only the eight weakest: past that it stops being a study list.
       order.sort(function (a, b) { return m[a].ok / m[a].n - m[b].ok / m[b].n || m[b].n - m[a].n; });
+      // The weakest topic with a course unit, if it was not answered perfectly.
+      for (var w = 0; w < order.length && !weak; w++) if (UNITS[order[w]] && m[order[w]].ok < m[order[w]].n) weak = order[w];
       return el("div", { cls: "qz-topics" }, [el("h3", { text: u("byTopic") })].concat(order.slice(0, 8).map(function (t) {
         var bar = el("span", { cls: "qz-tbar" }, [el("i")]); bar.firstChild.style.width = (m[t].ok / m[t].n * 100) + "%";
         return el("div", { cls: "qz-trow" }, [el("span", { text: t }), bar, el("b", { text: m[t].ok + "/" + m[t].n })]);
@@ -323,8 +360,32 @@
       })));
     }
 
+    var weak = null; // set by topics()
+    function nextStep() {
+      var go = DEVICE === "phone"
+        ? el("a", { cls: "btn btn-primary", href: APP, text: u("appB") })
+        : el("a", { cls: "btn btn-primary", href: courseHref(lang), text: u("webB") });
+      go.setAttribute("data-cta", "test-result");
+      if (DEVICE !== "phone") go.setAttribute("data-course-cta", DEVICE); // counted as course-click by get-app.js
+      var units = weak && lang === "en" ? UNITS[weak] : null;
+      var kids = units
+        ? [el("h3", { text: u("weakT") + weak }), el("p", { text: u("weakP") })]
+        : [el("h3", { text: DEVICE === "phone" ? u("appT") : u("webT") }), el("p", { text: DEVICE === "phone" ? u("appP") : u("webP") })];
+      var row = [go];
+      (units || []).forEach(function (x) {
+        var a = el("a", { cls: "btn btn-ghost", href: x[0], text: u("unit") + x[1] });
+        a.setAttribute("data-cta", "test-unit");
+        row.push(a);
+      });
+      kids.push(el("div", { cls: "qz-row" }, row));
+      if (DEVICE === "desktop") kids.push(el("div", { cls: "qr-card" }, [
+        el("img", { src: "/assets/qr-get.svg", alt: "QR code that opens Winelingo on the App Store", width: "80", height: "80" }),
+        el("span", { cls: "qr-txt" }, [el("b", { text: u("qrB") }), " " + u("qrP")])
+      ]));
+      return el("div", { cls: "qz-cta" }, kids);
+    }
     function done(timeUp) {
-      card.dataset.state = "done";
+      card.dataset.state = "done"; weak = null;
       var n = T().questions.length, pct = Math.round(score / n * 100), e = data.exam;
       i = n; drawProg();
       saveBest(data.slug, score, n);
@@ -342,7 +403,7 @@
         topics(),
         mode === "exam" ? review() : null,
         el("div", { cls: "qz-row" }, [again, el("a", { cls: "btn btn-ghost", href: HUB_PAGES[lang] || "/tests/?lang=" + lang, text: u("all") })]),
-        el("div", { cls: "qz-cta" }, [el("h3", { text: u("appT") }), el("p", { text: u("appP") }), el("a", { cls: "btn btn-primary", href: APP, text: u("appB") })]),
+        nextStep(),
         el("div", { cls: "qz-biz" }, [el("h3", { text: u("bizT") }), el("p", null, [u("bizP"), mail, "."])])
       ].filter(Boolean));
     }
