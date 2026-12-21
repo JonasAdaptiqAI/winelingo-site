@@ -550,3 +550,15 @@ the right glass. No credit line. The remaining pairing pages follow in wave 2.
 | pairing-toad-in-the-hole.jpg | Toad in the hole with onion gravy and a glass of Beaujolais |
 | pairing-udon.jpg | Udon noodles in dashi broth with a glass of pale dry Riesling |
 | pairing-zuppa-toscana.jpg | Zuppa toscana with sausage, potato and kale and a glass of Chianti Classico |
+| pairing-smoked-salmon.jpg | Smoked salmon with dill on a serving plate | images.unsplash.com/photo-1747633083434-9ad50963593c |
+| pairing-chili.jpg | A bowl of bean chili topped with sour cream and avocado | images.unsplash.com/photo-1658308766948-01c85ade2737 |
+| pairing-caprese-salad.jpg | Caprese salad with sliced tomato, mozzarella and basil | images.unsplash.com/photo-1781567502827-3c671d8cae63 |
+| pairing-steak-tartare.jpg | Steak tartare topped with a raw egg yolk | images.unsplash.com/photo-1571513062809-2ac71eab2656 |
+| pairing-cod.jpg | A white fish fillet in a butter sauce | images.unsplash.com/photo-1689199407130-4694f3f5344e |
+| pairing-duck-confit.jpg | A crisp duck leg on a dark plate | images.unsplash.com/photo-1675718343369-b2e46a5ceeca |
+| pairing-cheesecake.jpg | A slice of plain cheesecake on a dark plate | images.unsplash.com/photo-1524351199678-941a58a3df50 |
+| pairing-calamari.jpg | Fried calamari with a garlic dip and lemon | images.unsplash.com/photo-1682264895449-f75b342cbab6 |
+| pairing-beef-stew.jpg | A bowl of beef stew with potatoes and carrots, with bread | images.unsplash.com/photo-1664741662725-bd131742b7b7 |
+| pairing-creme-brulee.jpg | Crème brûlée in a white ramekin with a caramelised top | images.unsplash.com/photo-1676300184943-09b2a08319a3 |
+| pairing-poke-bowl.jpg | A poke bowl with tuna, avocado, mango and edamame | images.unsplash.com/photo-1768326119231-bf064c1b8fdf |
+| pairing-asparagus.jpg | A bundle of green asparagus on a dark surface | images.unsplash.com/photo-1629875235136-737fef945cfd |
