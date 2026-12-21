@@ -106,6 +106,24 @@
         "Scan the label and Winelingo shows the wine’s body, tannin and acidity, then explains what you are tasting. Free to download on the App Store."
       ]
     },
+    "learn/sweet-white-wine/index.html": {
+      "lesson": "8a8a87bb-5b7b-43ef-8d3c-6f14fe6a4316",
+      "hook": "A fruity white and a sweet white are not the same thing. This lesson teaches you to tell dry from sweet in the glass.",
+      "before": "<h2>Is Riesling sweet? Moscato, Chardonnay, Sauvignon Blanc and Pinot Grigio</h2>",
+      "band": [
+        "Is this white sweet or dry?",
+        "Scan the label and Winelingo shows the wine’s sweetness, body and acidity, then explains what you are tasting. Free to download on the App Store."
+      ]
+    },
+    "learn/wine-and-cheese-pairing/index.html": {
+      "lesson": "b3f3bfef-41a0-4c59-a53c-95c597f1dfd2",
+      "hook": "Most good pairings follow one simple rule. Learn it in five minutes and you can pair almost any dish yourself.",
+      "before": "<h2>Fresh cheese and goat cheese</h2>",
+      "band": [
+        "Which wine for this cheese?",
+        "Scan the label and Winelingo shows what the wine is, how it tastes and what it goes with. Free to download on the App Store."
+      ]
+    },
     "learn/is-moscato-sweet/index.html": {
       "lesson": "8a8a87bb-5b7b-43ef-8d3c-6f14fe6a4316",
       "hook": "A grapey smell is not the same as sugar. This lesson teaches you to tell sweet from dry in the glass.",
