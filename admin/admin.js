@@ -10,6 +10,7 @@
   var HERE = location.origin + "/admin/";
   var DEMO = /[?&]demo=1\b/.test(location.search);
   var LAUNCH = "2026-08-17";                                          // the app's first day in the App Store
+  var LOCALE = "en-GB";
 
   var app = document.getElementById("app");
   var sb = null;
@@ -37,15 +38,20 @@
     el.appendChild(typeof c === "object" ? c : document.createTextNode(String(c)));
   }
   function clear(el) { while (el.firstChild) el.removeChild(el.firstChild); }
-  function num(n) { return n == null ? "–" : Number(n).toLocaleString("da-DK"); }
-  function dec(n) { return n == null ? "–" : Number(n).toLocaleString("da-DK", { minimumFractionDigits: 1, maximumFractionDigits: 1 }); }
-  function pct(a, b) { return b ? Math.round(100 * a / b) + " %" : "–"; }
-  var MONTHS = ["jan.", "feb.", "mar.", "apr.", "maj", "jun.", "jul.", "aug.", "sep.", "okt.", "nov.", "dec."];
-  var MONTHS_LONG = ["januar", "februar", "marts", "april", "maj", "juni", "juli", "august", "september", "oktober", "november", "december"];
+  function num(n) { return n == null ? "–" : Number(n).toLocaleString(LOCALE); }
+  function dec(n) { return n == null ? "–" : Number(n).toLocaleString(LOCALE, { minimumFractionDigits: 1, maximumFractionDigits: 1 }); }
+  function pct(a, b) { return b ? Math.round(100 * a / b) + "%" : "–"; }
+  function plural(n, one, many) { return num(n) + " " + (n === 1 ? one : many); }
+  var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+  var MONTHS_LONG = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
   function day(s, withYear) {
     if (!s) return "–";
     var p = String(s).slice(0, 10).split("-");
-    return Number(p[2]) + ". " + MONTHS[Number(p[1]) - 1] + (withYear ? " " + p[0] : "");
+    return Number(p[2]) + " " + MONTHS[Number(p[1]) - 1] + (withYear ? " " + p[0] : "");
+  }
+  function monthName(s) {                                             // "2026-12-01" → "December 2026"
+    var p = String(s).slice(0, 7).split("-");
+    return MONTHS_LONG[Number(p[1]) - 1] + " " + p[0];
   }
   function todayCph() { return new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Copenhagen" }).format(new Date()); }
   function addDays(iso, n) {
@@ -56,20 +62,20 @@
     var y = new Date(Date.UTC(d.getUTCFullYear(), 0, 4));
     return 1 + Math.round(((d - y) / 864e5 - 3 + ((y.getUTCDay() + 6) % 7)) / 7);
   }
-  var COUNTRY = { DK: "Danmark", SE: "Sverige", NO: "Norge", DE: "Tyskland", GB: "Storbritannien", US: "USA", IT: "Italien",
-    FR: "Frankrig", ES: "Spanien", NL: "Holland", FI: "Finland", IS: "Island", PT: "Portugal", AT: "Østrig", CH: "Schweiz" };
-  function countryName(c) { return c == null || c === "none" ? "Ikke angivet" : (COUNTRY[c] || c); }
-  var LIKED = { fruit: "Frugt", acidity: "Syre", body: "Fylde", oak: "Eg", tannin: "Tannin", sweetness: "Sødme" };
-  var WHERE = { supermarket: "Supermarked", shop: "Vinbutik", restaurant: "Restaurant/bar", online: "Online", gift: "Gave" };
+  var COUNTRY = { DK: "Denmark", SE: "Sweden", NO: "Norway", DE: "Germany", GB: "United Kingdom", US: "USA", IT: "Italy",
+    FR: "France", ES: "Spain", NL: "Netherlands", FI: "Finland", IS: "Iceland", PT: "Portugal", AT: "Austria", CH: "Switzerland" };
+  function countryName(c) { return c == null || c === "none" ? "Not given" : (COUNTRY[c] || c); }
+  var LIKED = { fruit: "Fruit", acidity: "Acidity", body: "Body", oak: "Oak", tannin: "Tannin", sweetness: "Sweetness" };
+  var WHERE = { supermarket: "Supermarket", shop: "Wine shop", restaurant: "Restaurant/bar", online: "Online", gift: "Gift" };
   // buy_clicks.source values (0187)
-  var SCREEN = { wine_page: "Vinens side", after_rating: "Efter bedømmelse", producer: "Producentens side",
-    lesson: "Lektion", club: "Partnerklub", web: "winelingo.app", card: "Kort", other: "Andet" };
-  var TYPE = { producer: "Producent", shop: "Butik", venue: "Bar/restaurant", brand: "Brand" };
-  var STATUS = { lead: "Lead", talking: "I dialog", pilot: "Pilot", active: "Aktiv", paused: "På pause", ended: "Stoppet" };
-  var COLOR = { red: "rød", white: "hvid", rose: "rosé", sparkling: "mousserende", orange: "orange", dessert: "dessert", fortified: "hedvin" };
+  var SCREEN = { wine_page: "Wine page", after_rating: "After rating", producer: "Producer page",
+    lesson: "Lesson", club: "Partner club", web: "winelingo.app", card: "Card", other: "Other" };
+  var TYPE = { producer: "Producer", shop: "Shop", venue: "Bar/restaurant", brand: "Brand" };
+  var STATUS = { lead: "Lead", talking: "Talking", pilot: "Pilot", active: "Active", paused: "Paused", ended: "Ended" };
+  var COLOR = { red: "red", white: "white", rose: "rosé", sparkling: "sparkling", orange: "orange", dessert: "dessert", fortified: "fortified" };
 
   function wineCell(w) {
-    if (!w || !w.name) return h("td", null, h("span", { class: "muted" }, w && w.id === null ? "Ikke en vin (fx glas)" : "Ingen vin"));
+    if (!w || !w.name) return h("td", null, h("span", { class: "muted" }, w && w.id === null ? "Not a wine (e.g. glasses)" : "No wine"));
     var sub = [w.producer, w.vintage, COLOR[w.color]].filter(Boolean).join(" · ");
     return h("td", null, h("div", { class: "wine-name" }, w.name), sub ? h("div", { class: "wine-sub" }, sub) : null);
   }
@@ -110,12 +116,12 @@
       h("tbody", null, rows)));
   }
   function asTable(headers, rows) {
-    return h("details", { class: "as-table" }, h("summary", null, "Vis som tabel"),
+    return h("details", { class: "as-table" }, h("summary", null, "Show as table"),
       tableOf(headers, rows.map(function (r) { return h("tr", null, r.map(function (c, i) { return h("td", { class: headers[i].num ? "num" : null }, c); })); })));
   }
   function barList(items, opts) {
     opts = opts || {};
-    if (!items.length) return h("p", { class: "muted small" }, opts.empty || "Intet i perioden.");
+    if (!items.length) return h("p", { class: "muted small" }, opts.empty || "Nothing in this period.");
     var max = Math.max.apply(null, items.map(function (x) { return x.n; }).concat([1]));
     return h("div", { class: "bars" }, items.map(function (x) {
       return h("div", { class: "row", title: x.tip || (x.label + ": " + num(x.n)) },
@@ -126,65 +132,68 @@
   function shares(items, total) {
     return h("div", { class: "shares" }, items.map(function (x) {
       var p = total ? x.n / total : 0;
-      return h("div", { class: "row", title: x.label + ": " + num(x.n) + " af " + num(total) },
+      return h("div", { class: "row", title: x.label + ": " + num(x.n) + " of " + num(total) },
         h("span", null, x.label),
         h("span", { class: "track" }, h("span", { class: "b", style: "width:" + (p * 100) + "%" })),
         h("span", { class: "n" }, pct(x.n, total)));
     }));
   }
+  function weekTip(r) { return "Week " + weekNo(r.week) + " (from " + day(r.week) + ")"; }
+  function weekCell(r) { return "Week " + weekNo(r.week) + " (" + day(r.week) + ")"; }
+  var NONE = "None in this period.";
 
   // ---------------------------------------------------------------- views
   function viewLogin(note) {
     clear(app);
-    var email = h("input", { type: "email", autocomplete: "email", placeholder: "Din mail", required: true, "aria-label": "Mail" });
-    var pw = h("input", { type: "password", autocomplete: "current-password", placeholder: "Adgangskode", "aria-label": "Adgangskode" });
+    var email = h("input", { type: "email", autocomplete: "email", placeholder: "Your email", required: true, "aria-label": "Email" });
+    var pw = h("input", { type: "password", autocomplete: "current-password", placeholder: "Password", "aria-label": "Password" });
     var msg = h("p", { class: "msg", role: "status" });
-    var send = h("button", { class: "btn", type: "submit" }, "Send login-link");
+    var send = h("button", { class: "btn", type: "submit" }, "Send login link");
     function say(t, ok) { msg.textContent = t; msg.className = "msg " + (ok ? "ok" : "err"); }
     var form = h("form", { onsubmit: function (e) {
       e.preventDefault();
       var e1 = email.value.trim();
-      if (!e1) { say("Skriv din mail."); return; }
-      send.disabled = true; say("Sender …", true);
+      if (!e1) { say("Enter your email."); return; }
+      send.disabled = true; say("Sending …", true);
       sb.auth.signInWithOtp({ email: e1, options: { shouldCreateUser: false, emailRedirectTo: HERE } }).then(function (res) {
         send.disabled = false;
-        if (res.error) say("Det gik ikke: " + res.error.message);
-        else say("Tjek din mail, og åbn linket på denne enhed.", true);
+        if (res.error) say("That didn't work: " + res.error.message);
+        else say("Check your email and open the link on this device.", true);
       });
     } }, email, send, msg);
     var pwBtn = h("button", { class: "btn ghost", type: "button", onclick: function () {
-      if (!email.value.trim() || !pw.value) { say("Skriv både mail og adgangskode."); return; }
-      pwBtn.disabled = true; say("Logger ind …", true);
+      if (!email.value.trim() || !pw.value) { say("Enter both email and password."); return; }
+      pwBtn.disabled = true; say("Logging in …", true);
       sb.auth.signInWithPassword({ email: email.value.trim(), password: pw.value }).then(function (res) {
         pwBtn.disabled = false;
-        if (res.error) say("Forkert mail eller adgangskode.");
+        if (res.error) say("Wrong email or password.");
       });
-    } }, "Log ind");
+    } }, "Log in");
     add(app, h("div", { class: "card login" },
       h("h1", null, "Admin"),
-      h("p", { class: "muted" }, "Kun for ejer-kontoen. Log ind med den mail, du bruger i appen."),
+      h("p", { class: "muted" }, "For the owner account only. Log in with the email you use in the app."),
       note ? h("p", { class: "msg err" }, note) : null,
       form,
-      h("details", null, h("summary", null, "Log ind med adgangskode i stedet"),
+      h("details", null, h("summary", null, "Log in with a password instead"),
         h("div", { style: "display:grid;gap:10px;margin-top:10px" }, pw, pwBtn)),
-      h("p", { class: "muted small", style: "margin-top:16px" }, "Vil du bare se, hvordan siden ser ud? ",
-        h("a", { href: "/admin/?demo=1" }, "Se eksempeldata"), ".")));
+      h("p", { class: "muted small", style: "margin-top:16px" }, "Just want to see what the page looks like? ",
+        h("a", { href: "/admin/?demo=1" }, "See example data"), ".")));
   }
 
   function viewNoAccess() {
     clear(app);
     add(app, h("div", { class: "card login" },
-      h("h1", null, "Ingen adgang"),
-      h("p", null, "Kontoen ", h("strong", null, (S.session && S.session.user.email) || ""), " har ikke adgang til admin-siden."),
-      h("p", { class: "muted small" }, "Adgang styres af tabellen admin_owners i databasen."),
-      h("button", { class: "btn ghost", type: "button", onclick: logout }, "Log ud")));
+      h("h1", null, "No access"),
+      h("p", null, "The account ", h("strong", null, (S.session && S.session.user.email) || ""), " doesn't have access to the admin page."),
+      h("p", { class: "muted small" }, "Access is set by the admin_owners table in the database."),
+      h("button", { class: "btn ghost", type: "button", onclick: logout }, "Log out")));
   }
 
   function viewError(e) {
-    add(app, h("div", { class: "err-box" }, h("strong", null, "Kunne ikke hente tallene. "),
+    add(app, h("div", { class: "err-box" }, h("strong", null, "Couldn't load the numbers. "),
       String((e && (e.message || e.details)) || e),
       e && /admin_dashboard|function .* does not exist|schema cache/i.test(e.message || "") ?
-        h("p", { class: "small" }, "Er migration 0189 (admin-funktionerne) anvendt i databasen?") : null));
+        h("p", { class: "small" }, "Has migration 0189 (the admin functions) been applied to the database?") : null));
   }
 
   function periodFor(preset) {
@@ -198,33 +207,33 @@
   function filters(d) {
     var f = S.filter;
     var bar = h("div", { class: "filters" });
-    var presets = [["4w", "4 uger"], ["12w", "12 uger"], ["26w", "6 mdr."], ["52w", "12 mdr."], ["all", "Alt"], ["custom", "Vælg …"]];
-    var chips = h("div", { class: "chips", role: "group", "aria-label": "Periode" }, presets.map(function (p) {
+    var presets = [["4w", "4 weeks"], ["12w", "12 weeks"], ["26w", "6 months"], ["52w", "12 months"], ["all", "All"], ["custom", "Custom …"]];
+    var chips = h("div", { class: "chips", role: "group", "aria-label": "Period" }, presets.map(function (p) {
       return h("button", { type: "button", class: "chip", "aria-pressed": String(f.preset === p[0]), disabled: S.demo ? true : null,
         onclick: function () {
           f.preset = p[0];
           if (p[0] !== "custom") { var per = periodFor(p[0]); f.from = per.from; f.to = per.to; load(); } else render();
         } }, p[1]);
     }));
-    add(bar, h("label", null, "Periode", chips));
+    add(bar, h("label", null, "Period", chips));
     if (f.preset === "custom" && !S.demo) {
-      var from = h("input", { type: "date", value: f.from || "", min: "2025-01-01", max: todayCph(), "aria-label": "Fra" });
-      var to = h("input", { type: "date", value: f.to || "", min: "2025-01-01", max: todayCph(), "aria-label": "Til" });
-      add(bar, h("div", { class: "custom" }, h("label", null, "Fra", from), h("label", null, "Til", to),
+      var from = h("input", { type: "date", value: f.from || "", min: "2025-01-01", max: todayCph(), "aria-label": "From" });
+      var to = h("input", { type: "date", value: f.to || "", min: "2025-01-01", max: todayCph(), "aria-label": "To" });
+      add(bar, h("div", { class: "custom" }, h("label", null, "From", from), h("label", null, "To", to),
         h("button", { class: "btn", type: "button", style: "padding:8px 12px", onclick: function () {
-          if (!from.value || !to.value || from.value > to.value) { alert("Vælg en fra-dato før til-datoen."); return; }
+          if (!from.value || !to.value || from.value > to.value) { alert("Pick a start date on or before the end date."); return; }
           f.from = from.value; f.to = to.value; load();
-        } }, "Vis")));
+        } }, "Show")));
     }
-    var sel = h("select", { "aria-label": "Land", onchange: function () { f.country = sel.value; load(); } },
-      h("option", { value: "" }, "Alle lande"));
+    var sel = h("select", { "aria-label": "Country", onchange: function () { f.country = sel.value; load(); } },
+      h("option", { value: "" }, "All countries"));
     (d.meta.countries || []).forEach(function (c) {
       var v = c.country == null ? "none" : c.country;
       sel.appendChild(h("option", { value: v, selected: f.country === v ? true : null }, countryName(c.country) + " (" + num(c.people) + ")"));
     });
     if (f.country && !(d.meta.countries || []).some(function (c) { return (c.country == null ? "none" : c.country) === f.country; }))
       sel.appendChild(h("option", { value: f.country, selected: true }, countryName(f.country)));
-    add(bar, h("label", null, "Land", sel));
+    add(bar, h("label", null, "Country", sel));
     return bar;
   }
 
@@ -237,160 +246,160 @@
     var noCountry = (d.meta.countries || []).filter(function (c) { return c.country == null; }).reduce(function (a, c) { return a + c.people; }, 0);
     add(app, h("div", { class: "head" },
       h("div", null, h("div", { class: "eyebrow" }, "Winelingo · admin"),
-        h("h1", null, "Sådan bruger folk appen sammen med vin")),
-      h("div", { class: "muted small" }, day(per.from, true) + " – " + day(per.to, true) + " · " + (d.country ? countryName(d.country) : "Alle lande"))));
+        h("h1", null, "How people use the app with wine")),
+      h("div", { class: "muted small" }, day(per.from, true) + " – " + day(per.to, true) + " · " + (d.country ? countryName(d.country) : "All countries"))));
     var notes = h("ul", { class: "notes" },
-      h("li", null, (d.meta.excluded_accounts === 1 ? "1 egen konto eller testkonto er" : num(d.meta.excluded_accounts) + " egne konti og testkonti er") + " udeladt overalt (report_exclusions, de samme som i partnerrapporten)."),
-      noCountry ? h("li", null, "Land er ikke angivet for " + num(noCountry) + " af " + num(people) +
-        " profiler. Appen spørger om land fra version 1.5.11, så landefilteret bliver først nyttigt derefter.") : null,
+      h("li", null, (d.meta.excluded_accounts === 1 ? "1 own or test account is" : num(d.meta.excluded_accounts) + " own and test accounts are") + " left out everywhere (report_exclusions, the same list the partner report uses)."),
+      noCountry ? h("li", null, "Country isn't given for " + num(noCountry) + " of " + num(people) +
+        " profiles. The app asks for it from version 1.5.11, so the country filter only becomes useful after that.") : null,
       h("li", null, d.meta.first_scan_with_wine
-        ? "Scanninger kendes på vin og producent fra " + day(d.meta.first_scan_with_wine, true) + ". Ældre scanninger tæller med i antallet, men ikke på vinlisterne."
-        : "Ingen scanning er koblet til en vin endnu."),
+        ? "Scans are linked to a wine and producer from " + day(d.meta.first_scan_with_wine, true) + ". Older scans count in the totals, but not in the wine lists."
+        : "No scan is linked to a wine yet."),
       h("li", null, d.meta.first_quick_answer
-        ? "Hurtige svar (kunne lide, pengene værd, køb igen, hvor fik du den) findes fra " + day(d.meta.first_quick_answer, true) + "."
-        : "Ingen har svaret på de hurtige spørgsmål endnu. De kommer med app-version 1.5.11."));
+        ? "Quick answers (liked, value for money, buy again, where did you get it) exist from " + day(d.meta.first_quick_answer, true) + "."
+        : "Nobody has answered the quick questions yet. They come with app version 1.5.11."));
     add(app, notes);
-    add(app, h("nav", { class: "jump", "aria-label": "Afsnit" },
-      h("a", { href: "#bedommelser" }, "Bedømmelser"), h("a", { href: "#scanninger" }, "Scanninger"),
-      h("a", { href: "#klik" }, "Klik på købslinks"), h("a", { href: "#partnere" }, "Partnere"), h("a", { href: "#links-i-dag" }, "Købslinks i dag")));
+    add(app, h("nav", { class: "jump", "aria-label": "Sections" },
+      h("a", { href: "#ratings" }, "Ratings"), h("a", { href: "#scans" }, "Scans"),
+      h("a", { href: "#clicks" }, "Buy-link clicks"), h("a", { href: "#partners" }, "Partners"), h("a", { href: "#links-today" }, "Buy links today")));
     add(app, ratingsBlock(d.ratings));
     add(app, scansBlock(d.scans));
     add(app, clicksBlock(d.clicks));
     add(app, partnersBlock(d.partners, d.clicks));
     add(app, linksTodayBlock());
-    add(app, h("footer", { class: "foot" }, "Hentet " + new Date(d.generated_at).toLocaleString("da-DK") +
-      ". Tallene kommer fra admin_dashboard (migration 0189). Der vises aldrig navne, mails, bruger-id'er, noter eller billeder."));
+    add(app, h("footer", { class: "foot" }, "Loaded " + new Date(d.generated_at).toLocaleString(LOCALE) +
+      ". The numbers come from admin_dashboard (migration 0189). Names, emails, user ids, notes and photos are never shown."));
   }
 
   function kpis(list) {
     return h("div", { class: "kpis" }, list.map(function (k) { return h("div", { class: "kpi" }, h("div", { class: "v" }, k[0]), h("div", { class: "l" }, k[1])); }));
   }
-  function weekLabel(r) { return "u" + weekNo(r.week); }
+  function weekLabel(r) { return "W" + weekNo(r.week); }
 
   function ratingsBlock(R) {
     var t = R.totals;
-    var sec = h("section", { class: "block", id: "bedommelser" }, h("h2", null, "Bedømmelser"),
-      h("p", { class: "sub" }, "Bedømmelser i journalen på skalaen 0,5–10. Gamle stjerner tæller som stjerner × 2."));
-    add(sec, kpis([[num(t.ratings), "bedømmelser"], [num(t.people), "personer"], [dec(t.avg10), "gennemsnit ud af 10"],
-      [t.loved_pct == null ? "–" : t.loved_pct + " %", "fik 8 eller mere"], [num(t.with_quick), "med hurtige svar"]]));
+    var sec = h("section", { class: "block", id: "ratings" }, h("h2", null, "Ratings"),
+      h("p", { class: "sub" }, "Ratings in the journal on the 0.5–10 scale. Old star ratings count as stars × 2."));
+    add(sec, kpis([[num(t.ratings), "ratings"], [num(t.people), "people"], [dec(t.avg10), "average out of 10"],
+      [t.loved_pct == null ? "–" : t.loved_pct + "%", "scored 8 or more"], [num(t.with_quick), "with quick answers"]]));
     var dist = R.distribution;
     add(sec, h("div", { class: "grid2" },
-      h("div", { class: "panel" }, h("h3", null, "Bedømmelser pr. uge"), h("p", { class: "sub" }, "Uger fra mandag, dansk tid."),
-        columns(R.per_week, "ratings", weekLabel, function (r) { return "Uge " + weekNo(r.week) + " (fra " + day(r.week) + "): " + num(r.ratings) + " bedømmelser fra " + num(r.people) + " personer"; }, { aria: "Bedømmelser pr. uge" }),
-        asTable([{ t: "Uge" }, { t: "Bedømmelser", num: 1 }, { t: "Personer", num: 1 }], R.per_week.map(function (r) { return ["Uge " + weekNo(r.week) + " (" + day(r.week) + ")", num(r.ratings), num(r.people)]; }))),
-      h("div", { class: "panel" }, h("h3", null, "Fordeling på skalaen"), h("p", { class: "sub" }, "Antal bedømmelser pr. karakter, 0,5 til 10."),
+      h("div", { class: "panel" }, h("h3", null, "Ratings per week"), h("p", { class: "sub" }, "Weeks start on Monday, Danish time."),
+        columns(R.per_week, "ratings", weekLabel, function (r) { return weekTip(r) + ": " + plural(r.ratings, "rating", "ratings") + " from " + plural(r.people, "person", "people"); }, { aria: "Ratings per week" }),
+        asTable([{ t: "Week" }, { t: "Ratings", num: 1 }, { t: "People", num: 1 }], R.per_week.map(function (r) { return [weekCell(r), num(r.ratings), num(r.people)]; }))),
+      h("div", { class: "panel" }, h("h3", null, "Spread on the scale"), h("p", { class: "sub" }, "Number of ratings per score, 0.5 to 10."),
         columns(dist, "n", function (r) { return r.score % 1 === 0 && r.score % 2 === 0 ? String(r.score) : ""; },
-          function (r) { return dec(r.score) + ": " + num(r.n) + " bedømmelser"; }, { aria: "Fordeling af karakterer", maxLabels: 20, allLabels: true }),
-        asTable([{ t: "Karakter", num: 1 }, { t: "Antal", num: 1 }], dist.map(function (r) { return [dec(r.score), num(r.n)]; })))));
+          function (r) { return dec(r.score) + ": " + plural(r.n, "rating", "ratings"); }, { aria: "Spread of scores", maxLabels: 20, allLabels: true }),
+        asTable([{ t: "Score", num: 1 }, { t: "Count", num: 1 }], dist.map(function (r) { return [dec(r.score), num(r.n)]; })))));
 
     var q = R.quick;
     var likedMax = Math.max.apply(null, q.liked.items.map(function (x) { return Math.max(x.plus, x.minus); }).concat([1]));
-    var likedPart = [h("h3", null, "Hvad kunne folk lide?"),
-      h("p", { class: "sub" }, num(q.liked.answered) + " bedømmelser har svaret."),
+    var likedPart = [h("h3", null, "What did people like?"),
+      h("p", { class: "sub" }, plural(q.liked.answered, "rating", "ratings") + " answered."),
       q.liked.items.length ? [
-        h("div", { class: "legend" }, h("span", null, h("i", { style: "background:var(--minus)" }), "Kunne ikke lide"), h("span", null, h("i", { style: "background:var(--plus)" }), "Kunne lide")),
+        h("div", { class: "legend" }, h("span", null, h("i", { style: "background:var(--minus)" }), "Didn't like"), h("span", null, h("i", { style: "background:var(--plus)" }), "Liked")),
         h("div", { class: "div" }, q.liked.items.map(function (x) {
-          return h("div", { class: "row", title: (LIKED[x.key] || x.key) + ": " + x.plus + " kunne lide, " + x.minus + " kunne ikke lide" },
+          return h("div", { class: "row", title: (LIKED[x.key] || x.key) + ": " + x.plus + " liked, " + x.minus + " didn't like" },
             h("span", null, LIKED[x.key] || x.key),
             h("span", { class: "neg" }, x.minus ? h("span", { class: "n" }, "−" + x.minus) : null, h("span", { class: "b", style: "width:" + (x.minus / likedMax * 80) + "%" })),
             h("span", { class: "pos" }, h("span", { class: "b", style: "width:" + (x.plus / likedMax * 80) + "%" }), x.plus ? h("span", { class: "n" }, "+" + x.plus) : null));
-        }))] : h("p", { class: "muted small" }, "Ingen svar i perioden.")];
+        }))] : h("p", { class: "muted small" }, "No answers in this period.")];
     var vfm = q.value_for_money, again = q.buy_again;
     var valuePanel = h("div", { class: "panel" },
-      h("h3", null, "Pengene værd?"), h("p", { class: "sub" }, num(vfm.answered) + " svar."),
-      vfm.answered ? shares([{ label: "Ja", n: vfm.yes }, { label: "Sådan da", n: vfm.so_so }, { label: "Nej", n: vfm.no }], vfm.answered) : h("p", { class: "muted small" }, "Ingen svar i perioden."),
-      h("h3", { style: "margin-top:16px" }, "Køb igen?"), h("p", { class: "sub" }, num(again.answered) + " svar."),
-      again.answered ? shares([{ label: "Ja", n: again.yes }, { label: "Nej", n: again.no }], again.answered) : h("p", { class: "muted small" }, "Ingen svar i perioden."));
+      h("h3", null, "Value for money?"), h("p", { class: "sub" }, plural(vfm.answered, "answer", "answers") + "."),
+      vfm.answered ? shares([{ label: "Yes", n: vfm.yes }, { label: "So-so", n: vfm.so_so }, { label: "No", n: vfm.no }], vfm.answered) : h("p", { class: "muted small" }, "No answers in this period."),
+      h("h3", { style: "margin-top:16px" }, "Buy again?"), h("p", { class: "sub" }, plural(again.answered, "answer", "answers") + "."),
+      again.answered ? shares([{ label: "Yes", n: again.yes }, { label: "No", n: again.no }], again.answered) : h("p", { class: "muted small" }, "No answers in this period."));
     var w = q.where;
     var whereItems = Object.keys(w.items || {}).map(function (k) { return { label: WHERE[k] || k, n: w.items[k] }; }).sort(function (a, b) { return b.n - a.n; });
     var likedPanel = h("div", { class: "panel" }, likedPart,
-      h("h3", { style: "margin-top:16px" }, "Hvor fik du den?"), h("p", { class: "sub" }, num(w.answered) + " svar."),
-      barList(whereItems, { empty: "Ingen svar i perioden." }));
+      h("h3", { style: "margin-top:16px" }, "Where did you get it?"), h("p", { class: "sub" }, plural(w.answered, "answer", "answers") + "."),
+      barList(whereItems, { empty: "No answers in this period." }));
     add(sec, h("div", { class: "grid2", style: "margin-top:14px" }, likedPanel, valuePanel));
-    add(sec, h("div", { class: "panel", style: "margin-top:14px" }, h("h3", null, "Gennemsnit pr. producent"), h("p", { class: "sub" }, "Hver person tæller én gang. Samlet på producenten i kataloget, ellers på navnet på etiketten."),
-        R.top_producers.length ? tableOf([{ t: "Producent" }, { t: "Vine", num: 1 }, { t: "Bed.", num: 1 }, { t: "Pers.", num: 1 }, { t: "Gns.", num: 1 }],
+    add(sec, h("div", { class: "panel", style: "margin-top:14px" }, h("h3", null, "Average per producer"), h("p", { class: "sub" }, "Each person counts once. Grouped by the producer in the catalogue, otherwise by the name on the label."),
+        R.top_producers.length ? tableOf([{ t: "Producer" }, { t: "Wines", num: 1 }, { t: "Ratings", num: 1 }, { t: "People", num: 1 }, { t: "Avg.", num: 1 }],
           R.top_producers.map(function (p) { return h("tr", null, h("td", null, p.name), h("td", { class: "num" }, num(p.wines)), h("td", { class: "num" }, num(p.ratings)), h("td", { class: "num" }, num(p.people)), h("td", { class: "num" }, dec(p.avg10))); }))
-          : h("p", { class: "muted small" }, "Ingen i perioden.")));
-    add(sec, h("div", { class: "panel", style: "margin-top:14px" }, h("h3", null, "Gennemsnit pr. vin"),
-      h("p", { class: "sub" }, "De 30 mest bedømte vine. Hver person tæller én gang pr. vin, med sin seneste bedømmelse."),
-      R.top_wines.length ? tableOf([{ t: "Vin" }, { t: "Bed.", num: 1 }, { t: "Pers.", num: 1 }, { t: "Gns.", num: 1 }],
+          : h("p", { class: "muted small" }, NONE)));
+    add(sec, h("div", { class: "panel", style: "margin-top:14px" }, h("h3", null, "Average per wine"),
+      h("p", { class: "sub" }, "The 30 most rated wines. Each person counts once per wine, with their latest rating."),
+      R.top_wines.length ? tableOf([{ t: "Wine" }, { t: "Ratings", num: 1 }, { t: "People", num: 1 }, { t: "Avg.", num: 1 }],
         R.top_wines.map(function (x) { return h("tr", null, wineCell(x), h("td", { class: "num" }, num(x.ratings)), h("td", { class: "num" }, num(x.people)), h("td", { class: "num" }, dec(x.avg10))); }))
-        : h("p", { class: "muted small" }, "Ingen i perioden.")));
-    add(sec, h("div", { class: "panel", style: "margin-top:14px" }, h("h3", null, "De nyeste bedømmelser"),
-      h("p", { class: "sub" }, "De 25 nyeste i perioden. Kun dag, vin, karakter og hurtige svar: ingen navne, noter eller billeder."),
-      R.recent.length ? tableOf([{ t: "Dag" }, { t: "Vin" }, { t: "Karakter", num: 1 }, { t: "Hurtige svar" }],
+        : h("p", { class: "muted small" }, NONE)));
+    add(sec, h("div", { class: "panel", style: "margin-top:14px" }, h("h3", null, "Newest ratings"),
+      h("p", { class: "sub" }, "The 25 newest in the period. Only day, wine, score and quick answers: no names, notes or photos."),
+      R.recent.length ? tableOf([{ t: "Day" }, { t: "Wine" }, { t: "Score", num: 1 }, { t: "Quick answers" }],
         R.recent.map(function (x) {
           var tags = [];
           if (x.liked) Object.keys(x.liked).forEach(function (k) { tags.push((x.liked[k] > 0 ? "+ " : "− ") + (LIKED[k] || k)); });
-          if (x.value_for_money != null) tags.push("Pengene værd: " + (x.value_for_money === 1 ? "ja" : x.value_for_money === 0 ? "sådan da" : "nej"));
-          if (x.buy_again != null) tags.push("Køb igen: " + (x.buy_again ? "ja" : "nej"));
+          if (x.value_for_money != null) tags.push("Value for money: " + (x.value_for_money === 1 ? "yes" : x.value_for_money === 0 ? "so-so" : "no"));
+          if (x.buy_again != null) tags.push("Buy again: " + (x.buy_again ? "yes" : "no"));
           if (x.where) tags.push(WHERE[x.where] || x.where);
           return h("tr", null, h("td", { style: "white-space:nowrap" }, day(x.day)), wineCell(x.wine),
             h("td", { class: "num" }, h("span", { class: "score" }, dec(x.score10))),
             h("td", null, tags.length ? h("div", { class: "quick" }, tags.map(function (t) { return h("span", { class: "tag" }, t); })) : h("span", { class: "muted" }, "–")));
-        })) : h("p", { class: "muted small" }, "Ingen i perioden.")));
+        })) : h("p", { class: "muted small" }, NONE)));
     return sec;
   }
 
   function scansBlock(Sx) {
     var t = Sx.totals, src = t.by_source || {};
-    var sec = h("section", { class: "block", id: "scanninger" }, h("h2", null, "Scanninger"),
-      h("p", { class: "sub" }, "Alle scanninger af etiketter og vinkort, også dem appen ikke kunne genkende."));
-    add(sec, kpis([[num(t.scans), "scanninger"], [num(t.people), "personer"], [num(src.label || 0), "etiketter genkendt"],
-      [num((src.label_miss || 0) + (src.list_miss || 0)), "ikke genkendt"], [num((src.list || 0)), "vinkort"],
-      [num(t.with_wine), "koblet til en vin (" + num(t.known_wine) + " kendte, " + num(t.new_wine) + " nye)"]]));
-    add(sec, h("div", { class: "panel" }, h("h3", null, "Scanninger pr. uge"), h("p", { class: "sub" }, "Alle typer. Hold musen over en uge for at se fordelingen."),
+    var sec = h("section", { class: "block", id: "scans" }, h("h2", null, "Scans"),
+      h("p", { class: "sub" }, "Every scan of a label or a wine list, including the ones the app couldn't recognise."));
+    add(sec, kpis([[num(t.scans), "scans"], [num(t.people), "people"], [num(src.label || 0), "labels recognised"],
+      [num((src.label_miss || 0) + (src.list_miss || 0)), "not recognised"], [num((src.list || 0)), "wine lists"],
+      [num(t.with_wine), "linked to a wine (" + num(t.known_wine) + " known, " + num(t.new_wine) + " new)"]]));
+    add(sec, h("div", { class: "panel" }, h("h3", null, "Scans per week"), h("p", { class: "sub" }, "All types. Hover over a week to see the split."),
       columns(Sx.per_week, "scans", weekLabel, function (r) {
-        return "Uge " + weekNo(r.week) + " (fra " + day(r.week) + "): " + num(r.scans) + " scanninger fra " + num(r.people) + " personer. Etiketter " + num(r.label) + ", vinkort " + num(r.list) + ", ikke genkendt " + num(r.misses);
-      }, { aria: "Scanninger pr. uge" }),
-      asTable([{ t: "Uge" }, { t: "I alt", num: 1 }, { t: "Etiketter", num: 1 }, { t: "Vinkort", num: 1 }, { t: "Ikke genkendt", num: 1 }, { t: "Personer", num: 1 }],
-        Sx.per_week.map(function (r) { return ["Uge " + weekNo(r.week) + " (" + day(r.week) + ")", num(r.scans), num(r.label), num(r.list), num(r.misses), num(r.people)]; }))));
+        return weekTip(r) + ": " + plural(r.scans, "scan", "scans") + " from " + plural(r.people, "person", "people") + ". Labels " + num(r.label) + ", wine lists " + num(r.list) + ", not recognised " + num(r.misses);
+      }, { aria: "Scans per week" }),
+      asTable([{ t: "Week" }, { t: "Total", num: 1 }, { t: "Labels", num: 1 }, { t: "Wine lists", num: 1 }, { t: "Not recognised", num: 1 }, { t: "People", num: 1 }],
+        Sx.per_week.map(function (r) { return [weekCell(r), num(r.scans), num(r.label), num(r.list), num(r.misses), num(r.people)]; }))));
     add(sec, h("div", { class: "grid2", style: "margin-top:14px" },
-      h("div", { class: "panel" }, h("h3", null, "Mest scannede vine"), h("p", { class: "sub" }, "Kun scanninger, der er koblet til en vin."),
-        Sx.top_wines.length ? tableOf([{ t: "Vin" }, { t: "Scan.", num: 1 }, { t: "Pers.", num: 1 }],
+      h("div", { class: "panel" }, h("h3", null, "Most scanned wines"), h("p", { class: "sub" }, "Only scans linked to a wine."),
+        Sx.top_wines.length ? tableOf([{ t: "Wine" }, { t: "Scans", num: 1 }, { t: "People", num: 1 }],
           Sx.top_wines.map(function (x) { return h("tr", null, wineCell(x), h("td", { class: "num" }, num(x.scans)), h("td", { class: "num" }, num(x.people))); }))
-          : h("p", { class: "muted small" }, "Ingen i perioden.")),
-      h("div", { class: "panel" }, h("h3", null, "Mest scannede producenter"), h("p", { class: "sub" }, "Samlet på producenten i kataloget, ellers på navnet."),
-        Sx.top_producers.length ? tableOf([{ t: "Producent" }, { t: "Vine", num: 1 }, { t: "Scan.", num: 1 }, { t: "Pers.", num: 1 }],
+          : h("p", { class: "muted small" }, NONE)),
+      h("div", { class: "panel" }, h("h3", null, "Most scanned producers"), h("p", { class: "sub" }, "Grouped by the producer in the catalogue, otherwise by name."),
+        Sx.top_producers.length ? tableOf([{ t: "Producer" }, { t: "Wines", num: 1 }, { t: "Scans", num: 1 }, { t: "People", num: 1 }],
           Sx.top_producers.map(function (x) { return h("tr", null, h("td", null, x.name), h("td", { class: "num" }, num(x.wines)), h("td", { class: "num" }, num(x.scans)), h("td", { class: "num" }, num(x.people))); }))
-          : h("p", { class: "muted small" }, "Ingen i perioden."))));
+          : h("p", { class: "muted small" }, NONE))));
     return sec;
   }
 
   function clicksBlock(C) {
-    var sec = h("section", { class: "block", id: "klik" }, h("h2", null, "Klik på købslinks"),
-      h("p", { class: "sub" }, "Klik på \"Køb hos …\" til partnernes butikker: vin, glas og andet. Talt af edgefunktionen go i tabellen buy_clicks (migration 0187)."));
+    var sec = h("section", { class: "block", id: "clicks" }, h("h2", null, "Buy-link clicks"),
+      h("p", { class: "sub" }, "Taps on \"Buy at …\" through to partners' shops: wine, glasses and more. Counted by the go edge function in the buy_clicks table (migration 0187)."));
     if (!C.available) {
-      add(sec, h("div", { class: "callout" }, h("h3", null, "Ingen klik at vise endnu"),
-        h("p", { style: "margin:0" }, "Tabellen buy_clicks findes ikke i databasen endnu. Den kommer med migration 0187, edgefunktionen go og \"Køb hos …\" i appen (byggeplanen afsnit 9, trin P1)."),
-        h("ul", null, h("li", null, "Så snart 0187 er anvendt, viser denne side klikkene uden en ny version."),
-          h("li", null, "Klik fra appen kræver et build med knappen, og flaget partner.buy skal være slået til."),
-          h("li", null, "Se afsnittet \"Købslinks i dag\" nederst for de links, der findes nu, og hvordan de bliver målt."))));
+      add(sec, h("div", { class: "callout" }, h("h3", null, "No clicks to show yet"),
+        h("p", { style: "margin:0" }, "The buy_clicks table doesn't exist in the database yet. It comes with migration 0187, the go edge function and \"Buy at …\" in the app (build plan section 9, step P1)."),
+        h("ul", null, h("li", null, "As soon as 0187 is applied, this page shows the clicks without a new version."),
+          h("li", null, "Clicks from the app need a build with the button, and the partner.buy flag has to be on."),
+          h("li", null, "See \"Buy links today\" at the bottom for the links that exist now and how they're measured."))));
       return sec;
     }
     var t = C.totals;
-    add(sec, kpis([[num(t.clicks), "klik"], [num(t.partners), t.partners === 1 ? "partner" : "partnere"], [num(t.wines), t.wines === 1 ? "vin" : "vine"]]));
-    add(sec, h("p", { class: "muted small", style: "margin:-6px 0 14px" }, "Et klik har ingen bruger, fordi linket åbner i Safari. Derfor tæller dine egne testklik med her."));
-    add(sec, h("div", { class: "panel" }, h("h3", null, "Klik pr. uge"),
-      columns(C.per_week, "clicks", weekLabel, function (r) { return "Uge " + weekNo(r.week) + " (fra " + day(r.week) + "): " + num(r.clicks) + " klik"; }, { aria: "Klik pr. uge" }),
-      asTable([{ t: "Uge" }, { t: "Klik", num: 1 }], C.per_week.map(function (r) { return ["Uge " + weekNo(r.week) + " (" + day(r.week) + ")", num(r.clicks)]; }))));
+    add(sec, kpis([[num(t.clicks), t.clicks === 1 ? "click" : "clicks"], [num(t.partners), t.partners === 1 ? "partner" : "partners"], [num(t.wines), t.wines === 1 ? "wine" : "wines"]]));
+    add(sec, h("p", { class: "muted small", style: "margin:-6px 0 14px" }, "A click has no user, because the link opens in Safari. So your own test clicks count here too."));
+    add(sec, h("div", { class: "panel" }, h("h3", null, "Clicks per week"),
+      columns(C.per_week, "clicks", weekLabel, function (r) { return weekTip(r) + ": " + plural(r.clicks, "click", "clicks"); }, { aria: "Clicks per week" }),
+      asTable([{ t: "Week" }, { t: "Clicks", num: 1 }], C.per_week.map(function (r) { return [weekCell(r), num(r.clicks)]; }))));
     add(sec, h("div", { class: "grid2", style: "margin-top:14px" },
-      h("div", { class: "panel" }, h("h3", null, "Pr. partner"),
-        barList(C.by_partner.map(function (x) { return { label: (x.name || "Ukendt partner") + (x.type ? " · " + (TYPE[x.type] || x.type) : ""), n: x.clicks }; }))),
-      h("div", { class: "panel" }, h("h3", null, "Pr. sted i appen"),
-        barList(C.by_source.map(function (x) { return { label: x.key == null ? "Ikke angivet" : (SCREEN[x.key] || x.key), n: x.clicks }; }))),
-      h("div", { class: "panel" }, h("h3", null, "Pr. land"),
+      h("div", { class: "panel" }, h("h3", null, "By partner"),
+        barList(C.by_partner.map(function (x) { return { label: (x.name || "Unknown partner") + (x.type ? " · " + (TYPE[x.type] || x.type) : ""), n: x.clicks }; }))),
+      h("div", { class: "panel" }, h("h3", null, "By place in the app"),
+        barList(C.by_source.map(function (x) { return { label: x.key == null ? "Not given" : (SCREEN[x.key] || x.key), n: x.clicks }; }))),
+      h("div", { class: "panel" }, h("h3", null, "By country"),
         barList(C.by_country.map(function (x) { return { label: countryName(x.key), n: x.clicks }; }))),
-      h("div", { class: "panel" }, h("h3", null, "Pr. vin"), h("p", { class: "sub" }, "Klik på glas og udstyr har ingen vin."),
-        C.by_wine.length ? tableOf([{ t: "Vin" }, { t: "Klik", num: 1 }],
+      h("div", { class: "panel" }, h("h3", null, "By wine"), h("p", { class: "sub" }, "Clicks on glasses and gear have no wine."),
+        C.by_wine.length ? tableOf([{ t: "Wine" }, { t: "Clicks", num: 1 }],
           C.by_wine.map(function (x) { return h("tr", null, wineCell(x), h("td", { class: "num" }, num(x.clicks))); }))
-          : h("p", { class: "muted small" }, "Ingen i perioden."))));
+          : h("p", { class: "muted small" }, NONE))));
     return sec;
   }
 
   function partnersBlock(P, C) {
-    var sec = h("section", { class: "block", id: "partnere" }, h("h2", null, "Partnere"),
-      h("p", { class: "sub" }, "Kodeindløsninger og klik i den valgte periode. Rapporten er den samme, som partneren får (mindst 10 personer bag hvert tal)."));
+    var sec = h("section", { class: "block", id: "partners" }, h("h2", null, "Partners"),
+      h("p", { class: "sub" }, "Code redemptions and clicks in the chosen period. The report is the same one the partner gets (at least 10 people behind every number)."));
     var clicksBy = {};
     if (C.available) C.by_partner.forEach(function (x) { if (x.partner_id) clicksBy[x.partner_id] = x.clicks; });
     var list = h("div", { class: "partners" });
@@ -399,13 +408,14 @@
     add(sec, list);
     var u = P.unlinked_codes;
     if (u.codes) add(sec, h("p", { class: "muted small", style: "margin-top:10px" },
-      (u.codes === 1 ? "1 kode hører" : num(u.codes) + " koder hører") + " ikke til en partner (fx testerprogrammet): " + num(u.redemptions_period) + " indløsninger i perioden, " + num(u.redemptions) + " i alt."));
-    if (!P.items.length) add(sec, h("div", { class: "empty" }, "Ingen partnere i tabellen partners endnu."));
+      (u.codes === 1 ? "1 code doesn't" : num(u.codes) + " codes don't") + " belong to a partner (e.g. the tester programme): " +
+      plural(u.redemptions_period, "redemption", "redemptions") + " in the period, " + num(u.redemptions) + " in total."));
+    if (!P.items.length) add(sec, h("div", { class: "empty" }, "No partners in the partners table yet."));
     return sec;
   }
 
   function monthOptions() {
-    var opts = [h("option", { value: "" }, "Hele perioden")];
+    var opts = [h("option", { value: "" }, "Whole period")];
     var t = todayCph(), y = Number(t.slice(0, 4)), m = Number(t.slice(5, 7));
     for (var i = 0; i < 18; i++) {
       var v = y + "-" + String(m).padStart(2, "0") + "-01";
@@ -417,30 +427,29 @@
   }
 
   function partnerCard(p, clicks) {
-    var key = p ? p.id : "demo";
     var out = h("div", { class: "report", hidden: true });
-    var month = h("select", { "aria-label": "Måned", disabled: S.demo ? true : null, title: S.demo ? "Eksempeldata: altid hele perioden" : null }, monthOptions());
+    var month = h("select", { "aria-label": "Month", disabled: S.demo ? true : null, title: S.demo ? "Example data: always the whole period" : null }, monthOptions());
     var btn = h("button", { class: "btn ghost", type: "button", style: "padding:7px 12px", onclick: function () {
-      btn.disabled = true; out.hidden = false; clear(out); add(out, h("p", { class: "muted" }, "Henter rapport …"));
+      btn.disabled = true; out.hidden = false; clear(out); add(out, h("p", { class: "muted" }, "Loading report …"));
       fetchReport(p ? p.id : null, month.value || null).then(function (r) {
         btn.disabled = false; clear(out); add(out, reportView(r));
-      }, function (e) { btn.disabled = false; clear(out); add(out, h("p", { class: "msg err" }, "Det gik ikke: " + (e.message || e))); });
-    } }, "Vis rapport");
+      }, function (e) { btn.disabled = false; clear(out); add(out, h("p", { class: "msg err" }, "That didn't work: " + (e.message || e))); });
+    } }, "Show report");
     if (!p) {
-      return h("div", { class: "panel partner" }, h("h3", null, "Alle vine (demo-rapport)"),
-        h("div", { class: "meta" }, "partner_report_demo: samme regler som en partnerrapport, men over alle vine i appen. Det er den, du kan vise en ny partner."),
+      return h("div", { class: "panel partner" }, h("h3", null, "All wines (demo report)"),
+        h("div", { class: "meta" }, "partner_report_demo: the same rules as a partner report, but across every wine in the app. This is the one to show a new partner."),
         h("div", { class: "report-row" }, month, btn), out);
     }
     return h("div", { class: "panel partner" },
       h("div", { style: "display:flex;justify-content:space-between;gap:8px;align-items:baseline" }, h("h3", null, p.name),
         h("span", { class: "tag " + p.status }, STATUS[p.status] || p.status)),
-      h("div", { class: "meta" }, [TYPE[p.type] || p.type, (p.countries || []).map(countryName).join(", ") || "Ingen lande",
-        p.sourced_by ? "skaffet af " + p.sourced_by : null, num(p.wines) + (p.wines === 1 ? " vin" : " vine"), "siden " + day(p.since, true)].filter(Boolean).join(" · ")),
+      h("div", { class: "meta" }, [TYPE[p.type] || p.type, (p.countries || []).map(countryName).join(", ") || "No countries",
+        p.sourced_by ? "sourced by " + p.sourced_by : null, plural(p.wines, "wine", "wines"), "since " + day(p.since, true)].filter(Boolean).join(" · ")),
       h("dl", null,
-        h("div", null, h("dt", null, "Indløsninger"), h("dd", null, num(p.redemptions_period), " ", h("small", null, "af " + num(p.redemptions) + " i alt"))),
-        h("div", null, h("dt", null, "Klik"), h("dd", null, clicks == null ? "–" : num(clicks))),
-        h("div", null, h("dt", null, "Aktive koder"), h("dd", null, num(p.codes_live), " ", h("small", null, "af " + num(p.codes))))),
-      p.last_redemption ? h("p", { class: "muted small", style: "margin:-4px 0 8px" }, "Seneste indløsning " + day(p.last_redemption, true) + ".") : null,
+        h("div", null, h("dt", null, "Redemptions"), h("dd", null, num(p.redemptions_period), " ", h("small", null, "of " + num(p.redemptions) + " in total"))),
+        h("div", null, h("dt", null, "Clicks"), h("dd", null, clicks == null ? "–" : num(clicks))),
+        h("div", null, h("dt", null, "Live codes"), h("dd", null, num(p.codes_live), " ", h("small", null, "of " + num(p.codes))))),
+      p.last_redemption ? h("p", { class: "muted small", style: "margin:-4px 0 8px" }, "Last redemption " + day(p.last_redemption, true) + ".") : null,
       h("div", { class: "report-row" }, month, btn), out);
   }
 
@@ -448,7 +457,7 @@
     if (S.demo) {
       var src = S.demoReports;
       var r = src ? (id ? src.partners[id] : src.demo) : null;
-      return r ? Promise.resolve(r) : Promise.reject(new Error("Ingen eksempelrapport for denne partner."));
+      return r ? Promise.resolve(r) : Promise.reject(new Error("No example report for this partner."));
     }
     return sb.rpc("admin_partner_report", { p_partner: id, p_month: month }).then(function (res) {
       if (res.error) throw res.error; return res.data;
@@ -456,44 +465,44 @@
   }
 
   function reportView(r) {
-    function few() { return h("span", { class: "few" }, "For få personer endnu (under " + r.min_people + ")."); }
+    function few() { return h("span", { class: "few" }, "Too few people so far (under " + r.min_people + ")."); }
     var rows = [];
     function row(label, cell) { rows.push(h("tr", null, h("td", null, label), h("td", null, cell))); }
-    row("Scanninger", r.scans.enough ? num(r.scans.scans) + " fra " + num(r.scans.people) + " personer" : few());
-    row("Bedømmelser", r.ratings.enough ? dec(r.ratings.avg10) + " i snit · " + r.ratings.loved_pct + " % gav 8+ · " + num(r.ratings.people) + " personer" : few());
-    row("Pengene værd", r.value_for_money.enough ? "Ja " + r.value_for_money.yes_pct + " % · sådan da " + r.value_for_money.so_so_pct + " % · nej " + r.value_for_money.no_pct + " %" : few());
-    row("Køb igen", r.buy_again.enough ? "Ja " + r.buy_again.yes_pct + " %" : few());
-    row("Hvor fik de den", r.where.enough ? Object.keys(r.where.items).map(function (k) { return (WHERE[k] || k) + " " + r.where.items[k] + " %"; }).join(" · ") : few());
-    if (r.mode === "partner") row("Andre vine i appen", r.benchmark && r.benchmark.enough ? dec(r.benchmark.avg10) + " i snit (" + num(r.benchmark.people) + " personer)" : few());
-    row("Vine i rapporten", r.wines.length ? r.wines.map(function (w) { return w.name; }).join(", ") : (r.wines_below ? num(r.wines_below) + " vine, alle med under " + r.min_people + " personer" : "Ingen"));
+    row("Scans", r.scans.enough ? plural(r.scans.scans, "scan", "scans") + " from " + plural(r.scans.people, "person", "people") : few());
+    row("Ratings", r.ratings.enough ? dec(r.ratings.avg10) + " average · " + r.ratings.loved_pct + "% gave 8+ · " + plural(r.ratings.people, "person", "people") : few());
+    row("Value for money", r.value_for_money.enough ? "Yes " + r.value_for_money.yes_pct + "% · so-so " + r.value_for_money.so_so_pct + "% · no " + r.value_for_money.no_pct + "%" : few());
+    row("Buy again", r.buy_again.enough ? "Yes " + r.buy_again.yes_pct + "%" : few());
+    row("Where they got it", r.where.enough ? Object.keys(r.where.items).map(function (k) { return (WHERE[k] || k) + " " + r.where.items[k] + "%"; }).join(" · ") : few());
+    if (r.mode === "partner") row("Other wines in the app", r.benchmark && r.benchmark.enough ? dec(r.benchmark.avg10) + " average (" + plural(r.benchmark.people, "person", "people") + ")" : few());
+    row("Wines in the report", r.wines.length ? r.wines.map(function (w) { return w.name; }).join(", ") : (r.wines_below ? plural(r.wines_below, "wine", "wines") + ", all with under " + r.min_people + " people" : "None"));
     return h("div", null,
-      h("p", { class: "small muted", style: "margin:0 0 6px" }, (r.mode === "demo" ? "Demo-rapport, alle vine" : "Rapport for " + (r.partner && r.partner.name)) + " · " +
-        (r.month ? r.month : "hele perioden") + (r.wines_in_scope != null ? " · " + num(r.wines_in_scope) + " vine hører til partneren" : "")),
+      h("p", { class: "small muted", style: "margin:0 0 6px" }, (r.mode === "demo" ? "Demo report, all wines" : "Report for " + (r.partner && r.partner.name)) + " · " +
+        (r.month ? monthName(r.month) : "whole period") + (r.wines_in_scope != null ? " · " + plural(r.wines_in_scope, "wine belongs", "wines belong") + " to the partner" : "")),
       tableOf([{ t: "" }, { t: "" }], rows),
-      h("p", { class: "small muted", style: "margin:6px 0 0" }, "PDF'en laves stadig med scriptet partner-report.mjs."));
+      h("p", { class: "small muted", style: "margin:6px 0 0" }, "The PDF is still made with the partner-report.mjs script."));
   }
 
   function linksTodayBlock() {
     var rows = [
-      ["Appen", "Ingen links til at købe vin, glas eller udstyr i dag.", "–", "\"Køb hos …\" er bygget bag flaget partner.buy (PR #100, 0187), men ikke anvendt og ikke i et build."],
-      ["Appen", "Premium (køb i appen via Apple)", "RevenueCat og PostHog (paywall-events)", "Ikke et køb af vin. Ses i RevenueCat."],
-      ["Appen", "Partnerkode-siden (winelingo.app/partner) og vilkår", "PostHog partner_code_opened", "Ikke et køb."],
-      ["winelingo.app", "App Store-knapper på næsten alle sider", "Umami appstore-click (med side)", "Umami → Events. Ikke et køb af vin."],
-      ["winelingo.app", "Kurset på nettet og gavekort (/course/, /gift/)", "Umami course-checkout, course-purchase, gift-buy", "Umami. Betaling via Paddle, som endnu ikke er live."],
-      ["winelingo.app", "Links til Vivino og andre apps på sammenligningssiderne", "Ingen måling", "Ikke købslinks."],
+      ["App", "No links to buy wine, glasses or gear today.", "–", "\"Buy at …\" is built behind the partner.buy flag (PR #100, 0187), but isn't applied or in a build."],
+      ["App", "Premium (in-app purchase through Apple)", "RevenueCat and PostHog (paywall events)", "Not a wine purchase. See RevenueCat."],
+      ["App", "The partner code page (winelingo.app/partner) and terms", "PostHog partner_code_opened", "Not a purchase."],
+      ["winelingo.app", "App Store buttons on almost every page", "Umami appstore-click (with the page)", "Umami → Events. Not a wine purchase."],
+      ["winelingo.app", "The web course and gift cards (/course/, /gift/)", "Umami course-checkout, course-purchase, gift-buy", "Umami. Payment goes through Paddle, which isn't live yet."],
+      ["winelingo.app", "Links to Vivino and other apps on the comparison pages", "Not measured", "Not buy links."],
     ];
-    return h("section", { class: "block", id: "links-i-dag" }, h("h2", null, "Købslinks i dag"),
-      h("p", { class: "sub" }, "Gennemgang af app og site 20. december 2026: hvilke links fører til et køb, og hvordan måles de?"),
+    return h("section", { class: "block", id: "links-today" }, h("h2", null, "Buy links today"),
+      h("p", { class: "sub" }, "A review of the app and the site on 20 December 2026: which links lead to a purchase, and how are they measured?"),
       h("div", { class: "panel linklist" }, rows.map(function (r) {
         return h("div", { class: "item" }, h("span", { class: "where" }, r[0]), h("span", { class: "what" }, r[1]),
-          h("span", { class: "how" }, "Måles med: " + r[2]), h("span", { class: "note" }, r[3]));
+          h("span", { class: "how" }, "Measured with: " + r[2]), h("span", { class: "note" }, r[3]));
       })),
-      h("div", { class: "callout", style: "margin-top:12px" }, h("h3", null, "Det mangler for at måle køb af vin og glas"),
+      h("div", { class: "callout", style: "margin-top:12px" }, h("h3", null, "What's missing to measure wine and glass purchases"),
         h("ul", null,
-          h("li", null, "Alle købslinks, både i appen og på sitet, skal gå gennem edgefunktionen go, så klikket lander i buy_clicks og vises her."),
-          h("li", null, "Sitet har i dag ingen links til butikker. Får partnerne \"Køb her\" på sitet (fx på producentsider eller i parringsguides), skal linket være winelingo.app → go og ikke et direkte link."),
-          h("li", null, "Umami-tal kan ikke vises på denne side: sitet har ingen server, og Umamis API kræver en hemmelig nøgle. Læs dem i Umami."),
-          h("li", null, "Salg (ikke kun klik) kommer i commission_lines (0187, ikke anvendt) og månedsoversigten fra commission-report.mjs. Siden viser dem ikke endnu."))));
+          h("li", null, "Every buy link, in the app and on the site, has to go through the go edge function, so the click lands in buy_clicks and shows up here."),
+          h("li", null, "The site has no links to shops today. If partners get \"Buy here\" on the site (e.g. on producer pages or in pairing guides), the link must go winelingo.app → go, not straight to the shop."),
+          h("li", null, "Umami numbers can't be shown on this page: the site has no server, and Umami's API needs a secret key. Read them in Umami."),
+          h("li", null, "Sales (not just clicks) go into commission_lines (0187, not applied) and the monthly overview from commission-report.mjs. The page doesn't show them yet."))));
   }
 
   // ---------------------------------------------------------------- data
@@ -526,7 +535,7 @@
 
   function afterLogin() {
     showWho();
-    clear(app); add(app, h("p", { class: "muted" }, "Tjekker adgang …"));
+    clear(app); add(app, h("p", { class: "muted" }, "Checking access …"));
     sb.rpc("admin_whoami").then(function (res) {
       if (res.error) { clear(app); viewError(res.error); return; }
       if (!res.data || !res.data.admin) { viewNoAccess(); return; }
@@ -537,17 +546,18 @@
   // ---------------------------------------------------------------- boot
   if (DEMO) {
     document.getElementById("demo-banner").hidden = false;
-    document.title = "Eksempeldata · Admin · Winelingo";
+    document.title = "Example data · Admin · Winelingo";
     Promise.all([fetch("/admin/demo.json").then(function (r) { return r.json(); }),
                  fetch("/admin/demo-report.json").then(function (r) { return r.json(); })]).then(function (x) {
       S.demo = x[0]; S.demoReports = x[1]; S.filter.preset = "12w"; load();
     }, function (e) { clear(app); viewError(e); });
     return;
   }
-  if (!window.supabase) { clear(app); viewError("supabase-js kunne ikke indlæses."); return; }
+  if (!window.supabase) { clear(app); viewError("supabase-js couldn't load."); return; }
   sb = window.supabase.createClient(SB_URL, SB_KEY, {
     auth: { persistSession: true, autoRefreshToken: true, detectSessionInUrl: true, flowType: "implicit", storageKey: "wl-admin-auth" }
   });
+  document.getElementById("logout").addEventListener("click", logout);
   var started = false;
   sb.auth.onAuthStateChange(function (ev, session) {
     var had = !!S.session;
