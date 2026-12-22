@@ -5,7 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <!-- Short link behind the site's QR codes (and anywhere a tidy URL helps: bios,
      table cards, print). It forwards to the App Store; the Umami pageview it
-     sends on the way is how QR scans get counted. Never index it. -->
+     sends on the way is how QR scans get counted. Never index it.
+     PRINTED on cards and stickers: this address must keep working for good.
+     ?s=<place>-<da|en> names the printed item (it shows up in Umami's page list)
+     and sets the language. Without it, a Danish phone gets Danish, others English.
+     Android gets the wine course in the browser, since the app is iPhone-only. -->
 <meta name="robots" content="noindex, nofollow">
 <title>Get Winelingo on the App Store</title>
 <meta name="description" content="Winelingo is a wine app for iPhone: scan a label, learn the wine, build your palate.">
@@ -23,6 +27,7 @@
   .go-card h1{font-family:var(--font-display); font-weight:600; color:var(--wine-deep); font-size:28px; line-height:1.15}
   .go-card p{color:var(--sec); font-size:16px; margin-top:10px}
   .go-card .badge-link{margin-top:24px}
+  .go-card .go-btn{margin-top:24px}
   .go-card .fine{font-size:13px; color:var(--muted); margin-top:22px}
   .go-card .fine a{color:var(--wine)}
 </style>
@@ -32,23 +37,50 @@
 <main class="go">
   <div class="go-card" id="go-ios">
     <img class="icon" src="/assets/icon-192.png" alt="" width="84" height="84">
-    <h1 data-pagefind-weight="10">Opening the App Store…</h1>
-    <p>Winelingo for iPhone: scan a label, learn the wine, build your palate.</p>
-    <a class="badge-link" href="https://apps.apple.com/app/id6785896824"><img src="/assets/appstore-badge.svg" alt="Download Winelingo on the App Store" width="156" height="52"></a>
-    <p class="fine">Free to download, with Premium for unlimited scans. 18+ · Please enjoy wine responsibly.<br><a href="/">winelingo.app</a></p>
+    <h1 data-pagefind-weight="10" data-t="open">Opening the App Store…</h1>
+    <p data-t="ios">Winelingo for iPhone: scan a label, learn the wine, build your palate.</p>
+    <a class="badge-link" href="https://apps.apple.com/app/id6785896824"><img src="/assets/appstore-badge.svg" data-alt="badge" alt="Download Winelingo on the App Store" width="156" height="52"></a>
+    <p class="fine"><span data-t="price">Free to download, with Premium for unlimited scans. 18+ · Please enjoy wine responsibly.</span><br><a href="/" data-home>winelingo.app</a></p>
   </div>
   <div class="go-card" id="go-android" hidden>
     <img class="icon" src="/assets/icon-192.png" alt="" width="84" height="84">
-    <h1 data-pagefind-weight="10">Winelingo is an iPhone app</h1>
-    <p>It isn’t on Android yet. Everything on <a href="/">winelingo.app</a> is free to read in the meantime, from grapes to food pairings.</p>
-    <p class="fine">18+ · Please enjoy wine responsibly.</p>
+    <h1 data-pagefind-weight="10" data-t="andH">Start the wine course in your browser</h1>
+    <p data-t="andP">The Winelingo app is for iPhone, but the course works on your phone too. The first lesson is free and needs no account.</p>
+    <a class="btn btn-primary go-btn" id="go-course" href="/course/?try=d7170656-caab-47b9-85c2-d15fbf5fc6b1&amp;src=cta-get" data-t="andGo">Start the first lesson</a>
+    <p class="fine"><span data-t="fine">18+ · Please enjoy wine responsibly.</span><br><a href="/" data-home>winelingo.app</a></p>
   </div>
 </main>
 <script>
 (function () {
   var APP = 'https://apps.apple.com/app/id6785896824';
-  // Winelingo is iPhone-only. Sending an Android phone to the App Store is a dead
-  // end, so say so plainly and point at the free guides instead.
+  var DA = {
+    title: 'Hent Winelingo i App Store',
+    open: 'Åbner App Store …',
+    ios: 'Winelingo til iPhone: Scan en etiket, lær vinen at kende, og find ud af, hvad du kan lide.',
+    badge: 'Hent Winelingo i App Store',
+    price: 'Gratis at hente, med Premium til ubegrænsede scanninger. 18+ · Nyd vin med omtanke.',
+    andH: 'Start vinkurset i din browser',
+    andP: 'Winelingo-appen er til iPhone, men kurset virker også på din telefon. Første lektion er gratis og kræver ingen konto.',
+    andGo: 'Start første lektion',
+    fine: '18+ · Nyd vin med omtanke.'
+  };
+  // The printed code decides the language; without one, the phone does.
+  var code = (/[?&]s=[a-z0-9-]*-(da|en)(?=&|$)/i.exec(location.search) || [])[1];
+  var lang = (code || navigator.language || 'en').slice(0, 2).toLowerCase() === 'da' ? 'da' : 'en';
+  var course = document.getElementById('go-course');
+  if (lang === 'da') {
+    document.documentElement.lang = 'da';
+    document.title = DA.title;
+    document.querySelectorAll('[data-t]').forEach(function (n) { n.textContent = DA[n.getAttribute('data-t')]; });
+    document.querySelectorAll('[data-alt]').forEach(function (n) { n.alt = DA[n.getAttribute('data-alt')]; });
+    document.querySelectorAll('[data-home]').forEach(function (n) { n.href = '/da/'; });
+  }
+  course.href += '&lang=' + lang;
+  course.addEventListener('click', function () {
+    try { if (window.umami) umami.track('course-click', { path: location.pathname + location.search, cta: 'get', device: 'android' }); } catch (e) {}
+  });
+  // Winelingo is iPhone-only. The App Store is a dead end on Android, so offer
+  // the course in the browser there instead.
   var android = /Android/i.test(navigator.userAgent);
   if (android) {
     document.getElementById('go-ios').hidden = true;
