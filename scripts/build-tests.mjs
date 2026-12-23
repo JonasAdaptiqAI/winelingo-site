@@ -189,7 +189,7 @@ const HUBS = [
     s: { real: "Real exam", start: "Start", qs: "questions", min: "min", mock: "Full mock exam", practice: "Practice", pass: "pass",
       disclaimer: "Unofficial practice questions written by Winelingo. Not affiliated with or endorsed by WSET or the Court of Master Sommeliers." },
     palate: ["/tests/wine-palate-quiz/", "What wine will I like?", "The palate quiz: eight questions about coffee, chocolate, lemons and more, no wine knowledge needed. Get the white and red styles you are most likely to enjoy.", "8 questions · 2 min"],
-    biz: `Training a restaurant team? <a href="/business/" style="font-weight:600">See how Winelingo works for staff</a>, including a test built on your own wine list.` },
+    biz: `Training a restaurant team? <a href="/business/" style="font-weight:600">See how Winelingo works for staff</a>, including a test built on your own wine list. Want to play on your phone? See <a href="/compare/wine-quiz-apps/" style="font-weight:600">the best wine quiz apps</a>, compared.` },
   { lang: "da", path: "/da/vinquiz/", crumbs: [["Forside", "/da/"], ["Vinquiz"]],
     title: "Vinquiz: gratis quiz om vin med svar | Winelingo",
     desc: "Gratis vinquiz med svar og forklaringer: test din vinviden, øv dig til WSET- og sommeliereksamener, eller træn som tjener. Ingen tilmelding.",

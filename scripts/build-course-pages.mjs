@@ -323,7 +323,7 @@ const H = {
       ["Web and iPhone, one account", "Take it in your browser on any computer or phone, or in the Winelingo app. Your progress follows you."]],
     forH: "Who it is for", for: [
       ["Curious beginners", `No wine words needed. Every term is explained the first time it appears. New to all this? Read <a href="/learn/how-to-learn-about-wine/">how to learn about wine</a>.`],
-      ["Wine lovers who want structure", "Go from scattered facts to a clear map of grapes, regions and styles."],
+      ["Wine lovers who want structure", "Go from scattered facts to a clear map of grapes, regions and styles. Choosing an app? See <a href="/compare/duolingo-for-wine/">the apps like Duolingo for wine</a>, compared."],
       ["Restaurant and bar staff", `Train the whole team, with staff tests and a test built on your own wine list. <a href="/business/">Winelingo for business</a>.`],
       ["Before a wine certificate", "A friendly way to learn the ground a WSET Level 1 or 2 course covers. Winelingo itself is not an accredited qualification."]],
     sylH: "The syllabus", sylDeck: "Every unit, every lesson. Open a unit to see what each lesson teaches.",

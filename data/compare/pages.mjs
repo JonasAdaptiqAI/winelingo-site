@@ -38,7 +38,7 @@ const faq = {
 <li><strong>Not a cellar manager.</strong> It keeps a tasting journal, not an inventory of bottles.</li>
 <li><strong>Not a qualification.</strong> It prepares you for a WSET or sommelier course, but it does not replace one or give a certificate.</li>
 </ul>
-<p>If one of those is what you need, see <a href="/compare/">how Winelingo compares with other wine apps</a>, including when another app is the better choice.</p>
+<p>If one of those is what you need, see <a href="/compare/">how Winelingo compares with other wine apps</a>, including when another app is the better choice. There are also separate comparisons of <a href="/compare/duolingo-for-wine/">apps like Duolingo for wine</a>, <a href="/compare/wine-label-scanner-apps/">wine label scanner apps</a> and <a href="/compare/wine-quiz-apps/">wine quiz apps</a>.</p>
 `,
   faqs: [
     { q: "What is Winelingo?", a: "Winelingo is a wine-education app for iPhone, with the same course in any web browser. It teaches wine in short, interactive lessons, has games and free practice tests, and scans a wine label or a restaurant wine list and explains the wine in plain words." },
@@ -142,10 +142,10 @@ const best = {
 <li><h3>True Wine</h3><p class="cmp-meta">iPhone · free, Premium $9.99 a month or $59.99 a year</p><p>Game-style lessons and a map of wine regions. The app was last updated in March 2025.</p></li>
 </ul>
 
-<p>There are more learning apps than these five. <a href="/compare/best-apps-to-learn-wine/">The best apps to learn about wine</a> compares seventeen, including Sommo, Sommy, Duo Vino and VINYO. WSET's own app, WSET Tasting Notes, is a tasting-note tool, not a course.</p>
+<p>There are more learning apps than these five. <a href="/compare/best-apps-to-learn-wine/">The best apps to learn about wine</a> compares seventeen, including Sommo, Sommy, Duo Vino and VINYO. If a daily habit is what you want, see <a href="/compare/duolingo-for-wine/">apps like Duolingo for wine</a>. WSET's own app, WSET Tasting Notes, is a tasting-note tool, not a course.</p>
 
 <h2>Apps for the bottle in front of you</h2>
-<p>These are the apps most people mean by "wine app": point the camera at a label and get an answer. They answer different questions, though. Vivino answers "is it good?", Wine-Searcher answers "what should it cost?", CellarTracker answers "what do I own?".</p>
+<p>These are the apps most people mean by "wine app": point the camera at a label and get an answer. They answer different questions, though. Vivino answers "is it good?", Wine-Searcher answers "what should it cost?", CellarTracker answers "what do I own?". For apps that explain what is in the bottle, see <a href="/compare/wine-label-scanner-apps/">wine label scanner apps</a>.</p>
 {{table:vivino,wine-searcher,cellartracker,delectable}}
 <ul class="cmp-list">
 <li><h3>Vivino</h3><p class="cmp-meta">iPhone, Android, Web · free, Premium from $4.99</p><p>The biggest, by its own figures. Scan a label for a crowd rating, reviews, tasting notes and food pairings, and buy from partner merchants in the app. Its listing describes no lessons or quizzes. Vivino lists the restaurant wine-list scanner as a <a href="https://www.vivino.com/en/premium" rel="nofollow noopener">Premium benefit</a>.</p></li>
@@ -244,7 +244,7 @@ const vivinoAlts = {
 <h2>First: what do you want that Vivino does not give you?</h2>
 <p>Vivino is the largest wine app by its own figures ({{app:vivino:short.scale}}), and no other app here states a database that size. Here are six reasons people look for an alternative. Find yours.</p>
 <ul class="cmp-list">
-<li><h3>"I want to learn about wine, not just see a score"</h3><p><strong>Winelingo</strong> or <strong>Wine Master</strong>. Winelingo teaches in short lessons and games, and its scanner explains why a wine tastes the way it does; free to start, Premium $3.99 a month, iPhone plus any browser. Wine Master is a free course of more than 460 lessons on iPhone, Android and the web; its <a href="https://apps.apple.com/us/app/wine-master-learn-wine/id6812080826" rel="nofollow noopener">iPhone listing</a> says its label scan reads the words on a label and does not look the wine up in a database.</p></li>
+<li><h3>"I want to learn about wine, not just see a score"</h3><p><strong>Winelingo</strong> or <strong>Wine Master</strong>. Winelingo teaches in short lessons and games, and its scanner explains why a wine tastes the way it does (see <a href="/compare/wine-label-scanner-apps/">more scanner apps that explain the wine</a>); free to start, Premium $3.99 a month, iPhone plus any browser. Wine Master is a free course of more than 460 lessons on iPhone, Android and the web; its <a href="https://apps.apple.com/us/app/wine-master-learn-wine/id6812080826" rel="nofollow noopener">iPhone listing</a> says its label scan reads the words on a label and does not look the wine up in a database.</p></li>
 <li><h3>"I mostly want prices and where to buy"</h3><p><strong>Wine-Searcher</strong>. It compares prices across merchants and sends you to the merchant's own site to buy.</p></li>
 <li><h3>"I want a proper cellar"</h3><p><strong>CellarTracker</strong>. Built for collectors: inventory, community tasting notes, values and drinking windows. The free tier tracks your bottles; a subscription ($40 to $500 a year by cellar size) adds prices and valuation.</p></li>
 <li><h3>"I want a journal of what I drink"</h3><p><strong>Delectable</strong> keeps a photo journal and shows what wine professionals drink. Note that its iPhone app was last updated in September 2021. <a href="/compare/vivino-vs-delectable/">Vivino vs Delectable</a>.</p></li>
@@ -332,7 +332,7 @@ const ourAlts = {
 <h2>When Winelingo is the right choice</h2>
 <ul>
 <li>You want to learn wine in short daily lessons and also understand the bottle or the wine list in front of you, in one app.</li>
-<li>You want the scan to explain the wine (body, tannin, acidity, sweetness and why), and to pick bottles from a wine list that match your own palate.</li>
+<li>You want the scan to explain the wine (body, tannin, acidity, sweetness and why), and to pick bottles from a wine list that match your own palate. See how it compares with other <a href="/compare/wine-label-scanner-apps/">label scanner apps</a>.</li>
 <li>You run a restaurant or wine bar and want your team trained on your own wine list. See <a href="/business/">Winelingo for restaurants</a>.</li>
 <li>You want an app with no wine shop and no ads.</li>
 </ul>
@@ -580,7 +580,7 @@ const learnApps = {
 <li><strong>Try the free part first.</strong> Nearly every app here has one, though Wine Trainer's lasts 48 hours and two listings do not say what is free. The best app is the one you still open after a week.</li>
 <li><strong>Look at the last update.</strong> Three apps on this page have not been updated for more than a year.</li>
 </ul>
-<p>Looking for ratings, prices or a cellar instead? See <a href="/compare/best-wine-apps/">the best wine apps by what you want to do</a>.</p>
+<p>Want a short daily lesson with a streak? See <a href="/compare/duolingo-for-wine/">apps like Duolingo for wine</a>. Prefer to be quizzed? See <a href="/compare/wine-quiz-apps/">the best wine quiz apps</a>. Looking for ratings, prices or a cellar instead? See <a href="/compare/best-wine-apps/">the best wine apps by what you want to do</a>.</p>
 `,
   faqs: [
     { q: "What is the best app to learn about wine?", a: "It depends on how you want to learn. For a step-by-step course in short daily lessons: Winelingo (iPhone and web, free to start, Premium $3.99 a month), Wine Master (iPhone, Android and web; its listing says it is entirely free) or Sommy (iPhone). To learn from the bottle in front of you: Winelingo, Sommo, SomeWine, Sommy or Wine Master, which combine lessons with a label scan. For WSET Level 2 study: Duo Vino, which is built around the exam, or Sommo and Wine Master, which include Level 2 practice. For blind tasting practice: Sensium." },
@@ -641,7 +641,7 @@ const duolingoWine = {
 <li><strong>A link to real wine.</strong> Words stick when you use them; wine knowledge sticks when you taste. An app that connects a lesson to the bottle on your table (by scanning the label, or by a guided tasting) gives you that.</li>
 <li><strong>Try the free part first.</strong> Every app on this page has one. The best app is the one you still open after a week.</li>
 </ul>
-<p>Want to see every kind of wine-learning app, including flashcards and blind-tasting drills? See <a href="/compare/best-apps-to-learn-wine/">the best apps to learn about wine</a>. Studying for an exam? See <a href="/compare/free-wset-practice-tests/">free WSET practice tests</a>.</p>
+<p>Want to see every kind of wine-learning app, including flashcards and blind-tasting drills? See <a href="/compare/best-apps-to-learn-wine/">the best apps to learn about wine</a>. Only want the questions? See <a href="/compare/wine-quiz-apps/">the best wine quiz apps</a>. Studying for an exam? See <a href="/compare/free-wset-practice-tests/">free WSET practice tests</a>.</p>
 `,
   faqs: [
     { q: "Is there a Duolingo for wine?", a: "Not from Duolingo itself, but several wine apps work the same way, with short daily lessons, streaks and quizzes. Winelingo has 193 short lessons with a streak, hearts, a weekly league and games against friends, plus a label scanner (iPhone, and the course in any browser). Wine Master is free with more than 460 lessons. Duo Vino is built around WSET Level 2. VINYO calls itself the Duolingo of wine. None of them is connected with Duolingo." },
@@ -696,7 +696,7 @@ const quizApps = {
 <h2>How to choose</h2>
 <ul>
 <li><strong>Fun or study?</strong> A daily quiz or a game with friends keeps you playing; a question bank aligned with an exam gets you through the exam. They are different apps.</li>
-<li><strong>Do you also want to learn the answers?</strong> A quiz shows what you do not know. An app with lessons next to its quizzes, or a course you take alongside, fills the gap.</li>
+<li><strong>Do you also want to learn the answers?</strong> A quiz shows what you do not know. An app with lessons next to its quizzes, or a course you take alongside, fills the gap. See <a href="/compare/duolingo-for-wine/">apps that teach wine in daily lessons</a>.</li>
 <li><strong>Check your phone and your language.</strong> Several of these are only on Apple devices, one is browser only, and Winology is not on the US App Store.</li>
 </ul>
 `,
