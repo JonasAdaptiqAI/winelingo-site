@@ -71,7 +71,7 @@
     },
     "scale": "Vivino states over 70 million users and 16 million wines"
    },
-   "android_checked": "2026-11-10"
+   "android_checked": "2026-12-24"
   },
   {
    "id": "delectable",
@@ -140,7 +140,7 @@
      "buy_wine_in_app": "Described in a listing from 2021"
     }
    },
-   "android_checked": "2026-11-10"
+   "android_checked": "2026-12-24"
   },
   {
    "id": "cellartracker",
@@ -214,7 +214,7 @@
      "buy_wine_in_app": "Shows prices and offers, links to sellers"
     }
    },
-   "android_checked": "2026-11-10"
+   "android_checked": "2026-12-24"
   },
   {
    "id": "wine-searcher",
@@ -285,7 +285,7 @@
     },
     "scale": "Wine-Searcher states 8 million offers from 55,000 merchants"
    },
-   "android_checked": "2026-11-10"
+   "android_checked": "2026-12-24"
   },
   {
    "id": "hello-vino",
@@ -549,7 +549,7 @@
      "food_pairing": "A pairing chart; more results need Plus"
     }
    },
-   "android_checked": "2026-11-10"
+   "android_checked": "2026-12-24"
   },
   {
    "id": "cork-dork",
@@ -613,7 +613,7 @@
      "quizzes_or_games": "Flashcards and map quizzes"
     }
    },
-   "android_checked": "2026-11-10"
+   "android_checked": "2026-12-24"
   },
   {
    "id": "true-wine",
@@ -709,7 +709,7 @@
     "tasting_journal": "A guided tasting flow saves your tasting notes to the cellar.",
     "food_pairing": "'Food pairing covers 44 dishes' (App Store and Google Play listings)."
    },
-   "scale": "The App Store description states 28 islands, 460+ lessons and 14 languages; the Google Play listing adds 'more than 4,700 questions'. No user numbers are published. First released 18 September 2026; no ratings on the US App Store yet; Google Play shows 10+ downloads.",
+   "scale": "The App Store description states 28 islands, 460+ lessons and 14 languages; the Google Play listing adds 'more than 4,700 questions'. No user numbers are published. First released 18 September 2026; no ratings on the US App Store yet; Google Play shows 100+ downloads.",
    "app_store": {
     "url": "https://apps.apple.com/us/app/wine-master-learn-wine/id6812080826",
     "rating": null,
@@ -744,7 +744,7 @@
    },
    "checked": "2026-12-24",
    "name_on_store": "Wine Master: Wine Study & Exam",
-   "android_checked": "2026-11-16"
+   "android_checked": "2026-12-24"
   },
   {
    "id": "sommo",

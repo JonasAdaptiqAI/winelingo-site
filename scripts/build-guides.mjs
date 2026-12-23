@@ -75,7 +75,9 @@ for (const f of files) {
   const dateOn = (key) => (was.match(new RegExp(`"${key}":"(\\d{4}-\\d{2}-\\d{2})"`)) || [])[1];
   const published = g.published || dateOn("datePublished") || TODAY;
   const modified = only ? TODAY : dateOn("dateModified") || TODAY;
-  const title = `${g.title.replace(/\s*\|\s*Winelingo$/, "")} | Winelingo`;
+  // The site name goes on the end when the whole title still fits in 60 characters, and is left off when it does not.
+  const bare = g.title.replace(/\s*\|\s*Winelingo$/, "");
+  const title = `${bare} | Winelingo`.length <= 60 ? `${bare} | Winelingo` : bare;
   if (title.length > 60) throw new Error(`${f}: title ${title.length} chars`);
 
   // ---- head
