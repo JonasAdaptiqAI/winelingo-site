@@ -1,5 +1,5 @@
 {
- "_about": "Winelingo's own facts, in the same shape as the apps in competitors.json. Checked 2026-11-10 against the live App Store listing (version 1.5.4), /pricing/ and /course/. Update this file when the app or the prices change, then run scripts/build-compare.mjs.",
+ "_about": "Winelingo's own facts, in the same shape as the apps in competitors.json. Checked 2026-12-24 against the live App Store listing (version 1.5.10), /pricing/ and /course/. Update this file when the app or the prices change, then run scripts/build-compare.mjs.",
  "id": "winelingo",
  "name": "Winelingo",
  "maker": "Jonas Egeskov (Egeskov Engineering), Denmark",
@@ -35,8 +35,8 @@
  "scale": "Launched August 2026; a new, small app",
  "app_store": {
   "url": "https://apps.apple.com/app/id6785896824",
-  "version": "1.5.5",
-  "last_updated": "2026-11-10"
+  "version": "1.5.10",
+  "last_updated": "2026-12-10"
  },
  "limits_or_tradeoffs": [
   "No Android app: on Android the course and the tests run in the browser, but scanning needs the iPhone app",

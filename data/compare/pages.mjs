@@ -38,7 +38,7 @@ const faq = {
 <li><strong>Not a cellar manager.</strong> It keeps a tasting journal, not an inventory of bottles.</li>
 <li><strong>Not a qualification.</strong> It prepares you for a WSET or sommelier course, but it does not replace one or give a certificate.</li>
 </ul>
-<p>If one of those is what you need, see <a href="/compare/">how Winelingo compares with other wine apps</a>, including when another app is the better choice.</p>
+<p>If one of those is what you need, see <a href="/compare/">how Winelingo compares with other wine apps</a>, including when another app is the better choice. There are also separate comparisons of <a href="/compare/duolingo-for-wine/">apps like Duolingo for wine</a>, <a href="/compare/wine-label-scanner-apps/">wine label scanner apps</a> and <a href="/compare/wine-quiz-apps/">wine quiz apps</a>.</p>
 `,
   faqs: [
     { q: "What is Winelingo?", a: "Winelingo is a wine-education app for iPhone, with the same course in any web browser. It teaches wine in short, interactive lessons, has games and free practice tests, and scans a wine label or a restaurant wine list and explains the wine in plain words." },
@@ -142,10 +142,10 @@ const best = {
 <li><h3>True Wine</h3><p class="cmp-meta">iPhone · free, Premium $9.99 a month or $59.99 a year</p><p>Game-style lessons and a map of wine regions. The app was last updated in March 2025.</p></li>
 </ul>
 
-<p>There are more learning apps than these five. <a href="/compare/best-apps-to-learn-wine/">The best apps to learn about wine</a> compares seventeen, including Sommo, Sommy, Duo Vino and VINYO. WSET's own app, WSET Tasting Notes, is a tasting-note tool, not a course.</p>
+<p>There are more learning apps than these five. <a href="/compare/best-apps-to-learn-wine/">The best apps to learn about wine</a> compares seventeen, including Sommo, Sommy, Duo Vino and VINYO. If a daily habit is what you want, see <a href="/compare/duolingo-for-wine/">apps like Duolingo for wine</a>. WSET's own app, WSET Tasting Notes, is a tasting-note tool, not a course.</p>
 
 <h2>Apps for the bottle in front of you</h2>
-<p>These are the apps most people mean by "wine app": point the camera at a label and get an answer. They answer different questions, though. Vivino answers "is it good?", Wine-Searcher answers "what should it cost?", CellarTracker answers "what do I own?".</p>
+<p>These are the apps most people mean by "wine app": point the camera at a label and get an answer. They answer different questions, though. Vivino answers "is it good?", Wine-Searcher answers "what should it cost?", CellarTracker answers "what do I own?". For apps that explain what is in the bottle, see <a href="/compare/wine-label-scanner-apps/">wine label scanner apps</a>.</p>
 {{table:vivino,wine-searcher,cellartracker,delectable}}
 <ul class="cmp-list">
 <li><h3>Vivino</h3><p class="cmp-meta">iPhone, Android, Web · free, Premium from $4.99</p><p>The biggest, by its own figures. Scan a label for a crowd rating, reviews, tasting notes and food pairings, and buy from partner merchants in the app. Its listing describes no lessons or quizzes. Vivino lists the restaurant wine-list scanner as a <a href="https://www.vivino.com/en/premium" rel="nofollow noopener">Premium benefit</a>.</p></li>
@@ -163,7 +163,7 @@ const best = {
 <p>Cork Dork and Winelingo both state that they are not affiliated with WSET or the Court of Master Sommeliers. No app replaces the course itself. For a wider list, see <a href="/compare/free-wset-practice-tests/">free WSET practice tests and mock exams compared</a>.</p>
 
 <h2>One older app to know about</h2>
-<p><strong>Hello Vino</strong> still appears on many lists. It suggests wine for a dish or an occasion and is free, but its iPhone app was last updated in September 2017, according to its <a href="https://apps.apple.com/us/app/hello-vino-wine-assistant/id318447346" rel="nofollow noopener">App Store listing</a>.</p>
+<p><strong>Hello Vino</strong> still appears on many lists. It suggests wine for a dish or an occasion and is free to download, but its iPhone app was last updated in September 2017, according to its <a href="https://apps.apple.com/us/app/hello-vino-wine-assistant/id318447346" rel="nofollow noopener">App Store listing</a>.</p>
 
 <h2>How to choose</h2>
 <p>You do not have to pick one. A common pairing is a ratings app for the shop shelf and a learning app for the rest of the week: the first tells you what other people thought, the second teaches you why you like what you like, so you need the first one less over time.</p>
@@ -171,7 +171,7 @@ const best = {
   faqs: [
     { q: "What is the best wine app in 2026?", a: "There is no single best one, because wine apps do different jobs. Vivino is the largest for ratings and buying. Wine-Searcher is the one for prices. CellarTracker is the one for managing a cellar. For learning wine, Winelingo and Wine Master are step-by-step courses." },
     { q: "What is the best app to learn about wine?", a: "Winelingo and Wine Master both teach wine step by step in short lessons. Winelingo adds games, a scanner that explains the bottle or wine list in front of you, and free WSET-style practice tests; it is free to start, with Premium at $3.99 a month. Wine Master's listing says it is free with no in-app purchases and has more than 460 lessons; its label scan reads the words on a label and does not look the wine up in a database." },
-    { q: "Which wine apps are free?", a: "Most are free to download with a paid tier. Wine Master's listing says it is entirely free, and Hello Vino lists no in-app purchases. Vivino, Wine-Searcher, CellarTracker, Delectable, SomeWine and Winelingo all have a free tier and a paid one." },
+    { q: "Which wine apps are free?", a: "Most are free to download with a paid tier. Wine Master's listing says it is entirely free. Hello Vino is free to download, but its listing mentions in-app purchases without naming a price. Vivino, Wine-Searcher, CellarTracker, Delectable, SomeWine and Winelingo all have a free tier and a paid one." },
     { q: "Which wine app scans restaurant wine lists?", a: "Vivino (listed as a Premium benefit), CellarTracker (listed under Beta in its help pages), SomeWine (Pro) and Winelingo (Premium) all describe wine-list scanning. All four describe pointing you to the bottles on the list that suit your own taste." },
   ],
 };
@@ -244,11 +244,11 @@ const vivinoAlts = {
 <h2>First: what do you want that Vivino does not give you?</h2>
 <p>Vivino is the largest wine app by its own figures ({{app:vivino:short.scale}}), and no other app here states a database that size. Here are six reasons people look for an alternative. Find yours.</p>
 <ul class="cmp-list">
-<li><h3>"I want to learn about wine, not just see a score"</h3><p><strong>Winelingo</strong> or <strong>Wine Master</strong>. Winelingo teaches in short lessons and games, and its scanner explains why a wine tastes the way it does; free to start, Premium $3.99 a month, iPhone plus any browser. Wine Master is a free course of more than 460 lessons on iPhone, Android and the web; its <a href="https://apps.apple.com/us/app/wine-master-learn-wine/id6812080826" rel="nofollow noopener">iPhone listing</a> says its label scan reads the words on a label and does not look the wine up in a database.</p></li>
+<li><h3>"I want to learn about wine, not just see a score"</h3><p><strong>Winelingo</strong> or <strong>Wine Master</strong>. Winelingo teaches in short lessons and games, and its scanner explains why a wine tastes the way it does (see <a href="/compare/wine-label-scanner-apps/">more scanner apps that explain the wine</a>); free to start, Premium $3.99 a month, iPhone plus any browser. Wine Master is a free course of more than 460 lessons on iPhone, Android and the web; its <a href="https://apps.apple.com/us/app/wine-master-learn-wine/id6812080826" rel="nofollow noopener">iPhone listing</a> says its label scan reads the words on a label and does not look the wine up in a database.</p></li>
 <li><h3>"I mostly want prices and where to buy"</h3><p><strong>Wine-Searcher</strong>. It compares prices across merchants and sends you to the merchant's own site to buy.</p></li>
 <li><h3>"I want a proper cellar"</h3><p><strong>CellarTracker</strong>. Built for collectors: inventory, community tasting notes, values and drinking windows. The free tier tracks your bottles; a subscription ($40 to $500 a year by cellar size) adds prices and valuation.</p></li>
 <li><h3>"I want a journal of what I drink"</h3><p><strong>Delectable</strong> keeps a photo journal and shows what wine professionals drink. Note that its iPhone app was last updated in September 2021. <a href="/compare/vivino-vs-delectable/">Vivino vs Delectable</a>.</p></li>
-<li><h3>"I want an app that does not sell wine"</h3><p><strong>Winelingo</strong> does not sell wine, and the listings for <strong>CellarTracker</strong> and <strong>Wine Master</strong> describe no wine sales; CellarTracker shows merchant prices from Wine-Searcher. Wine-Searcher does not sell wine itself either; it links to merchants.</p></li>
+<li><h3>"I want an app that does not sell wine"</h3><p><strong>Winelingo</strong> does not sell wine, and the listing for <strong>Wine Master</strong> describes no wine sales. <strong>CellarTracker</strong> does not sell wine itself, but it shows merchant prices, <a href="https://support.cellartracker.com/article/128-retail-offers-in-cellartracker" rel="nofollow noopener">retailer offers</a> and WineBid auctions that link to the seller. Wine-Searcher does not sell wine itself either; it links to merchants.</p></li>
 <li><h3>"I want scanning, a cellar and lessons in one app"</h3><p><strong>SomeWine</strong>, a new iPhone app (July 2026). The free plan is limited to 10 label scans in total and a 3-bottle cellar; Pro is $4.99 a month (<a href="https://somewine.app/pricing" rel="nofollow noopener">somewine.app/pricing</a>).</p></li>
 </ul>
 
@@ -260,7 +260,7 @@ const vivinoAlts = {
 `,
   faqs: [
     { q: "What is the best alternative to Vivino?", a: "It depends on what you want instead. For learning about wine: Winelingo or Wine Master. For prices and where to buy: Wine-Searcher. For managing a cellar: CellarTracker. For a photo journal: Delectable, although its iPhone app was last updated in 2021." },
-    { q: "Is there an app like Vivino that does not sell wine?", a: "Yes. Winelingo does not sell wine, and the listings for CellarTracker and Wine Master describe no wine sales. Wine-Searcher compares merchant prices and links to the merchant but does not sell wine itself. None of them states a community as large as Vivino's." },
+    { q: "Is there an app like Vivino that does not sell wine?", a: "Yes. Winelingo does not sell wine, and the listing for Wine Master describes no wine sales. CellarTracker does not sell wine itself, but it shows retailer offers and auctions that link to the seller. Wine-Searcher compares merchant prices and links to the merchant but does not sell wine itself. None of them states a community as large as Vivino's." },
     { q: "Is there a free alternative to Vivino?", a: "Vivino itself is free to download, and its listing describes scanning and ratings without marking them as paid. Of the alternatives, Wine-Searcher, CellarTracker, Delectable and Winelingo all have free tiers, and Wine Master's listing says it is entirely free." },
   ],
 };
@@ -276,7 +276,7 @@ const vivinoDelectable = {
   deck: "Two label-scanning apps with different ideas: Vivino is crowd ratings and a shop, Delectable is a journal and a feed of wine professionals.",
   body: `
 <h2>The short answer</h2>
-<p><strong>For most people in 2026, Vivino.</strong> It is actively updated (its iPhone app was updated in November 2026), has a far larger community, and has a cellar, food pairings and, in Premium, a wine-list scanner.</p>
+<p><strong>For most people in 2026, Vivino.</strong> It is actively updated (its iPhone app was updated in December 2026), has a far larger community, and has a cellar, food pairings and, in Premium, a wine-list scanner.</p>
 <p><strong>Delectable</strong>'s strengths are its feed of sommeliers, winemakers and critics, unlimited free label scans, and Vinous reviews in its Premium tier. But its iPhone app was last updated on 14 September 2021 and its <a href="https://play.google.com/store/apps/details?id=com.delectable.mobile" rel="nofollow noopener">Android app</a> in April 2024, so check that it works well on your phone before you move your notes into it.</p>
 <p>Winelingo is neither of these: it is a learning app, and we make it. We have tried to write this page the way we would want a comparison of our own app written.</p>
 
@@ -332,7 +332,7 @@ const ourAlts = {
 <h2>When Winelingo is the right choice</h2>
 <ul>
 <li>You want to learn wine in short daily lessons and also understand the bottle or the wine list in front of you, in one app.</li>
-<li>You want the scan to explain the wine (body, tannin, acidity, sweetness and why), and to pick bottles from a wine list that match your own palate.</li>
+<li>You want the scan to explain the wine (body, tannin, acidity, sweetness and why), and to pick bottles from a wine list that match your own palate. See how it compares with other <a href="/compare/wine-label-scanner-apps/">label scanner apps</a>.</li>
 <li>You run a restaurant or wine bar and want your team trained on your own wine list. See <a href="/business/">Winelingo for restaurants</a>.</li>
 <li>You want an app with no wine shop and no ads.</li>
 </ul>
@@ -356,11 +356,13 @@ const ourAlts = {
 // ---- Pages added 2026-11-16: the questions people put to AI assistants that the pages above
 // do not answer (exam practice, staff training). Facts: wset-practice.json, staff-training.json.
 const D16 = "2026-11-16";
+const D24 = "2026-12-24"; // the first eleven apps and Wine Master re-checked
 
 const wsetPractice = {
   path: "/compare/free-wset-practice-tests/",
   crumbs: C,
-  checked: D16,
+  checked: D24,
+  checkedFrom: D16, // Eclavin's site and Udemy could not be read on 24 December
   things: "resources",
   title: "Free WSET Practice Tests and Mock Exams Compared (2026) | Winelingo",
   desc: "Where to find WSET Level 1, 2 and 3 practice questions and mock exams, free and paid: what each offers, what needs an account, and the real exam formats.",
@@ -372,7 +374,7 @@ const wsetPractice = {
 <h2>The short version</h2>
 <div class="table-wrap cmp"><table class="data"><thead><tr><th scope="col">If you want</th><th scope="col">Look at</th><th scope="col">Why</th></tr></thead><tbody>
 <tr><td>A free mock exam right now, no account</td><td>portnwine, Sommo, Wine Exam Trainer, Winelingo</td><td>Each opens a mock in the browser with no sign-up shown. Wine Exam Trainer's free mock is one per level, for Level 2 and 3</td></tr>
-<tr><td>The largest free question bank we found</td><td>Wine Master: Learn Wine</td><td>Its listing says more than 4,700 questions, free, with timed mocks (iPhone, Android and web)</td></tr>
+<tr><td>The largest free question bank we found</td><td>Wine Master: Wine Study &amp; Exam</td><td>Its listing says more than 4,700 questions, free, with timed mocks (iPhone, Android and web)</td></tr>
 <tr><td>Many different mock papers for Level 2 or 3</td><td>Wine Exam Trainer, WineRevision</td><td>Wine Exam Trainer is a paid bank of 3,516 questions; WineRevision is free with an account</td></tr>
 <tr><td>Practice for the Level 3 written questions</td><td>Sommo, ThirtyFifty, Wine Exam Trainer</td><td>Typed answers marked by AI (Sommo's paid plan, Wine Exam Trainer), or short-written mock exams from a WSET course provider (ThirtyFifty)</td></tr>
 <tr><td>Flashcards more than tests</td><td>Brainscape, Cork Dork</td><td>Spaced-repetition cards for Level 2 and 3</td></tr>
@@ -383,17 +385,17 @@ const wsetPractice = {
 <h2 id="format">What the real exams look like</h2>
 <p>Before you pick a practice test, check that it matches the exam you will sit.</p>
 {{examformat}}
-<p>WSET's own web pages show different exam times in places; the figures above follow the specification PDFs.</p>
+<p>The WSET figures above follow its specification PDFs.</p>
 <p>At Level 1 and Level 2 the exam is multiple choice only, one mark per question, and nothing is subtracted for a wrong answer. Level 3 is different: besides 50 multiple-choice questions there are four short-written questions and a blind tasting of two wines, and you need 55% in each part. A multiple-choice mock prepares you for only one of those three parts.</p>
 
 <h2 id="free">Free, in a browser, without an account</h2>
 {{wset:winelingo-tests,sommo,portnwine,eclavin,open-exam-prep,wset-official-specifications}}
 <ul class="cmp-list">
 <li><h3>Winelingo practice tests</h3><p class="cmp-meta">Website · free · no account</p><p>Ours. A <a href="/tests/wset-level-2-mock-exam/">50-question Level 2 mock exam</a>, plus shorter sets for <a href="/tests/wset-level-1-practice/">Level 1</a> (10 questions), <a href="/tests/wset-level-3-practice/">Level 3</a> (30 multiple-choice questions) and the <a href="/tests/introductory-sommelier-practice/">Introductory Sommelier exam</a> (30 questions). Each has a timed exam mode and a practice mode that explains every answer. The limit: each exam has one fixed set of questions, so the second attempt shows the same ones. For more variety, use one of the larger banks below.</p></li>
-<li><h3>Sommo</h3><p class="cmp-meta">Website, iPhone, Android · web mocks free · no account</p><p>Free browser mock tests for WSET Level 1, 2 and 3 with unlimited retakes, and a 70-question Introductory Sommelier practice exam drawn from a bank of 162. The Level 1 mock draws 50 questions from a bank of 180. Sommo's own page says its quiz is "not an official paper or a complete exam simulation". In the app, Levels 2 to 4 need the paid plan ($4.99 a month or $29.99 a year in the US), which also adds typed answers marked by AI.</p></li>
+<li><h3>Sommo</h3><p class="cmp-meta">Website, iPhone, Android · web mocks free · no account</p><p>Free browser mock tests for WSET Level 1, 2 and 3 with unlimited retakes, and a 70-question Introductory Sommelier practice exam drawn from a bank of 162. The Level 1 mock draws 50 questions from a bank of 174. Sommo's own page says its quiz is "not an official paper or a complete exam simulation". In the app, Levels 2 to 4 need the paid plan ($4.99 a month or $29.99 a year in the US), which also adds typed answers marked by AI.</p></li>
 <li><h3>portnwine</h3><p class="cmp-meta">Website · free · no sign-up shown</p><p>Timed mock papers for Level 1 (30 questions in 45 minutes), Level 2 (50 in 60 minutes) and Level 3 (50 multiple-choice questions), drawn at random on each attempt, with a written explanation for every question at the end. The site does not say how large its question bank is or who writes the questions.</p></li>
 <li><h3>Eclavin</h3><p class="cmp-meta">Website, iPhone · web questions free · no account</p><p>100 free questions each for Level 1 and Level 2 on the web, every one with a worked explanation. Level 3 is in the iPhone app only, behind a $17.99 unlock.</p></li>
-<li><h3>OpenExamPrep</h3><p class="cmp-meta">Website · free · no registration</p><p>A general exam-prep site with 100 practice questions and explanations for Level 2 and 100 for Level 3. The site says its questions are "independently developed simulations" and that coverage and difficulty "may differ from the actual exam".</p></li>
+<li><h3>OpenExamPrep</h3><p class="cmp-meta">Website · free · no registration</p><p>A general exam-prep site with practice questions with explanations: 100 for Level 1, 100 for Level 2 and 130 for Level 3. The site says its questions are "independently developed simulations" and that coverage and difficulty "may differ from the actual exam".</p></li>
 <li><h3>WSET's own specifications</h3><p class="cmp-meta">PDF · free · official</p><p>The specification for each level has the exam format and five sample multiple-choice questions with an answer key; the Level 3 document adds one sample written question without a model answer. It is a small set, but these are the only official questions WSET publishes openly, as far as we found, and the document also lists every learning outcome you can be asked about.</p></li>
 </ul>
 
@@ -401,8 +403,8 @@ const wsetPractice = {
 {{wset:winerevision,wine-master-learn-wine,thirtyfifty}}
 <ul class="cmp-list">
 <li><h3>WineRevision</h3><p class="cmp-meta">Website · free · account needed for the full mocks</p><p>The site says it has, for Level 2, more than 450 flashcards and 6 mock exams (300 questions) and, for Level 3, more than 1,150 flashcards and 10 mock exams (500 questions). The counters on its homepage show much smaller numbers, and we could not check behind the login. A 10-question Level 2 sample is open without an account. The site does not name who runs it.</p></li>
-<li><h3>Wine Master: Learn Wine</h3><p class="cmp-meta">iPhone, Android, Web · free</p><p>Its App Store listing describes practice for WSET Levels 1 to 3 "with more than 4,700 questions and a written explanation for every answer", including timed mock exams, and says the app is free with no ads or in-app purchases. The app is new (first released in September 2026).</p></li>
-<li><h3>ThirtyFifty</h3><p class="cmp-meta">Website · Level 1 free with an account · Level 2 £15 · Level 3 mocks £30</p><p>Written by a WSET course provider in London. Two free Level 1 mock exams of 30 questions; five Level 2 mock exams of 50 questions for £15; for Level 3, ten multiple-choice mocks and four short-written exams. Free to ThirtyFifty's own students.</p></li>
+<li><h3>Wine Master: Wine Study &amp; Exam</h3><p class="cmp-meta">iPhone, Android, Web · free</p><p>Its App Store listing describes practice for WSET Levels 1 to 3 "with more than 4,700 questions and a written explanation for every answer", including timed mock exams, and says the app is free with no ads or in-app purchases. The app is new (first released in September 2026).</p></li>
+<li><h3>ThirtyFifty</h3><p class="cmp-meta">Website · Level 1 free with an account · Level 2 £20 · Level 3 mocks £30</p><p>Written by a WSET course provider in London. Two free Level 1 mock exams of 30 questions; five Level 2 mock exams of 50 questions for £20; for Level 3, ten multiple-choice mocks and four short-written exams. Free to ThirtyFifty's own students.</p></li>
 </ul>
 
 <h2 id="paid">Paid question banks and flashcards</h2>
@@ -443,7 +445,8 @@ const wsetPractice = {
 const staffTraining = {
   path: "/compare/wine-training-for-restaurant-staff/",
   crumbs: C,
-  checked: D16,
+  checked: D24,
+  checkedFrom: D16, // the US school's WSET prices could not be read on 24 December
   things: "tools",
   title: "Wine Training for Restaurant Staff: 14 Tools and Courses Compared | Winelingo",
   desc: "Apps, quiz tools and courses for training servers in wine, compared: what each does, whether it is built on your own wine list, and what it costs.",
@@ -456,8 +459,8 @@ const staffTraining = {
 <p>The tools below do not all do the same job, so start with what your team is missing.</p>
 <div class="table-wrap cmp"><table class="data"><thead><tr><th scope="col">If your team needs</th><th scope="col">Look at</th><th scope="col">What you get</th></tr></thead><tbody>
 <tr><td>To know <em>your</em> list by heart</td><td>Service Well, ShiftTrained, Tablo</td><td>Quizzes built from your own wine list, menu or products, with results the manager can see</td></tr>
-<tr><td>To understand wine itself</td><td>Knowbie, Mitti, Typsy, Vinealto, Winelingo</td><td>A general wine course, from a 30-minute primer (Mitti) to a full course in short lessons</td></tr>
-<tr><td>Your own list in the server's pocket</td><td>Lumintino, SommOne Server, Sorso, WineValueAI</td><td>Your list as a staff reference or a daily brief; none describes quizzes or tests</td></tr>
+<tr><td>To understand wine itself</td><td>Knowbie, Mitti, Typsy, Vinealto, Winelingo</td><td>A general wine course, from a 30-minute primer (Mitti) to a full course in short lessons. Knowbie also turns an uploaded menu into quizzes</td></tr>
+<tr><td>Your own list in the server's pocket</td><td>Lumintino, SommOne Server, Sorso, WineValueAI</td><td>Your list as a staff reference or a daily brief; none offers quizzes yet, though Lumintino has announced them</td></tr>
 <tr><td>A recognised qualification</td><td>WSET Level 1, through a course provider</td><td>A certificate each person keeps</td></tr>
 </tbody></table></div>
 <p>Many teams need two of these: a course so staff can explain why a wine tastes the way it does, and a quiz on the house list so they can sell the bottles you actually pour.</p>
@@ -465,7 +468,7 @@ const staffTraining = {
 <h2 id="own-list">Quizzes built on your own wine list</h2>
 {{staff:shifttrained,tablo,service-well,winelingo-business}}
 <ul class="cmp-list">
-<li><h3>ShiftTrained</h3><p class="cmp-meta">Web app by text link · from $29 a month · free trial</p><p>You upload the wine list as a PDF and AI writes the questions; staff answer on their phones from a text link with nothing to install. Every plan lists manager access, a leaderboard and score tracking. Plans go by number of employees: $29 a month for up to 20, $49 for up to 40, $99 for up to 99.</p></li>
+<li><h3>ShiftTrained</h3><p class="cmp-meta">Web app by text link · from $29 a month · free trial</p><p>You upload the wine list as a PDF or a photo and AI writes the questions; staff answer on their phones from a link sent by text or email, with nothing to install. Every plan lists manager access, a leaderboard and score tracking. Plans go by number of employees: $29 a month for up to 20, $49 for up to 40, $99 for up to 99.</p></li>
 <li><h3>Tablo</h3><p class="cmp-meta">iPhone and Android app · $49.99 a month, unlimited staff · 7-day free trial</p><p>Turns the imported menu, wine list included, into three-minute pre-shift quizzes, and shows the manager who has trained tonight and which categories are weakest. The plan covers 40 quizzes a month. It covers the whole menu, so wine is one part of it.</p></li>
 <li><h3>Service Well</h3><p class="cmp-meta">Phone web app · $15 to $25 per staff member a month · waitlist</p><p>The manager enters the products by name (wine, cocktails, spirits, sake, beer, food) and staff get 60-second quizzes and flashcards. Managers see completion rates and knowledge gaps. Sign-up was by waitlist on the date we checked.</p></li>
 <li><h3>Winelingo for restaurants</h3><p class="cmp-meta">iPhone app and web course · price on request · free trial period</p><p>Ours. We build one ten-question staff test from your wine list by hand, and the team also gets the full wine course and a weekly league. Where the three tools above are stronger: they build quizzes from your own list or products as often as you like (ShiftTrained rebuilds them when you upload the list again), they give the manager scores or completion data, and they publish their prices. Winelingo has no manager dashboard, and the employer cannot see anyone's account.</p></li>
@@ -475,19 +478,19 @@ const staffTraining = {
 {{staff:winelingo-business,knowbie,typsy,mitti-wine-knowledge,vinealto}}
 <ul class="cmp-list">
 <li><h3>Winelingo for restaurants</h3><p class="cmp-meta">iPhone app and web course · English, Danish, German, Spanish</p><p>A full wine course in lessons of about five minutes, with games, a weekly team league and a scanner that explains the bottle in front of you. It suits teams where the gap is wine knowledge itself. See <a href="/business/">Winelingo for restaurants</a> and try <a href="/tests/">the practice tests</a>: 13 are free with no account, five of them written for floor staff.</p></li>
-<li><h3>Knowbie</h3><p class="cmp-meta">iPhone and Android app · price on request</p><p>A gamified app that teaches wine, beer, spirits and food pairing in short chapters with quizzes and badges. It lists a progress dashboard and pre-shift messages for managers. No prices are published.</p></li>
-<li><h3>Typsy</h3><p class="cmp-meta">Video courses on web, iPhone, Android · team plan €120 per member a year</p><p>A hospitality learning platform with more than 2,000 short video lessons and tools for assigning and tracking training. Wine is a small part: we found five wine courses out of 183, including "Wine 101 for servers" (seven lessons, about 28 minutes). The price was shown in euros to a visitor in Denmark.</p></li>
-<li><h3>Mitti: Wine Knowledge</h3><p class="cmp-meta">Online course · free · platform free for up to 10 seats</p><p>A free, editable course for servers in four lessons that takes under 30 minutes. A sensible first step for a small team with no budget.</p></li>
-<li><h3>Vinealto</h3><p class="cmp-meta">Web course and apps · business terms on request</p><p>A British wine-education site with its own three-stage course; the Foundation stage is free. The business offer and its prices are shown only after registering.</p></li>
+<li><h3>Knowbie</h3><p class="cmp-meta">iPhone and Android app · price on request</p><p>An app that teaches wine, beer and spirits in short chapters with quizzes. Its Menu Coach turns a menu you upload into staff training with quizzes; the site does not mention wine lists. It lists a team progress dashboard and pre-shift announcements. No prices are published.</p></li>
+<li><h3>Typsy</h3><p class="cmp-meta">Video courses on web, iPhone, Android · team plan €120 per member a year</p><p>A hospitality learning platform with more than 2,000 short video lessons and tools for assigning and tracking training. Wine is a small part: we found five wine courses out of 185, including "Wine 101 for servers" (seven lessons, about 28 minutes). The price was shown in euros to a visitor in Denmark.</p></li>
+<li><h3>Mitti: Wine Knowledge</h3><p class="cmp-meta">Online course · listed as free</p><p>A free, editable course for servers in four lessons that takes under 30 minutes. Mitti's free plan covers up to 10 users, but its pricing page lists training as an add-on without a price, so check that before you roll it out.</p></li>
+<li><h3>Vinealto</h3><p class="cmp-meta">Web course and apps · business terms on request</p><p>A British wine-education site with its own three-stage course; the Foundation stage is free, with places opening in January 2027. The business offer and its prices are shown only after registering.</p></li>
 </ul>
 
 <h2 id="reference">Reference tools for the floor</h2>
-<p>These put your wine list in the server's pocket, with tasting notes, pairings and talking points for each bottle. None of the four describes quizzes or tests. SommOne Server calls itself a staff education program built on your list, and lets a manager see how much each server uses it; Sorso lists staff training sessions on its Enterprise plan.</p>
+<p>These put your wine list in the server's pocket, with tasting notes, pairings and talking points for each bottle. None of the four offers quizzes yet. Lumintino also has short grape and region lessons, and says quizzes from your own list are in development. SommOne Server calls itself a staff education program built on your list, and lets a manager see how much each server uses it; Sorso lists staff training sessions on its Enterprise plan.</p>
 {{staff:my-wine-guide-sommone-server,lumintino,sorso,winevalue-ai}}
 
 <h2 id="qualification">The qualification route</h2>
 {{staff:wset-level-1-award-in-wines,napa-valley-wine-academy}}
-<p>The WSET Level 1 Award in Wines is a beginner qualification with six hours of guided learning, including a multiple-choice exam, taught by independent course providers who set their own prices. One US school lists it from $289 per person. It gives each person a certificate, which matters to some staff and some venues. It does not cover your own list, and at a few hundred dollars per person it costs more than most of the tools above do in a first year, so it tends to suit key staff more than a whole seasonal team. If someone is preparing for it, there are <a href="/compare/free-wset-practice-tests/">free WSET practice tests</a>.</p>
+<p>The WSET Level 1 Award in Wines is a beginner qualification with six hours of guided learning, including a multiple-choice exam, taught by independent course providers who set their own prices. One US school listed it from $289 per person when we checked in November 2026. It gives each person a certificate, which matters to some staff and some venues. It does not cover your own list, and it is priced per person, so it tends to suit key staff more than a whole seasonal team. If someone is preparing for it, there are <a href="/compare/free-wset-practice-tests/">free WSET practice tests</a>.</p>
 
 <h2>Questions to ask before you choose</h2>
 <ul>
@@ -501,18 +504,18 @@ const staffTraining = {
 `,
   faqs: [
     { q: "What is the best app to train restaurant staff on wine?", a: "It depends on the gap. For quizzes built on your own wine list with results the manager can see, look at ShiftTrained (from $29 a month), Tablo ($49.99 a month) or Service Well. For teaching wine itself in short lessons on staff's own phones, Knowbie and Winelingo do that; Winelingo also builds one staff test from the venue's wine list but has no manager dashboard. Typsy covers wine as part of broad hospitality video training." },
-    { q: "How much does wine training for restaurant staff cost?", a: "Published prices on 16 November 2026: ShiftTrained from $29 a month for up to 20 employees, Tablo $49.99 a month for unlimited staff, Service Well $15 to $25 per staff member a month, Typsy €120 per team member a year. Mitti's Wine Knowledge course is free. Knowbie, Lumintino, SommOne Server, Vinealto's business offer, Napa Valley Wine Academy's team courses and Winelingo give prices on request. A WSET Level 1 course costs a few hundred dollars per person, depending on the provider." },
-    { q: "Can staff training be built on our own wine list?", a: "Yes. ShiftTrained and Tablo generate quizzes from the wine list or menu you upload, and Service Well from products you enter. SommOne Server, Lumintino, Sorso and WineValueAI turn your list into a reference or a daily brief for staff. Winelingo builds one ten-question staff test from your list by hand, alongside its general wine course." },
+    { q: "How much does wine training for restaurant staff cost?", a: "Published prices on 24 December 2026: ShiftTrained from $29 a month for up to 20 employees, Tablo $49.99 a month for unlimited staff, Service Well $15 to $25 per staff member a month, Typsy €120 per team member a year. Mitti's Wine Knowledge course is free. Lumintino starts at 30 Canadian dollars a month, billed annually. Knowbie, SommOne Server, Vinealto's business offer, Napa Valley Wine Academy's team courses and Winelingo give prices on request. A WSET Level 1 course costs a few hundred dollars per person, depending on the provider." },
+    { q: "Can staff training be built on our own wine list?", a: "Yes. ShiftTrained and Tablo generate quizzes from the wine list or menu you upload, and Service Well from products you enter. Knowbie builds training and quizzes from an uploaded menu. SommOne Server, Lumintino, Sorso and WineValueAI turn your list into a reference or a daily brief for staff. Winelingo builds one ten-question staff test from your list by hand, alongside its general wine course." },
     { q: "Do servers need a WSET qualification?", a: "No, it is not required to serve wine. WSET Level 1 is a recognised beginner qualification that some venues pay for key staff to take. For a whole team, and especially for seasonal staff, a short course or quizzes on the house wine list are cheaper and quicker to start." },
-    { q: "Is there free wine training for servers?", a: "Yes. Mitti by SafetyCulture has a free Wine Knowledge course for servers that takes under 30 minutes. Winelingo has 13 free practice tests in the browser with no account, five of them written for floor staff (serving wine and guest questions among them), and the first lessons of its course are free. Vinealto's Foundation course is free." },
+    { q: "Is there free wine training for servers?", a: "Yes. Mitti by SafetyCulture has a free Wine Knowledge course for servers that takes under 30 minutes. Winelingo has 13 free practice tests in the browser with no account, five of them written for floor staff (serving wine and guest questions among them), and the first lessons of its course are free. Vinealto's Foundation course is free too, with places opening in January 2027." },
   ],
 };
 
 const learnApps = {
   path: "/compare/best-apps-to-learn-wine/",
   crumbs: C,
-  checked: D16,
-  checkedFrom: "2026-11-10", // seven of the apps were checked with the first batch
+  checked: D24,
+  checkedFrom: D16,
   title: "The Best Apps to Learn About Wine in 2026: 17 Compared | Winelingo",
   desc: "Apps that teach wine, compared: step-by-step courses, apps that scan and teach, and drill apps for exams and blind tasting. Prices, platforms and sources.",
   eyebrow: "Learn wine",
@@ -580,7 +583,7 @@ const learnApps = {
 <li><strong>Try the free part first.</strong> Nearly every app here has one, though Wine Trainer's lasts 48 hours and two listings do not say what is free. The best app is the one you still open after a week.</li>
 <li><strong>Look at the last update.</strong> Three apps on this page have not been updated for more than a year.</li>
 </ul>
-<p>Looking for ratings, prices or a cellar instead? See <a href="/compare/best-wine-apps/">the best wine apps by what you want to do</a>.</p>
+<p>Want a short daily lesson with a streak? See <a href="/compare/duolingo-for-wine/">apps like Duolingo for wine</a>. Prefer to be quizzed? See <a href="/compare/wine-quiz-apps/">the best wine quiz apps</a>. Looking for ratings, prices or a cellar instead? See <a href="/compare/best-wine-apps/">the best wine apps by what you want to do</a>.</p>
 `,
   faqs: [
     { q: "What is the best app to learn about wine?", a: "It depends on how you want to learn. For a step-by-step course in short daily lessons: Winelingo (iPhone and web, free to start, Premium $3.99 a month), Wine Master (iPhone, Android and web; its listing says it is entirely free) or Sommy (iPhone). To learn from the bottle in front of you: Winelingo, Sommo, SomeWine, Sommy or Wine Master, which combine lessons with a label scan. For WSET Level 2 study: Duo Vino, which is built around the exam, or Sommo and Wine Master, which include Level 2 practice. For blind tasting practice: Sensium." },
@@ -596,8 +599,8 @@ const D18 = "2026-12-18";
 const duolingoWine = {
   path: "/compare/duolingo-for-wine/",
   crumbs: C,
-  checked: D18,
-  checkedFrom: "2026-11-10",
+  checked: D24,
+  checkedFrom: D16,
   title: "Is There a Duolingo for Wine? 8 Apps That Teach Wine in Daily Lessons | Winelingo",
   desc: "Apps that teach wine the way language apps teach words: short daily lessons, streaks and quizzes. Eight compared, with prices, platforms and sources.",
   eyebrow: "Learn wine",
@@ -641,7 +644,7 @@ const duolingoWine = {
 <li><strong>A link to real wine.</strong> Words stick when you use them; wine knowledge sticks when you taste. An app that connects a lesson to the bottle on your table (by scanning the label, or by a guided tasting) gives you that.</li>
 <li><strong>Try the free part first.</strong> Every app on this page has one. The best app is the one you still open after a week.</li>
 </ul>
-<p>Want to see every kind of wine-learning app, including flashcards and blind-tasting drills? See <a href="/compare/best-apps-to-learn-wine/">the best apps to learn about wine</a>. Studying for an exam? See <a href="/compare/free-wset-practice-tests/">free WSET practice tests</a>.</p>
+<p>Want to see every kind of wine-learning app, including flashcards and blind-tasting drills? See <a href="/compare/best-apps-to-learn-wine/">the best apps to learn about wine</a>. Only want the questions? See <a href="/compare/wine-quiz-apps/">the best wine quiz apps</a>. Studying for an exam? See <a href="/compare/free-wset-practice-tests/">free WSET practice tests</a>.</p>
 `,
   faqs: [
     { q: "Is there a Duolingo for wine?", a: "Not from Duolingo itself, but several wine apps work the same way, with short daily lessons, streaks and quizzes. Winelingo has 193 short lessons with a streak, hearts, a weekly league and games against friends, plus a label scanner (iPhone, and the course in any browser). Wine Master is free with more than 460 lessons. Duo Vino is built around WSET Level 2. VINYO calls itself the Duolingo of wine. None of them is connected with Duolingo." },
@@ -654,8 +657,8 @@ const duolingoWine = {
 const quizApps = {
   path: "/compare/wine-quiz-apps/",
   crumbs: C,
-  checked: D18,
-  checkedFrom: "2026-11-10",
+  checked: D24,
+  checkedFrom: D16,
   title: "The Best Wine Quiz Apps in 2026: 9 Compared | Winelingo",
   desc: "Wine quiz apps and games compared: question banks, daily quizzes, map games, blind tasting with friends and exam practice. Prices, platforms and sources.",
   eyebrow: "Wine quizzes",
@@ -696,7 +699,7 @@ const quizApps = {
 <h2>How to choose</h2>
 <ul>
 <li><strong>Fun or study?</strong> A daily quiz or a game with friends keeps you playing; a question bank aligned with an exam gets you through the exam. They are different apps.</li>
-<li><strong>Do you also want to learn the answers?</strong> A quiz shows what you do not know. An app with lessons next to its quizzes, or a course you take alongside, fills the gap.</li>
+<li><strong>Do you also want to learn the answers?</strong> A quiz shows what you do not know. An app with lessons next to its quizzes, or a course you take alongside, fills the gap. See <a href="/compare/duolingo-for-wine/">apps that teach wine in daily lessons</a>.</li>
 <li><strong>Check your phone and your language.</strong> Several of these are only on Apple devices, one is browser only, and Winology is not on the US App Store.</li>
 </ul>
 `,
@@ -711,8 +714,8 @@ const quizApps = {
 const scanApps = {
   path: "/compare/wine-label-scanner-apps/",
   crumbs: C,
-  checked: D18,
-  checkedFrom: "2026-11-10",
+  checked: D24,
+  checkedFrom: D16,
   title: "Wine Label Scanner Apps That Explain the Wine: 10 Compared | Winelingo",
   desc: "Apps that scan a wine label and tell you about the wine: ratings, taste, grapes, food pairing or a lesson. What each scan shows, what is free, what it costs.",
   eyebrow: "Scan a label",

@@ -7,7 +7,7 @@
 > and shows no ads. For adults of legal drinking age; enjoy wine responsibly. Made by Jonas
 > Egeskov, Denmark (https://winelingo.app/about/). On the App Store since August 2026.
 
-## Key facts (checked 2026-11-10)
+## Key facts (checked 2026-12-24)
 - Category: wine education (lessons, games, practice tests, label and wine-list scanner). Not a wine shop, not a ratings database, not a cellar manager.
 - Platforms: iPhone app (iOS 16.4+): https://apps.apple.com/app/id6785896824. The course and the tests also run in any browser, including Android and computers: https://winelingo.app/course/. There is no Android app.
 - Price: free to download. Free tier: every lesson in the iPhone app (5 hearts that refill), 5 label scans a month, the first two course units on the web, 13 practice tests. Premium: $3.99 a month, or $29.99 a year in the iPhone app (unlimited hearts, unlimited label and wine-list scans, the whole course on the web). Course for life: $39.99 once on winelingo.app, no subscription. Details: https://winelingo.app/pricing/

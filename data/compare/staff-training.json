@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-16",
+ "checked": "2026-12-24",
  "method": "Facts come from each company's own website (home, pricing, feature and FAQ pages) and, for apps, its store listing, read on the checked date. Nothing was signed up for, installed or tried. Prices are quoted as published on that date, in the currency shown. `short` is Winelingo's own wording of those facts, cut to fit a table cell.",
  "dropped": [
   {
@@ -58,11 +58,11 @@
    "url": "https://www.shifttrained.com/wine-training",
    "what_it_is": "A browser-based menu and wine training tool that uses AI to turn a restaurant's uploaded menu or wine list into short quizzes staff take on their phones.",
    "best_for": "Restaurants that want quizzes generated from their own wine list and menu, sent to staff by text link, with pricing tiers by number of employees (up to 20, 40 or 99; more or multi-location is Enterprise).",
-   "format": "web app (SMS link, no install) + AI tool",
+   "format": "web app (link by text or email, no install) + AI tool",
    "own_wine_list": true,
-   "own_wine_list_note": "\"Upload your wine list PDF, AI generates a full set of questions specific to your bottles, your vintages, your pour costs, your food pairings.\"",
+   "own_wine_list_note": "\"Upload your menu PDF (or a phone photo of the printed copy).\" AI writes the questions from it.",
    "manager_tools": "Listed on every plan: unlimited manager access, leaderboard and score tracking, inspector-ready reporting, editable AI-generated questions, live Toast and Square sync. Enterprise adds cross-location reporting and a corporate dashboard.",
-   "languages": "\"Multi-Language Support\" is listed as BETA; no language list is published on the pricing section.",
+   "languages": "Multi-language support is labelled Beta; the FAQ says it works in Spanish.",
    "price": {
     "public": true,
     "text": "Basic $29 USD/mo (up to 20 employees); Pro $49 USD/mo (up to 40 employees); Max $99 USD/mo (up to 99 employees); Enterprise (multiple locations or 100+ employees): contact. Yearly billing: \"Save 20%\".",
@@ -103,7 +103,7 @@
    "best_for": "Restaurants, hotels and clubs that run (or want) a SommOne digital wine list and want staff education tied to that list and its stock; the company cites Wine Spectator award winners and MICHELIN Guide restaurants as its audience.",
    "format": "web app (Progressive Web App, no app-store download)",
    "own_wine_list": true,
-   "own_wine_list_note": "\"Your wine list IS the curriculum. The training updates the moment you add a new vintage or pour.\"",
+   "own_wine_list_note": "Built around the venue's own SommOne digital wine list.",
    "manager_tools": "Per-server profiles showing how often and how long staff access SommOne and for what; whether they keep up with alerts, featured wines and pairings; whether they make tasting notes. Alerts and notifications to staff devices; low-stock and out-of-stock updates.",
    "languages": null,
    "price": {
@@ -117,7 +117,7 @@
     "No separate price is published for SommOne Server; published prices are for the digital wine list, inventory and suite products, and fees are \"based on the size of your wine and beverage program\". (source: https://www.mywineguide.com/faqs)",
     "The page describes reference content, personal taste profiles, alerts and engagement tracking; it does not describe quizzes, tests or a course structure. (source: https://www.mywineguide.com/restaurant-wine-training)",
     "It is part of a wider wine-program platform (digital list, inventory, POS integrations), so it is not presented as a stand-alone training app. (source: https://www.mywineguide.com/restaurant-wine-training)",
-    "The headline guarantee \"Sell 30% More Wine — or Your Money Back\" is shown without terms on the pages read. (source: https://www.mywineguide.com/restaurant-wine-training)"
+    "The headline guarantee \"Sell 30% More Wine, Guaranteed.\" is shown without terms on the pages read. (source: https://www.mywineguide.com/restaurant-wine-training)"
    ],
    "sources": [
     "https://www.mywineguide.com/restaurant-wine-training",
@@ -134,8 +134,8 @@
    "short": {
     "best": "Venues using a SommOne digital wine list that want staff tied to it",
     "price": "On request; wine-list platform from $200/month",
-    "format": "Web app (PWA) on phones, tablets, PCs",
-    "own_list": "Your list is the curriculum; no quizzes described"
+    "format": "Web app on phones, tablets, PCs",
+    "own_list": "Built on your list; no quizzes described"
    }
   },
   {
@@ -158,7 +158,7 @@
    },
    "certificate_or_qualification": "Course certificates and badges; the Wine 101 for servers course is stated as recognised by the Institute of Hospitality and worth one CPD point.",
    "limits_or_tradeoffs": [
-    "Wine is a small part of the library: five wine courses were found in the course list (Wine 101 for servers, Wine knowledge essentials, Introduction to red wine varietals, Introduction to white wine varietals, Champagne essentials) out of \"183 courses found\". (source: https://www.typsy.com/discover/courses)",
+    "Wine is a small part of the library: five wine courses were found in the course list (Wine 101 for servers, Wine knowledge essentials, Introduction to red wine varietals, Introduction to white wine varietals, Champagne essentials) out of \"185 courses found\". (source: https://www.typsy.com/discover/courses)",
     "Content is general wine and service knowledge on video, not the venue's own wine list. (source: https://www.typsy.com/courses/wine-101-for-servers)",
     "Team pricing is per member per year, so cost scales with headcount. (source: https://www.typsy.com/pricing)",
     "Some enterprise features carry an extra charge: \"Enterprise infrastructure (additional fee applies)\". (source: https://www.typsy.com/pricing)"
@@ -197,8 +197,8 @@
    "languages": "English (site says \"More languages coming soon\")",
    "price": {
     "public": false,
-    "text": "Business: \"Arranged with you\" (prices shown only after registering and entering an access code). Published consumer prices: \"Foundation is free. Bundles from £79\"; Dining \"From 99p a month\".",
-    "free_trial": "Foundation course is free (\"Foundation is free, and earns a certificate\")",
+    "text": "Business: \"Arranged with you\" (prices shown only after registering and entering an access code). Consumer: \"Foundation is free. Places open in January 2027\"; Dining from 99p a month. No bundle price is shown.",
+    "free_trial": "Foundation course is free, with places opening in January 2027",
     "source": "https://vinealto.com/subscribe"
    },
    "certificate_or_qualification": "Vinealto's own awards: Foundation (certificate), Certificate, and Fellowship by examination. These are the company's own awards, not WSET or CMS qualifications.",
@@ -222,7 +222,7 @@
    ],
    "short": {
     "best": "Teams wanting a general wine course bought in packs of ten",
-    "price": "Business on request; Foundation free, bundles from £79",
+    "price": "Business on request; Foundation free, opens January 2027",
     "format": "Web course plus phone apps"
    }
   },
@@ -235,8 +235,8 @@
    "best_for": "Restaurants, clubs and liquor retailers that want general beverage knowledge (not only wine) taught through short game-style lessons, with pre-shift messaging to the team.",
    "format": "phone app (iOS and Android)",
    "own_wine_list": null,
-   "own_wine_list_note": "Not stated for wine lists. The site says: \"Fully customized: Knowbie's environment includes logos, menus and messages from your business.\"",
-   "manager_tools": "\"Progress dashboard for performance tracking\", \"Detailed analytics and insights\", and \"Send pre-shift messages to your team\".",
+   "own_wine_list_note": "Menu Coach: \"Upload a menu and it becomes staff training, with quizzes to prove it stuck.\" The site does not mention wine lists.",
+   "manager_tools": "Operator dashboard with team progress and completion tracking, and pre-shift announcements.",
    "languages": "English (App Store listing)",
    "price": {
     "public": false,
@@ -248,13 +248,12 @@
    "limits_or_tradeoffs": [
     "No subscription price is published despite the \"Simple, Transparent Pricing\" heading. (source: https://getknowbie.com/restaurant/)",
     "Covers beer, wine and spirits together, so wine is one part of the content. (source: https://getknowbie.com/restaurant/)",
-    "The site does not say lessons are generated from the venue's own wine list; customisation is described as logos, menus and messages. (source: https://getknowbie.com/)",
+    "Menu Coach is described for menus; the site does not mention wine lists. (source: https://getknowbie.com/)",
     "App Store listing shows English only and 1 rating. (source: https://apps.apple.com/us/app/knowbie-beverage-training/id1563550561)"
    ],
    "sources": [
     "https://getknowbie.com/",
     "https://getknowbie.com/restaurant/",
-    "https://getknowbie.com/get-started/",
     "https://apps.apple.com/us/app/knowbie-beverage-training/id1563550561"
    ],
    "unverified": [
@@ -267,7 +266,8 @@
    "short": {
     "best": "Venues wanting gamified wine, beer and spirits basics on phones",
     "price": "On request (no amounts published)",
-    "format": "Phone app (iOS and Android)"
+    "format": "Phone app (iOS and Android)",
+    "own_list": "Quizzes from an uploaded menu; wine lists not mentioned"
    }
   },
   {
@@ -364,36 +364,29 @@
    "best_for": "Restaurants that want a single, always-current wine reference for servers (and optionally guests via QR code) instead of printed training packets.",
    "format": "web app (Progressive Web App, no app-store download)",
    "own_wine_list": true,
-   "own_wine_list_note": "\"send us your wine list, and we'll use AI to populate your initial database with tasting notes and characteristics, so you're ready to launch on day one.\"",
-   "manager_tools": "An admin panel: \"When you update a wine in the admin panel, the entire team sees it instantly.\" Notes from tastings and winemaker visits can be stored in the app. No quizzes, team progress or reports are described.",
+   "own_wine_list_note": "You send a photo, PDF or spreadsheet of the list and they load it, researching what is missing; you sign off before staff see it.",
+   "manager_tools": "Updates reach every device at once. Quizzes, a leaderboard and a progress dashboard are announced as \"coming soon\".",
    "languages": null,
    "price": {
-    "public": false,
-    "text": "On request (\"Contact Us for Pricing\")",
-    "free_trial": "No trial stated; a \"Try Live Demo\" link is offered",
+    "public": true,
+    "text": "Plans from CA$30 a month billed annually, plus taxes (prices in Canadian dollars). Three plans by list size: up to 150, 400 and 1,000 wines.",
+    "free_trial": "No trial stated; a demo and a demo restaurant are offered",
     "source": "https://www.lumintino.com/"
    },
    "certificate_or_qualification": null,
    "limits_or_tradeoffs": [
-    "It is described as a search and reference tool (\"The internal search engine for your wine program\"); no lessons, quizzes or progress tracking are described. (source: https://www.lumintino.com/)",
-    "Pricing is not published. (source: https://www.lumintino.com/)",
-    "Initial tasting notes are populated by AI from the list the venue sends, then curated by the venue. (source: https://www.lumintino.com/)"
+    "Quizzes and progress tracking are in development and not available yet. (source: https://www.lumintino.com/)",
+    "Plans are capped by number of wines and list refreshes a year. (source: https://www.lumintino.com/)"
    ],
    "sources": [
     "https://www.lumintino.com/"
    ],
-   "unverified": [
-    "Company name, country and who is behind it",
-    "Price",
-    "Languages",
-    "Only the home page could be read; no separate pricing or FAQ page was found",
-    "lumintino.com could not be re-read in the second check on 2026-11-16 (the page is rendered by script)."
-   ],
+   "unverified": [],
    "short": {
-    "best": "Venues wanting a searchable staff reference of their own list",
-    "price": "On request",
+    "best": "Venues wanting their own list explained on every staff phone",
+    "price": "From CA$30 a month, billed annually",
     "format": "Web app (PWA), no download",
-    "own_list": "A searchable reference, no quizzes"
+    "own_list": "A reference with grape and region lessons; quizzes announced, not yet available"
    }
   },
   {
@@ -477,7 +470,8 @@
     "best": "Staff wanting a recognised beginner wine qualification",
     "price": "Set by provider; e.g. $289.00-$425.00 at one US school",
     "format": "6 hours of guided learning, exam included"
-   }
+   },
+   "checked": "2026-11-16"
   },
   {
    "id": "napa-valley-wine-academy",
@@ -521,7 +515,8 @@
     "best": "Groups of 10+ staff taking WSET or a bespoke class (USA)",
     "price": "Team by quote; WSET Level 1 from $289.00 per person",
     "format": "Online or in-person courses"
-   }
+   },
+   "checked": "2026-11-16"
   },
   {
    "id": "tablo",
@@ -574,7 +569,7 @@
    "format": "web app / short online course (any device)",
    "own_wine_list": false,
    "own_wine_list_note": "Pre-made general course \"designed to help food and drink servers in hospitality establishments recall essential knowledge about wine\"; it is labelled \"Editable\", so a venue could adapt it, but it is not built from the venue's list.",
-   "manager_tools": "Platform-level training tools; the pricing table lists basic training on Free and advanced training on Premium, and mentions a training matrix and performance tracking (which plan includes each was not confirmed).",
+   "manager_tools": "Training is listed on the pricing page as an add-on without a price, while its FAQ says the Free plan has a simplified version of training.",
    "languages": null,
    "price": {
     "public": true,
@@ -603,9 +598,10 @@
    ],
    "short": {
     "best": "Small teams wanting a free 30-minute wine primer for servers",
-    "price": "Course free; platform free up to 10 seats",
+    "price": "Course free; training on the platform is an add-on, price not shown",
     "format": "Short online course, any device"
    }
   }
- ]
+ ],
+ "_checked": "`checked` on an item is the older date of its last check, when some of its facts could not be read on the date at the top."
 }

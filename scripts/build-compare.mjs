@@ -72,13 +72,19 @@ const dash = (why) => `<span class="cmp-n" aria-label="${why}" title="${why}">鈥
 const tri = (v, note) => (v === true ? yes : v === false ? dash("Not described on its site") : '<span class="cmp-u">Not stated</span>') + (note ? ` <small>${esc(note)}</small>` : "");
 const srcLinks = (items) => items.map((a) => `${esc(a.name)}: ${(a.sources || []).slice(0, 5).map((u, i) => `<a href="${esc(u)}" rel="nofollow noopener">[${i + 1}]</a>`).join(" ")}`).join(" 路 ");
 
+// A site that could not be read on the last check keeps its older date, and the table says so.
+const olderNote = (items, checked) => {
+  const old = items.filter((a) => a.checked && a.checked < checked);
+  return old.length ? ` ${old.map((a) => esc(a.name)).join(", ")}: last checked ${longDate(old[0].checked)}.` : "";
+};
+
 // {{staff:a,b,c}}: one row per tool for training restaurant staff.
 function staffTable(ids) {
   const items = pick(STAFF, ids, "staff tool");
   return `<div class="table-wrap cmp"><table class="data"><thead><tr><th scope="col">Tool</th><th scope="col">Best for</th><th scope="col">Format</th><th scope="col">Built on your own wine list</th><th scope="col">Price</th></tr></thead><tbody>
 ${items.map((a) => `<tr><td><strong>${esc(a.name)}</strong></td><td>${esc(a.short.best)}</td><td>${esc(a.short.format)}</td><td>${tri(a.own_wine_list, a.short.own_list)}</td><td>${esc(a.short.price)}</td></tr>`).join("\n")}
 </tbody></table></div>
-<p class="cmp-src">Facts checked ${longDate(staff.checked)}, from each company's own website. Sources: ${srcLinks(items)}. Prices are as published on that date. A dash means the company's site does not describe it; it does not prove the feature is missing.</p>`;
+<p class="cmp-src">Facts checked ${longDate(staff.checked)}, from each company's own website.${olderNote(items, staff.checked)} Sources: ${srcLinks(items)}. Prices are as published on that date. A dash means the company's site does not describe it; it does not prove the feature is missing.</p>`;
 }
 
 // {{wset:a,b,c}}: one row per place to practise exam questions.
@@ -87,7 +93,7 @@ function wsetTable(ids) {
   return `<div class="table-wrap cmp"><table class="data"><thead><tr><th scope="col">Resource</th><th scope="col">Exams covered</th><th scope="col">What is free</th><th scope="col">Timed mock exam</th><th scope="col">Explains answers</th><th scope="col">Paid part</th></tr></thead><tbody>
 ${items.map((a) => `<tr><td><strong>${esc(a.name)}</strong><br><small>${esc(a.short.what)}</small></td><td>${esc((a.levels || []).join(", "))}</td><td>${esc(a.short.free)}</td><td>${tri(a.timed_mock_mode, a.short.timed)}</td><td>${tri(a.explanations)}</td><td>${esc(a.short.price)}</td></tr>`).join("\n")}
 </tbody></table></div>
-<p class="cmp-src">Facts checked ${longDate(wset.checked)}, from each resource's own site or store listing, without creating an account. Sources: ${srcLinks(items)}. A dash means the site does not describe it; it does not prove the feature is missing.</p>`;
+<p class="cmp-src">Facts checked ${longDate(wset.checked)}, from each resource's own site or store listing, without creating an account.${olderNote(items, wset.checked)} Sources: ${srcLinks(items)}. A dash means the site does not describe it; it does not prove the feature is missing.</p>`;
 }
 
 // {{examformat}}: the official exam formats, from the awarding bodies' own pages.
@@ -97,6 +103,14 @@ ${wset.official_format.map((e) => `<tr><td><strong>${esc(e.exam)}</strong></td><
 </tbody></table></div>
 <p class="cmp-src">Sources: ${wset.official_format.map((e) => `<a href="${esc(e.source)}" rel="nofollow noopener">${esc(e.exam)}</a>`).join(" 路 ")}. Checked ${longDate(wset.checked)}. Formats can change; the awarding body's current specification is the authority.</p>`;
 }
+
+// Google Play pages that could not be read on the last check keep their older date, and we say so.
+const androidNote = (apps) => {
+  const old = apps.filter((a) => a.android_checked && a.android_checked < (a.checked || CHECKED));
+  if (!old.length) return "";
+  const from = old.map((a) => a.android_checked).sort();
+  return ` Android details for ${old.map((a) => esc(a.name)).join(", ")} were last checked ${from[0] === from[from.length - 1] ? `on ${longDate(from[0])}` : `between ${longDate(from[0])} and ${longDate(from[from.length - 1])}`}.`;
+};
 
 function table(ids) {
   const apps = ids.map((id) => { if (!APPS[id]) throw new Error(`no facts for app "${id}"`); return APPS[id]; });
@@ -109,7 +123,7 @@ ${row("Paid", (a) => esc(a.short?.paid || a.price?.paid || "No paid tier found")
 ${FEATURES.map(([k, label]) => row(label, (a) => mark(a, k))).join("\n")}
 ${row("iPhone app last updated", (a) => a.app_store?.last_updated ? esc(monthYear(a.app_store.last_updated)) : "Not stated")}
 </tbody></table></div>
-<p class="cmp-src">${checkedText(apps.map((a) => a.checked || CHECKED))} Sources: ${apps.map((a) => `${esc(a.name)}: ${(a.sources || []).slice(0, 6).map((u, i) => `<a href="${esc(u)}" rel="nofollow noopener">[${i + 1}]</a>`).join(" ")}`).join(" 路 ")}. Prices are US prices as listed on that date. A dash for another app means its listing does not describe that feature; it does not prove the feature is missing.</p>`;
+<p class="cmp-src">${checkedText(apps.map((a) => a.checked || CHECKED))} Sources: ${apps.map((a) => `${esc(a.name)}: ${(a.sources || []).slice(0, 6).map((u, i) => `<a href="${esc(u)}" rel="nofollow noopener">[${i + 1}]</a>`).join(" ")}`).join(" 路 ")}. Prices are US prices as listed on that date. A dash for another app means its listing does not describe that feature; it does not prove the feature is missing.${androidNote(apps)}</p>`;
 }
 // {{table:winelingo,vivino}} and {{app:vivino:price.paid}} in the copy are filled from the facts.
 const fill = (html) => html
