@@ -163,7 +163,7 @@ const best = {
 <p>Cork Dork and Winelingo both state that they are not affiliated with WSET or the Court of Master Sommeliers. No app replaces the course itself. For a wider list, see <a href="/compare/free-wset-practice-tests/">free WSET practice tests and mock exams compared</a>.</p>
 
 <h2>One older app to know about</h2>
-<p><strong>Hello Vino</strong> still appears on many lists. It suggests wine for a dish or an occasion and is free, but its iPhone app was last updated in September 2017, according to its <a href="https://apps.apple.com/us/app/hello-vino-wine-assistant/id318447346" rel="nofollow noopener">App Store listing</a>.</p>
+<p><strong>Hello Vino</strong> still appears on many lists. It suggests wine for a dish or an occasion and is free to download, but its iPhone app was last updated in September 2017, according to its <a href="https://apps.apple.com/us/app/hello-vino-wine-assistant/id318447346" rel="nofollow noopener">App Store listing</a>.</p>
 
 <h2>How to choose</h2>
 <p>You do not have to pick one. A common pairing is a ratings app for the shop shelf and a learning app for the rest of the week: the first tells you what other people thought, the second teaches you why you like what you like, so you need the first one less over time.</p>
@@ -171,7 +171,7 @@ const best = {
   faqs: [
     { q: "What is the best wine app in 2026?", a: "There is no single best one, because wine apps do different jobs. Vivino is the largest for ratings and buying. Wine-Searcher is the one for prices. CellarTracker is the one for managing a cellar. For learning wine, Winelingo and Wine Master are step-by-step courses." },
     { q: "What is the best app to learn about wine?", a: "Winelingo and Wine Master both teach wine step by step in short lessons. Winelingo adds games, a scanner that explains the bottle or wine list in front of you, and free WSET-style practice tests; it is free to start, with Premium at $3.99 a month. Wine Master's listing says it is free with no in-app purchases and has more than 460 lessons; its label scan reads the words on a label and does not look the wine up in a database." },
-    { q: "Which wine apps are free?", a: "Most are free to download with a paid tier. Wine Master's listing says it is entirely free, and Hello Vino lists no in-app purchases. Vivino, Wine-Searcher, CellarTracker, Delectable, SomeWine and Winelingo all have a free tier and a paid one." },
+    { q: "Which wine apps are free?", a: "Most are free to download with a paid tier. Wine Master's listing says it is entirely free. Hello Vino is free to download, but its listing mentions in-app purchases without naming a price. Vivino, Wine-Searcher, CellarTracker, Delectable, SomeWine and Winelingo all have a free tier and a paid one." },
     { q: "Which wine app scans restaurant wine lists?", a: "Vivino (listed as a Premium benefit), CellarTracker (listed under Beta in its help pages), SomeWine (Pro) and Winelingo (Premium) all describe wine-list scanning. All four describe pointing you to the bottles on the list that suit your own taste." },
   ],
 };
@@ -248,7 +248,7 @@ const vivinoAlts = {
 <li><h3>"I mostly want prices and where to buy"</h3><p><strong>Wine-Searcher</strong>. It compares prices across merchants and sends you to the merchant's own site to buy.</p></li>
 <li><h3>"I want a proper cellar"</h3><p><strong>CellarTracker</strong>. Built for collectors: inventory, community tasting notes, values and drinking windows. The free tier tracks your bottles; a subscription ($40 to $500 a year by cellar size) adds prices and valuation.</p></li>
 <li><h3>"I want a journal of what I drink"</h3><p><strong>Delectable</strong> keeps a photo journal and shows what wine professionals drink. Note that its iPhone app was last updated in September 2021. <a href="/compare/vivino-vs-delectable/">Vivino vs Delectable</a>.</p></li>
-<li><h3>"I want an app that does not sell wine"</h3><p><strong>Winelingo</strong> does not sell wine, and the listings for <strong>CellarTracker</strong> and <strong>Wine Master</strong> describe no wine sales; CellarTracker shows merchant prices from Wine-Searcher. Wine-Searcher does not sell wine itself either; it links to merchants.</p></li>
+<li><h3>"I want an app that does not sell wine"</h3><p><strong>Winelingo</strong> does not sell wine, and the listing for <strong>Wine Master</strong> describes no wine sales. <strong>CellarTracker</strong> does not sell wine itself, but it shows merchant prices, <a href="https://support.cellartracker.com/article/128-retail-offers-in-cellartracker" rel="nofollow noopener">retailer offers</a> and WineBid auctions that link to the seller. Wine-Searcher does not sell wine itself either; it links to merchants.</p></li>
 <li><h3>"I want scanning, a cellar and lessons in one app"</h3><p><strong>SomeWine</strong>, a new iPhone app (July 2026). The free plan is limited to 10 label scans in total and a 3-bottle cellar; Pro is $4.99 a month (<a href="https://somewine.app/pricing" rel="nofollow noopener">somewine.app/pricing</a>).</p></li>
 </ul>
 
@@ -260,7 +260,7 @@ const vivinoAlts = {
 `,
   faqs: [
     { q: "What is the best alternative to Vivino?", a: "It depends on what you want instead. For learning about wine: Winelingo or Wine Master. For prices and where to buy: Wine-Searcher. For managing a cellar: CellarTracker. For a photo journal: Delectable, although its iPhone app was last updated in 2021." },
-    { q: "Is there an app like Vivino that does not sell wine?", a: "Yes. Winelingo does not sell wine, and the listings for CellarTracker and Wine Master describe no wine sales. Wine-Searcher compares merchant prices and links to the merchant but does not sell wine itself. None of them states a community as large as Vivino's." },
+    { q: "Is there an app like Vivino that does not sell wine?", a: "Yes. Winelingo does not sell wine, and the listing for Wine Master describes no wine sales. CellarTracker does not sell wine itself, but it shows retailer offers and auctions that link to the seller. Wine-Searcher compares merchant prices and links to the merchant but does not sell wine itself. None of them states a community as large as Vivino's." },
     { q: "Is there a free alternative to Vivino?", a: "Vivino itself is free to download, and its listing describes scanning and ratings without marking them as paid. Of the alternatives, Wine-Searcher, CellarTracker, Delectable and Winelingo all have free tiers, and Wine Master's listing says it is entirely free." },
   ],
 };
@@ -276,7 +276,7 @@ const vivinoDelectable = {
   deck: "Two label-scanning apps with different ideas: Vivino is crowd ratings and a shop, Delectable is a journal and a feed of wine professionals.",
   body: `
 <h2>The short answer</h2>
-<p><strong>For most people in 2026, Vivino.</strong> It is actively updated (its iPhone app was updated in November 2026), has a far larger community, and has a cellar, food pairings and, in Premium, a wine-list scanner.</p>
+<p><strong>For most people in 2026, Vivino.</strong> It is actively updated (its iPhone app was updated in December 2026), has a far larger community, and has a cellar, food pairings and, in Premium, a wine-list scanner.</p>
 <p><strong>Delectable</strong>'s strengths are its feed of sommeliers, winemakers and critics, unlimited free label scans, and Vinous reviews in its Premium tier. But its iPhone app was last updated on 14 September 2021 and its <a href="https://play.google.com/store/apps/details?id=com.delectable.mobile" rel="nofollow noopener">Android app</a> in April 2024, so check that it works well on your phone before you move your notes into it.</p>
 <p>Winelingo is neither of these: it is a learning app, and we make it. We have tried to write this page the way we would want a comparison of our own app written.</p>
 
@@ -356,6 +356,7 @@ const ourAlts = {
 // ---- Pages added 2026-11-16: the questions people put to AI assistants that the pages above
 // do not answer (exam practice, staff training). Facts: wset-practice.json, staff-training.json.
 const D16 = "2026-11-16";
+const D24 = "2026-12-24"; // the first eleven apps and Wine Master re-checked
 
 const wsetPractice = {
   path: "/compare/free-wset-practice-tests/",
@@ -511,8 +512,8 @@ const staffTraining = {
 const learnApps = {
   path: "/compare/best-apps-to-learn-wine/",
   crumbs: C,
-  checked: D16,
-  checkedFrom: "2026-11-10", // seven of the apps were checked with the first batch
+  checked: D24,
+  checkedFrom: D16,
   title: "The Best Apps to Learn About Wine in 2026: 17 Compared | Winelingo",
   desc: "Apps that teach wine, compared: step-by-step courses, apps that scan and teach, and drill apps for exams and blind tasting. Prices, platforms and sources.",
   eyebrow: "Learn wine",
@@ -596,8 +597,8 @@ const D18 = "2026-12-18";
 const duolingoWine = {
   path: "/compare/duolingo-for-wine/",
   crumbs: C,
-  checked: D18,
-  checkedFrom: "2026-11-10",
+  checked: D24,
+  checkedFrom: D16,
   title: "Is There a Duolingo for Wine? 8 Apps That Teach Wine in Daily Lessons | Winelingo",
   desc: "Apps that teach wine the way language apps teach words: short daily lessons, streaks and quizzes. Eight compared, with prices, platforms and sources.",
   eyebrow: "Learn wine",
@@ -654,8 +655,8 @@ const duolingoWine = {
 const quizApps = {
   path: "/compare/wine-quiz-apps/",
   crumbs: C,
-  checked: D18,
-  checkedFrom: "2026-11-10",
+  checked: D24,
+  checkedFrom: D16,
   title: "The Best Wine Quiz Apps in 2026: 9 Compared | Winelingo",
   desc: "Wine quiz apps and games compared: question banks, daily quizzes, map games, blind tasting with friends and exam practice. Prices, platforms and sources.",
   eyebrow: "Wine quizzes",
@@ -711,8 +712,8 @@ const quizApps = {
 const scanApps = {
   path: "/compare/wine-label-scanner-apps/",
   crumbs: C,
-  checked: D18,
-  checkedFrom: "2026-11-10",
+  checked: D24,
+  checkedFrom: D16,
   title: "Wine Label Scanner Apps That Explain the Wine: 10 Compared | Winelingo",
   desc: "Apps that scan a wine label and tell you about the wine: ratings, taste, grapes, food pairing or a lesson. What each scan shows, what is free, what it costs.",
   eyebrow: "Scan a label",

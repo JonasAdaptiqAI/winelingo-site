@@ -98,6 +98,14 @@ ${wset.official_format.map((e) => `<tr><td><strong>${esc(e.exam)}</strong></td><
 <p class="cmp-src">Sources: ${wset.official_format.map((e) => `<a href="${esc(e.source)}" rel="nofollow noopener">${esc(e.exam)}</a>`).join(" · ")}. Checked ${longDate(wset.checked)}. Formats can change; the awarding body's current specification is the authority.</p>`;
 }
 
+// Google Play pages that could not be read on the last check keep their older date, and we say so.
+const androidNote = (apps) => {
+  const old = apps.filter((a) => a.android_checked && a.android_checked < (a.checked || CHECKED));
+  if (!old.length) return "";
+  const from = old.map((a) => a.android_checked).sort();
+  return ` Android details for ${old.map((a) => esc(a.name)).join(", ")} were last checked ${from[0] === from[from.length - 1] ? `on ${longDate(from[0])}` : `between ${longDate(from[0])} and ${longDate(from[from.length - 1])}`}.`;
+};
+
 function table(ids) {
   const apps = ids.map((id) => { if (!APPS[id]) throw new Error(`no facts for app "${id}"`); return APPS[id]; });
   const row = (label, f) => `<tr><td>${label}</td>${apps.map((a) => `<td>${f(a)}</td>`).join("")}</tr>`;
@@ -109,7 +117,7 @@ ${row("Paid", (a) => esc(a.short?.paid || a.price?.paid || "No paid tier found")
 ${FEATURES.map(([k, label]) => row(label, (a) => mark(a, k))).join("\n")}
 ${row("iPhone app last updated", (a) => a.app_store?.last_updated ? esc(monthYear(a.app_store.last_updated)) : "Not stated")}
 </tbody></table></div>
-<p class="cmp-src">${checkedText(apps.map((a) => a.checked || CHECKED))} Sources: ${apps.map((a) => `${esc(a.name)}: ${(a.sources || []).slice(0, 6).map((u, i) => `<a href="${esc(u)}" rel="nofollow noopener">[${i + 1}]</a>`).join(" ")}`).join(" · ")}. Prices are US prices as listed on that date. A dash for another app means its listing does not describe that feature; it does not prove the feature is missing.</p>`;
+<p class="cmp-src">${checkedText(apps.map((a) => a.checked || CHECKED))} Sources: ${apps.map((a) => `${esc(a.name)}: ${(a.sources || []).slice(0, 6).map((u, i) => `<a href="${esc(u)}" rel="nofollow noopener">[${i + 1}]</a>`).join(" ")}`).join(" · ")}. Prices are US prices as listed on that date. A dash for another app means its listing does not describe that feature; it does not prove the feature is missing.${androidNote(apps)}</p>`;
 }
 // {{table:winelingo,vivino}} and {{app:vivino:price.paid}} in the copy are filled from the facts.
 const fill = (html) => html

@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-10",
+ "checked": "2026-12-24",
  "method": "App Store figures (rating, ratings count, version, last update) come from Apple's public lookup API for the US storefront on the checked date. In-app purchase prices are read from each app's US App Store page. Features reflect what each company's own listing or website describes; no competitor app was installed or tested. Ratings are rounded to one decimal.",
  "apps": [
   {
@@ -15,7 +15,7 @@
    ],
    "price": {
     "free_tier": "Free to download. The App Store description lists label scanning, ratings and reviews, a personal wine journal, a cellar and in-app buying without marking them as paid.",
-    "paid": "Vivino Premium. The US App Store lists 'Vivino Premium' in-app purchases at $4.99, $5.99, $47.90, $49.99 and $57.00 (the listing does not say which are monthly and which are yearly). vivino.com/premium lists the Premium benefits as the Wine List scanner, unlimited 'Sommelier' AI chat and free shipping at a lower minimum spend.",
+    "paid": "Vivino Premium. The US App Store lists 'Vivino Premium' in-app purchases at $4.99, $5.99, $47.90 and $57.00 (the listing does not say which are monthly and which are yearly). vivino.com/premium lists the Premium benefits as the Wine List scanner, unlimited 'Sommelier' AI chat and free shipping at a lower minimum spend.",
     "source": "https://apps.apple.com/us/app/vivino-drink-the-right-wine/id414461255"
    },
    "features": {
@@ -30,17 +30,17 @@
     "food_pairing": true
    },
    "feature_notes": {
-    "wine_list_scan": "Listed as a Vivino Premium (paid) benefit on vivino.com/premium ('Wine List scanner ... it'll reveal the star rating for every wine on the list'). The App Store description lists 'Scan full restaurant wine lists to quickly spot the best bottles for your taste' among the features without saying it is paid (both re-checked 10 November 2026).",
+    "wine_list_scan": "Listed as a Vivino Premium (paid) benefit on vivino.com/premium ('Wine List scanner ... it'll reveal the star rating for every wine on the list'). The App Store description lists 'Scan full restaurant wine lists to quickly spot the best bottles for your taste' among the features without saying it is paid (both re-checked 24 December 2026).",
     "food_pairing": "Food pairings are shown per wine after a label scan, and you can search by dish (App Store description). It is not a separate pairing tool.",
     "buy_wine_in_app": "Sold through a marketplace of 'over 500 shoppable merchants' (App Store description). Availability depends on country."
    },
-   "scale": "Vivino states 'over 70 million wine lovers', '16 million wines', '245,000 wineries' and 'over 500 shoppable merchants' (US App Store description, November 2026).",
+   "scale": "Vivino states 'over 70 million wine lovers', '16 million wines', '245,000 wineries' and 'over 500 shoppable merchants' (US App Store description, December 2026).",
    "app_store": {
     "url": "https://apps.apple.com/us/app/vivino-drink-the-right-wine/id414461255",
     "rating": 4.8,
-    "ratings_count": 140897,
-    "last_updated": "2026-11-09",
-    "version": "2026.45.1"
+    "ratings_count": 143996,
+    "last_updated": "2026-12-17",
+    "version": "2026.51.1"
    },
    "limits_or_tradeoffs": [
     "No structured lessons, courses or quizzes are described in Vivino's App Store listing; it describes the app as helping you 'discover, choose, and buy the right wine' (source: https://apps.apple.com/us/app/vivino-drink-the-right-wine/id414461255).",
@@ -70,7 +70,8 @@
      "buy_wine_in_app": "Through partner merchants"
     },
     "scale": "Vivino states over 70 million users and 16 million wines"
-   }
+   },
+   "android_checked": "2026-11-10"
   },
   {
    "id": "delectable",
@@ -107,7 +108,7 @@
    "app_store": {
     "url": "https://apps.apple.com/us/app/delectable-scan-rate-wine/id512106648",
     "rating": 4.7,
-    "ratings_count": 26018,
+    "ratings_count": 26081,
     "last_updated": "2021-09-14",
     "version": "5.9.5"
    },
@@ -138,7 +139,8 @@
      "ratings_reviews": "Critic reviews need Premium",
      "buy_wine_in_app": "Described in a listing from 2021"
     }
-   }
+   },
+   "android_checked": "2026-11-10"
   },
   {
    "id": "cellartracker",
@@ -152,7 +154,7 @@
     "Web"
    ],
    "price": {
-    "free_tier": "Free users can track their cellar inventory and see community tasting notes and community ratings; data you have entered stays accessible without a subscription (CellarTracker support page, last updated 15 October 2026).",
+    "free_tier": "Free users can track their cellar inventory and see community tasting notes and community ratings; data you have entered stays accessible without a subscription (CellarTracker support page, last updated 9 December 2026).",
     "paid": "Subscription priced by cellar size. Annual prices (USD) on CellarTracker's support page: $40 (up to 100 bottles), $60 (up to 250), $80 (up to 500), $160 (up to 1,000), $320 (up to 2,500), $500 (2,500+). The US App Store lists in-app purchases for the same tiers at $4.99, $5.99, $7.99, $14.99, $29.99 and $44.99. Subscription unlocks wine prices, automatic cellar valuation, enhanced drinking windows, AI features and more.",
     "source": "https://support.cellartracker.com/article/25-voluntary-payment"
    },
@@ -169,17 +171,17 @@
    },
    "feature_notes": {
     "wine_list_scan": "Documented in the support article 'Scanning a Wine List' (last updated 6 November 2026). On 10 November 2026 the article title no longer carried a BETA tag, but the article is filed under the help centre's 'Beta' category ('Information on new beta products and experiences', https://support.cellartracker.com/category/72-beta) and its URL still ends in '-beta'. The article says a scan shows 'ratings, average value, food pairing, and wines recommended for you'. It does not say whether a subscription is needed.",
-    "buy_wine_in_app": "Shows Wine-Searcher price data from merchants; it does not sell wine itself.",
+    "buy_wine_in_app": "It does not sell wine itself. It shows Wine-Searcher price data and, in Beta since December 2026, offers from retailers' email lists and WineBid auctions; you buy on the other site ('The wines are not sold by CellarTracker').",
     "food_pairing": "Described as an AI feature ('expert-grade food pairing recommendations'); the support page lists AI features as requiring a subscription.",
     "ratings_reviews": "Community notes and ratings are free. The listing also cites 2M professional reviews."
    },
-   "scale": "CellarTracker states 'over 8.8 million users', 'over 13.6 million wine ratings and reviews', 'over 5 million unique wines' and 'over 193 million bottles tracked' (US App Store description, November 2026).",
+   "scale": "CellarTracker states 'over 8.8 million users', 'over 13.6 million wine ratings and reviews', 'over 5 million unique wines' and 'over 193 million bottles tracked' (US App Store description, December 2026).",
    "app_store": {
     "url": "https://apps.apple.com/us/app/cellartracker-1-wine-tracker/id6446102275",
     "rating": 4.9,
-    "ratings_count": 13575,
-    "last_updated": "2026-09-28",
-    "version": "2.24.0"
+    "ratings_count": 14169,
+    "last_updated": "2026-12-15",
+    "version": "2.26.0"
    },
    "limits_or_tradeoffs": [
     "No structured lessons, courses or quizzes are described; the app is described as a 'wine cellar management app and wine tracker' (source: https://apps.apple.com/us/app/cellartracker-1-wine-tracker/id6446102275).",
@@ -192,7 +194,9 @@
     "https://apps.apple.com/us/app/cellartracker-1-wine-tracker/id6446102275",
     "https://support.cellartracker.com/article/25-voluntary-payment",
     "https://support.cellartracker.com/article/111-scanning-a-wine-menu-beta",
-    "https://play.google.com/store/apps/details?id=com.cellartracker.appV2&hl=en_US&gl=US"
+    "https://play.google.com/store/apps/details?id=com.cellartracker.appV2&hl=en_US&gl=US",
+    "https://support.cellartracker.com/article/128-retail-offers-in-cellartracker",
+    "https://support.cellartracker.com/article/125-winebid-weekly-auction-in-cellartracker"
    ],
    "unverified": [
     "The billing period of the App Store in-app purchases ($4.99 to $44.99). They look like monthly prices (the support page says the Apple trial 'converts to a paid monthly subscription'), but the store listing does not label them.",
@@ -207,9 +211,10 @@
     "notes": {
      "wine_list_scan": "Listed under Beta",
      "food_pairing": "An AI feature",
-     "buy_wine_in_app": "Shows merchant prices"
+     "buy_wine_in_app": "Shows prices and offers, links to sellers"
     }
-   }
+   },
+   "android_checked": "2026-11-10"
   },
   {
    "id": "wine-searcher",
@@ -245,13 +250,13 @@
     "tasting_journal": "You can rate wines, add tasting notes and build wishlists (Google Play description).",
     "ratings_reviews": "Critic scores plus user ratings."
    },
-   "scale": "Wine-Searcher states '8 million wine offers from 55,000 merchants' (US App Store description, November 2026). Google Play shows 1M+ downloads.",
+   "scale": "Wine-Searcher states '8 million wine offers from 55,000 merchants' (US App Store description, December 2026). Google Play shows 1M+ downloads.",
    "app_store": {
     "url": "https://apps.apple.com/us/app/wine-searcher/id599836194",
     "rating": 4.8,
-    "ratings_count": 17178,
-    "last_updated": "2026-10-28",
-    "version": "7.21"
+    "ratings_count": 17251,
+    "last_updated": "2026-12-17",
+    "version": "7.23.1"
    },
    "limits_or_tradeoffs": [
     "No structured lessons, courses or quizzes are described; the listing describes the app as a way to 'find, compare and buy wines' (source: https://apps.apple.com/us/app/wine-searcher/id599836194).",
@@ -279,7 +284,8 @@
      "structured_lessons_or_course": "A wine encyclopedia, not lessons"
     },
     "scale": "Wine-Searcher states 8 million offers from 55,000 merchants"
-   }
+   },
+   "android_checked": "2026-11-10"
   },
   {
    "id": "hello-vino",
@@ -291,7 +297,7 @@
     "iPhone"
    ],
    "price": {
-    "free_tier": "Free. No in-app purchases are listed on the US App Store page.",
+    "free_tier": "Free to download. The US App Store page says 'In-App Purchases' but lists no items or prices.",
     "paid": null,
     "source": "https://apps.apple.com/us/app/hello-vino-wine-assistant/id318447346"
    },
@@ -316,7 +322,7 @@
    "app_store": {
     "url": "https://apps.apple.com/us/app/hello-vino-wine-assistant/id318447346",
     "rating": 4.6,
-    "ratings_count": 6718,
+    "ratings_count": 6721,
     "last_updated": "2017-09-15",
     "version": "5.0.11"
    },
@@ -338,8 +344,8 @@
    ],
    "short": {
     "best": "A quick idea of what kind of wine to buy for a dish or an occasion",
-    "free": "Free",
-    "paid": "No in-app purchases listed",
+    "free": "Free to download",
+    "paid": "In-app purchases, not itemised in the listing",
     "notes": {}
    }
   },
@@ -444,8 +450,8 @@
     "url": "https://apps.apple.com/us/app/somewine-wine-cellar-scanner/id6782953895",
     "rating": null,
     "ratings_count": 0,
-    "last_updated": "2026-11-07",
-    "version": "2.6.1"
+    "last_updated": "2026-11-20",
+    "version": "2.7.0"
    },
    "limits_or_tradeoffs": [
     "Available on iOS only; the website says 'Available on iOS' and links only to the App Store (source: https://somewine.app/pricing).",
@@ -506,7 +512,7 @@
    "feature_notes": {
     "structured_lessons_or_course": "The app contains 32 interactive maps, 'more than a dozen' infographics and weekly articles. Wine Folly's courses (Wine 101, Wine 201 and regional courses) are sold separately on winefolly.com.",
     "quizzes_or_games": "No quizzes are described. Map layers can be switched off 'to challenge your memory'.",
-    "food_pairing": "As a visual food and wine pairing guide (infographic), not a per-bottle pairing tool."
+    "food_pairing": "A visual food and wine pairing guide, plus a pairing tool that finds a wine for a dish (version 1.0.8 release notes)."
    },
    "scale": "winefolly.com/plus states '20,000+ students' and 'Trusted Worldwide Since 2011'. The app itself was first released on 5 August 2026 and has 4 ratings on the US App Store.",
    "app_store": {
@@ -542,7 +548,8 @@
     "notes": {
      "food_pairing": "A pairing chart; more results need Plus"
     }
-   }
+   },
+   "android_checked": "2026-11-10"
   },
   {
    "id": "cork-dork",
@@ -578,7 +585,7 @@
    "app_store": {
     "url": "https://apps.apple.com/us/app/cork-dork-wine-study/id1564201450",
     "rating": 4.9,
-    "ratings_count": 364,
+    "ratings_count": 371,
     "last_updated": "2026-09-15",
     "version": "2.0"
    },
@@ -605,7 +612,8 @@
     "notes": {
      "quizzes_or_games": "Flashcards and map quizzes"
     }
-   }
+   },
+   "android_checked": "2026-11-10"
   },
   {
    "id": "true-wine",
@@ -640,7 +648,7 @@
    "app_store": {
     "url": "https://apps.apple.com/us/app/true-wine/id1481005735",
     "rating": 4.8,
-    "ratings_count": 557,
+    "ratings_count": 558,
     "last_updated": "2025-03-03",
     "version": "1.14.0"
    },
@@ -697,7 +705,7 @@
    "feature_notes": {
     "label_scan": "Added in version 1.6.0 (11 November 2026). The iPhone listing says: 'Label scan reads the words on the label; it does not look the wine up in a database.'",
     "structured_lessons_or_course": "'28 islands and more than 460 short lessons' (App Store description).",
-    "cellar_tracking": "A simple list of your bottles with tasting notes and optional photos.",
+    "cellar_tracking": "Your bottles with tasting notes, typical drinking windows, named storage places, and spreadsheet import and export.",
     "tasting_journal": "A guided tasting flow saves your tasting notes to the cellar.",
     "food_pairing": "'Food pairing covers 44 dishes' (App Store and Google Play listings)."
    },
@@ -706,8 +714,8 @@
     "url": "https://apps.apple.com/us/app/wine-master-learn-wine/id6812080826",
     "rating": null,
     "ratings_count": 0,
-    "last_updated": "2026-11-11",
-    "version": "1.6.0"
+    "last_updated": "2026-12-20",
+    "version": "1.8.5"
    },
    "limits_or_tradeoffs": [
     "The label scan reads the words on the label and does not look the wine up in a database (source: https://apps.apple.com/us/app/wine-master-learn-wine/id6812080826).",
@@ -734,7 +742,9 @@
      "label_scan": "Reads the label's words; no database lookup"
     }
    },
-   "checked": "2026-11-16"
+   "checked": "2026-12-24",
+   "name_on_store": "Wine Master: Wine Study & Exam",
+   "android_checked": "2026-11-16"
   },
   {
    "id": "sommo",
@@ -2344,5 +2354,6 @@
   }
  ],
  "_short": "`short` on each app is Winelingo's own wording of the facts above, cut to fit a table cell. Change the facts first, then the short text.",
- "_checked": "`checked` at the top is the date for every app that has no `checked` of its own. Apps added later carry their own date."
+ "_checked": "`checked` at the top is the date for every app that has no `checked` of its own. Apps added later carry their own date.",
+ "_android": "`android_checked` marks apps whose Google Play page could not be read on the last check, so their Android facts date from that day; the table says so."
 }
