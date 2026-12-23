@@ -361,7 +361,8 @@ const D24 = "2026-12-24"; // the first eleven apps and Wine Master re-checked
 const wsetPractice = {
   path: "/compare/free-wset-practice-tests/",
   crumbs: C,
-  checked: D16,
+  checked: D24,
+  checkedFrom: D16, // Eclavin's site and Udemy could not be read on 24 December
   things: "resources",
   title: "Free WSET Practice Tests and Mock Exams Compared (2026) | Winelingo",
   desc: "Where to find WSET Level 1, 2 and 3 practice questions and mock exams, free and paid: what each offers, what needs an account, and the real exam formats.",
@@ -373,7 +374,7 @@ const wsetPractice = {
 <h2>The short version</h2>
 <div class="table-wrap cmp"><table class="data"><thead><tr><th scope="col">If you want</th><th scope="col">Look at</th><th scope="col">Why</th></tr></thead><tbody>
 <tr><td>A free mock exam right now, no account</td><td>portnwine, Sommo, Wine Exam Trainer, Winelingo</td><td>Each opens a mock in the browser with no sign-up shown. Wine Exam Trainer's free mock is one per level, for Level 2 and 3</td></tr>
-<tr><td>The largest free question bank we found</td><td>Wine Master: Learn Wine</td><td>Its listing says more than 4,700 questions, free, with timed mocks (iPhone, Android and web)</td></tr>
+<tr><td>The largest free question bank we found</td><td>Wine Master: Wine Study &amp; Exam</td><td>Its listing says more than 4,700 questions, free, with timed mocks (iPhone, Android and web)</td></tr>
 <tr><td>Many different mock papers for Level 2 or 3</td><td>Wine Exam Trainer, WineRevision</td><td>Wine Exam Trainer is a paid bank of 3,516 questions; WineRevision is free with an account</td></tr>
 <tr><td>Practice for the Level 3 written questions</td><td>Sommo, ThirtyFifty, Wine Exam Trainer</td><td>Typed answers marked by AI (Sommo's paid plan, Wine Exam Trainer), or short-written mock exams from a WSET course provider (ThirtyFifty)</td></tr>
 <tr><td>Flashcards more than tests</td><td>Brainscape, Cork Dork</td><td>Spaced-repetition cards for Level 2 and 3</td></tr>
@@ -384,17 +385,17 @@ const wsetPractice = {
 <h2 id="format">What the real exams look like</h2>
 <p>Before you pick a practice test, check that it matches the exam you will sit.</p>
 {{examformat}}
-<p>WSET's own web pages show different exam times in places; the figures above follow the specification PDFs.</p>
+<p>The WSET figures above follow its specification PDFs.</p>
 <p>At Level 1 and Level 2 the exam is multiple choice only, one mark per question, and nothing is subtracted for a wrong answer. Level 3 is different: besides 50 multiple-choice questions there are four short-written questions and a blind tasting of two wines, and you need 55% in each part. A multiple-choice mock prepares you for only one of those three parts.</p>
 
 <h2 id="free">Free, in a browser, without an account</h2>
 {{wset:winelingo-tests,sommo,portnwine,eclavin,open-exam-prep,wset-official-specifications}}
 <ul class="cmp-list">
 <li><h3>Winelingo practice tests</h3><p class="cmp-meta">Website · free · no account</p><p>Ours. A <a href="/tests/wset-level-2-mock-exam/">50-question Level 2 mock exam</a>, plus shorter sets for <a href="/tests/wset-level-1-practice/">Level 1</a> (10 questions), <a href="/tests/wset-level-3-practice/">Level 3</a> (30 multiple-choice questions) and the <a href="/tests/introductory-sommelier-practice/">Introductory Sommelier exam</a> (30 questions). Each has a timed exam mode and a practice mode that explains every answer. The limit: each exam has one fixed set of questions, so the second attempt shows the same ones. For more variety, use one of the larger banks below.</p></li>
-<li><h3>Sommo</h3><p class="cmp-meta">Website, iPhone, Android · web mocks free · no account</p><p>Free browser mock tests for WSET Level 1, 2 and 3 with unlimited retakes, and a 70-question Introductory Sommelier practice exam drawn from a bank of 162. The Level 1 mock draws 50 questions from a bank of 180. Sommo's own page says its quiz is "not an official paper or a complete exam simulation". In the app, Levels 2 to 4 need the paid plan ($4.99 a month or $29.99 a year in the US), which also adds typed answers marked by AI.</p></li>
+<li><h3>Sommo</h3><p class="cmp-meta">Website, iPhone, Android · web mocks free · no account</p><p>Free browser mock tests for WSET Level 1, 2 and 3 with unlimited retakes, and a 70-question Introductory Sommelier practice exam drawn from a bank of 162. The Level 1 mock draws 50 questions from a bank of 174. Sommo's own page says its quiz is "not an official paper or a complete exam simulation". In the app, Levels 2 to 4 need the paid plan ($4.99 a month or $29.99 a year in the US), which also adds typed answers marked by AI.</p></li>
 <li><h3>portnwine</h3><p class="cmp-meta">Website · free · no sign-up shown</p><p>Timed mock papers for Level 1 (30 questions in 45 minutes), Level 2 (50 in 60 minutes) and Level 3 (50 multiple-choice questions), drawn at random on each attempt, with a written explanation for every question at the end. The site does not say how large its question bank is or who writes the questions.</p></li>
 <li><h3>Eclavin</h3><p class="cmp-meta">Website, iPhone · web questions free · no account</p><p>100 free questions each for Level 1 and Level 2 on the web, every one with a worked explanation. Level 3 is in the iPhone app only, behind a $17.99 unlock.</p></li>
-<li><h3>OpenExamPrep</h3><p class="cmp-meta">Website · free · no registration</p><p>A general exam-prep site with 100 practice questions and explanations for Level 2 and 100 for Level 3. The site says its questions are "independently developed simulations" and that coverage and difficulty "may differ from the actual exam".</p></li>
+<li><h3>OpenExamPrep</h3><p class="cmp-meta">Website · free · no registration</p><p>A general exam-prep site with practice questions with explanations: 100 for Level 1, 100 for Level 2 and 130 for Level 3. The site says its questions are "independently developed simulations" and that coverage and difficulty "may differ from the actual exam".</p></li>
 <li><h3>WSET's own specifications</h3><p class="cmp-meta">PDF · free · official</p><p>The specification for each level has the exam format and five sample multiple-choice questions with an answer key; the Level 3 document adds one sample written question without a model answer. It is a small set, but these are the only official questions WSET publishes openly, as far as we found, and the document also lists every learning outcome you can be asked about.</p></li>
 </ul>
 
@@ -402,8 +403,8 @@ const wsetPractice = {
 {{wset:winerevision,wine-master-learn-wine,thirtyfifty}}
 <ul class="cmp-list">
 <li><h3>WineRevision</h3><p class="cmp-meta">Website · free · account needed for the full mocks</p><p>The site says it has, for Level 2, more than 450 flashcards and 6 mock exams (300 questions) and, for Level 3, more than 1,150 flashcards and 10 mock exams (500 questions). The counters on its homepage show much smaller numbers, and we could not check behind the login. A 10-question Level 2 sample is open without an account. The site does not name who runs it.</p></li>
-<li><h3>Wine Master: Learn Wine</h3><p class="cmp-meta">iPhone, Android, Web · free</p><p>Its App Store listing describes practice for WSET Levels 1 to 3 "with more than 4,700 questions and a written explanation for every answer", including timed mock exams, and says the app is free with no ads or in-app purchases. The app is new (first released in September 2026).</p></li>
-<li><h3>ThirtyFifty</h3><p class="cmp-meta">Website · Level 1 free with an account · Level 2 £15 · Level 3 mocks £30</p><p>Written by a WSET course provider in London. Two free Level 1 mock exams of 30 questions; five Level 2 mock exams of 50 questions for £15; for Level 3, ten multiple-choice mocks and four short-written exams. Free to ThirtyFifty's own students.</p></li>
+<li><h3>Wine Master: Wine Study &amp; Exam</h3><p class="cmp-meta">iPhone, Android, Web · free</p><p>Its App Store listing describes practice for WSET Levels 1 to 3 "with more than 4,700 questions and a written explanation for every answer", including timed mock exams, and says the app is free with no ads or in-app purchases. The app is new (first released in September 2026).</p></li>
+<li><h3>ThirtyFifty</h3><p class="cmp-meta">Website · Level 1 free with an account · Level 2 £20 · Level 3 mocks £30</p><p>Written by a WSET course provider in London. Two free Level 1 mock exams of 30 questions; five Level 2 mock exams of 50 questions for £20; for Level 3, ten multiple-choice mocks and four short-written exams. Free to ThirtyFifty's own students.</p></li>
 </ul>
 
 <h2 id="paid">Paid question banks and flashcards</h2>
@@ -444,7 +445,8 @@ const wsetPractice = {
 const staffTraining = {
   path: "/compare/wine-training-for-restaurant-staff/",
   crumbs: C,
-  checked: D16,
+  checked: D24,
+  checkedFrom: D16, // the US school's WSET prices could not be read on 24 December
   things: "tools",
   title: "Wine Training for Restaurant Staff: 14 Tools and Courses Compared | Winelingo",
   desc: "Apps, quiz tools and courses for training servers in wine, compared: what each does, whether it is built on your own wine list, and what it costs.",
@@ -457,8 +459,8 @@ const staffTraining = {
 <p>The tools below do not all do the same job, so start with what your team is missing.</p>
 <div class="table-wrap cmp"><table class="data"><thead><tr><th scope="col">If your team needs</th><th scope="col">Look at</th><th scope="col">What you get</th></tr></thead><tbody>
 <tr><td>To know <em>your</em> list by heart</td><td>Service Well, ShiftTrained, Tablo</td><td>Quizzes built from your own wine list, menu or products, with results the manager can see</td></tr>
-<tr><td>To understand wine itself</td><td>Knowbie, Mitti, Typsy, Vinealto, Winelingo</td><td>A general wine course, from a 30-minute primer (Mitti) to a full course in short lessons</td></tr>
-<tr><td>Your own list in the server's pocket</td><td>Lumintino, SommOne Server, Sorso, WineValueAI</td><td>Your list as a staff reference or a daily brief; none describes quizzes or tests</td></tr>
+<tr><td>To understand wine itself</td><td>Knowbie, Mitti, Typsy, Vinealto, Winelingo</td><td>A general wine course, from a 30-minute primer (Mitti) to a full course in short lessons. Knowbie also turns an uploaded menu into quizzes</td></tr>
+<tr><td>Your own list in the server's pocket</td><td>Lumintino, SommOne Server, Sorso, WineValueAI</td><td>Your list as a staff reference or a daily brief; none offers quizzes yet, though Lumintino has announced them</td></tr>
 <tr><td>A recognised qualification</td><td>WSET Level 1, through a course provider</td><td>A certificate each person keeps</td></tr>
 </tbody></table></div>
 <p>Many teams need two of these: a course so staff can explain why a wine tastes the way it does, and a quiz on the house list so they can sell the bottles you actually pour.</p>
@@ -466,7 +468,7 @@ const staffTraining = {
 <h2 id="own-list">Quizzes built on your own wine list</h2>
 {{staff:shifttrained,tablo,service-well,winelingo-business}}
 <ul class="cmp-list">
-<li><h3>ShiftTrained</h3><p class="cmp-meta">Web app by text link · from $29 a month · free trial</p><p>You upload the wine list as a PDF and AI writes the questions; staff answer on their phones from a text link with nothing to install. Every plan lists manager access, a leaderboard and score tracking. Plans go by number of employees: $29 a month for up to 20, $49 for up to 40, $99 for up to 99.</p></li>
+<li><h3>ShiftTrained</h3><p class="cmp-meta">Web app by text link · from $29 a month · free trial</p><p>You upload the wine list as a PDF or a photo and AI writes the questions; staff answer on their phones from a link sent by text or email, with nothing to install. Every plan lists manager access, a leaderboard and score tracking. Plans go by number of employees: $29 a month for up to 20, $49 for up to 40, $99 for up to 99.</p></li>
 <li><h3>Tablo</h3><p class="cmp-meta">iPhone and Android app · $49.99 a month, unlimited staff · 7-day free trial</p><p>Turns the imported menu, wine list included, into three-minute pre-shift quizzes, and shows the manager who has trained tonight and which categories are weakest. The plan covers 40 quizzes a month. It covers the whole menu, so wine is one part of it.</p></li>
 <li><h3>Service Well</h3><p class="cmp-meta">Phone web app · $15 to $25 per staff member a month · waitlist</p><p>The manager enters the products by name (wine, cocktails, spirits, sake, beer, food) and staff get 60-second quizzes and flashcards. Managers see completion rates and knowledge gaps. Sign-up was by waitlist on the date we checked.</p></li>
 <li><h3>Winelingo for restaurants</h3><p class="cmp-meta">iPhone app and web course · price on request · free trial period</p><p>Ours. We build one ten-question staff test from your wine list by hand, and the team also gets the full wine course and a weekly league. Where the three tools above are stronger: they build quizzes from your own list or products as often as you like (ShiftTrained rebuilds them when you upload the list again), they give the manager scores or completion data, and they publish their prices. Winelingo has no manager dashboard, and the employer cannot see anyone's account.</p></li>
@@ -476,19 +478,19 @@ const staffTraining = {
 {{staff:winelingo-business,knowbie,typsy,mitti-wine-knowledge,vinealto}}
 <ul class="cmp-list">
 <li><h3>Winelingo for restaurants</h3><p class="cmp-meta">iPhone app and web course · English, Danish, German, Spanish</p><p>A full wine course in lessons of about five minutes, with games, a weekly team league and a scanner that explains the bottle in front of you. It suits teams where the gap is wine knowledge itself. See <a href="/business/">Winelingo for restaurants</a> and try <a href="/tests/">the practice tests</a>: 13 are free with no account, five of them written for floor staff.</p></li>
-<li><h3>Knowbie</h3><p class="cmp-meta">iPhone and Android app · price on request</p><p>A gamified app that teaches wine, beer, spirits and food pairing in short chapters with quizzes and badges. It lists a progress dashboard and pre-shift messages for managers. No prices are published.</p></li>
-<li><h3>Typsy</h3><p class="cmp-meta">Video courses on web, iPhone, Android · team plan €120 per member a year</p><p>A hospitality learning platform with more than 2,000 short video lessons and tools for assigning and tracking training. Wine is a small part: we found five wine courses out of 183, including "Wine 101 for servers" (seven lessons, about 28 minutes). The price was shown in euros to a visitor in Denmark.</p></li>
-<li><h3>Mitti: Wine Knowledge</h3><p class="cmp-meta">Online course · free · platform free for up to 10 seats</p><p>A free, editable course for servers in four lessons that takes under 30 minutes. A sensible first step for a small team with no budget.</p></li>
-<li><h3>Vinealto</h3><p class="cmp-meta">Web course and apps · business terms on request</p><p>A British wine-education site with its own three-stage course; the Foundation stage is free. The business offer and its prices are shown only after registering.</p></li>
+<li><h3>Knowbie</h3><p class="cmp-meta">iPhone and Android app · price on request</p><p>An app that teaches wine, beer and spirits in short chapters with quizzes. Its Menu Coach turns a menu you upload into staff training with quizzes; the site does not mention wine lists. It lists a team progress dashboard and pre-shift announcements. No prices are published.</p></li>
+<li><h3>Typsy</h3><p class="cmp-meta">Video courses on web, iPhone, Android · team plan €120 per member a year</p><p>A hospitality learning platform with more than 2,000 short video lessons and tools for assigning and tracking training. Wine is a small part: we found five wine courses out of 185, including "Wine 101 for servers" (seven lessons, about 28 minutes). The price was shown in euros to a visitor in Denmark.</p></li>
+<li><h3>Mitti: Wine Knowledge</h3><p class="cmp-meta">Online course · listed as free</p><p>A free, editable course for servers in four lessons that takes under 30 minutes. Mitti's free plan covers up to 10 users, but its pricing page lists training as an add-on without a price, so check that before you roll it out.</p></li>
+<li><h3>Vinealto</h3><p class="cmp-meta">Web course and apps · business terms on request</p><p>A British wine-education site with its own three-stage course; the Foundation stage is free, with places opening in January 2027. The business offer and its prices are shown only after registering.</p></li>
 </ul>
 
 <h2 id="reference">Reference tools for the floor</h2>
-<p>These put your wine list in the server's pocket, with tasting notes, pairings and talking points for each bottle. None of the four describes quizzes or tests. SommOne Server calls itself a staff education program built on your list, and lets a manager see how much each server uses it; Sorso lists staff training sessions on its Enterprise plan.</p>
+<p>These put your wine list in the server's pocket, with tasting notes, pairings and talking points for each bottle. None of the four offers quizzes yet. Lumintino also has short grape and region lessons, and says quizzes from your own list are in development. SommOne Server calls itself a staff education program built on your list, and lets a manager see how much each server uses it; Sorso lists staff training sessions on its Enterprise plan.</p>
 {{staff:my-wine-guide-sommone-server,lumintino,sorso,winevalue-ai}}
 
 <h2 id="qualification">The qualification route</h2>
 {{staff:wset-level-1-award-in-wines,napa-valley-wine-academy}}
-<p>The WSET Level 1 Award in Wines is a beginner qualification with six hours of guided learning, including a multiple-choice exam, taught by independent course providers who set their own prices. One US school lists it from $289 per person. It gives each person a certificate, which matters to some staff and some venues. It does not cover your own list, and at a few hundred dollars per person it costs more than most of the tools above do in a first year, so it tends to suit key staff more than a whole seasonal team. If someone is preparing for it, there are <a href="/compare/free-wset-practice-tests/">free WSET practice tests</a>.</p>
+<p>The WSET Level 1 Award in Wines is a beginner qualification with six hours of guided learning, including a multiple-choice exam, taught by independent course providers who set their own prices. One US school listed it from $289 per person when we checked in November 2026. It gives each person a certificate, which matters to some staff and some venues. It does not cover your own list, and it is priced per person, so it tends to suit key staff more than a whole seasonal team. If someone is preparing for it, there are <a href="/compare/free-wset-practice-tests/">free WSET practice tests</a>.</p>
 
 <h2>Questions to ask before you choose</h2>
 <ul>
@@ -502,10 +504,10 @@ const staffTraining = {
 `,
   faqs: [
     { q: "What is the best app to train restaurant staff on wine?", a: "It depends on the gap. For quizzes built on your own wine list with results the manager can see, look at ShiftTrained (from $29 a month), Tablo ($49.99 a month) or Service Well. For teaching wine itself in short lessons on staff's own phones, Knowbie and Winelingo do that; Winelingo also builds one staff test from the venue's wine list but has no manager dashboard. Typsy covers wine as part of broad hospitality video training." },
-    { q: "How much does wine training for restaurant staff cost?", a: "Published prices on 16 November 2026: ShiftTrained from $29 a month for up to 20 employees, Tablo $49.99 a month for unlimited staff, Service Well $15 to $25 per staff member a month, Typsy €120 per team member a year. Mitti's Wine Knowledge course is free. Knowbie, Lumintino, SommOne Server, Vinealto's business offer, Napa Valley Wine Academy's team courses and Winelingo give prices on request. A WSET Level 1 course costs a few hundred dollars per person, depending on the provider." },
-    { q: "Can staff training be built on our own wine list?", a: "Yes. ShiftTrained and Tablo generate quizzes from the wine list or menu you upload, and Service Well from products you enter. SommOne Server, Lumintino, Sorso and WineValueAI turn your list into a reference or a daily brief for staff. Winelingo builds one ten-question staff test from your list by hand, alongside its general wine course." },
+    { q: "How much does wine training for restaurant staff cost?", a: "Published prices on 24 December 2026: ShiftTrained from $29 a month for up to 20 employees, Tablo $49.99 a month for unlimited staff, Service Well $15 to $25 per staff member a month, Typsy €120 per team member a year. Mitti's Wine Knowledge course is free. Lumintino starts at 30 Canadian dollars a month, billed annually. Knowbie, SommOne Server, Vinealto's business offer, Napa Valley Wine Academy's team courses and Winelingo give prices on request. A WSET Level 1 course costs a few hundred dollars per person, depending on the provider." },
+    { q: "Can staff training be built on our own wine list?", a: "Yes. ShiftTrained and Tablo generate quizzes from the wine list or menu you upload, and Service Well from products you enter. Knowbie builds training and quizzes from an uploaded menu. SommOne Server, Lumintino, Sorso and WineValueAI turn your list into a reference or a daily brief for staff. Winelingo builds one ten-question staff test from your list by hand, alongside its general wine course." },
     { q: "Do servers need a WSET qualification?", a: "No, it is not required to serve wine. WSET Level 1 is a recognised beginner qualification that some venues pay for key staff to take. For a whole team, and especially for seasonal staff, a short course or quizzes on the house wine list are cheaper and quicker to start." },
-    { q: "Is there free wine training for servers?", a: "Yes. Mitti by SafetyCulture has a free Wine Knowledge course for servers that takes under 30 minutes. Winelingo has 13 free practice tests in the browser with no account, five of them written for floor staff (serving wine and guest questions among them), and the first lessons of its course are free. Vinealto's Foundation course is free." },
+    { q: "Is there free wine training for servers?", a: "Yes. Mitti by SafetyCulture has a free Wine Knowledge course for servers that takes under 30 minutes. Winelingo has 13 free practice tests in the browser with no account, five of them written for floor staff (serving wine and guest questions among them), and the first lessons of its course are free. Vinealto's Foundation course is free too, with places opening in January 2027." },
   ],
 };
 

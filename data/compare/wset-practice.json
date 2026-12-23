@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-16",
+ "checked": "2026-12-24",
  "method": "Facts come from each resource's own website or store listing and, for the exam formats, from the awarding bodies' own specification documents and pages, all read on the checked date. No account was created and nothing was bought, so anything behind a login is reported only as the site describes it. `short` is Winelingo's own wording of those facts, cut to fit a table cell.",
  "official_format": [
   {
@@ -7,7 +7,7 @@
    "questions": "30 multiple-choice questions",
    "time": "45 minutes",
    "pass_mark": "70% (results are Pass or Fail only)",
-   "other": "Closed-book. One mark per question, no marks subtracted for wrong answers. The specification (Issue 1.2, 2022) says WSET does not release past papers and includes five sample questions with an answer key. Note: the qualification web page on wsetglobal.com shows a '1 hour exam' badge and 'A 1-hour closed-book exam', which differs from the 45 minutes in the specification PDF.",
+   "other": "Closed-book. One mark per question, no marks subtracted for wrong answers. The specification (Issue 1.2, 2022) says WSET does not release past papers and includes five sample questions with an answer key.",
    "source": "https://www.wsetglobal.com/media/zyhewzz4/wset-l1wines-specification.pdf",
    "also_checked": [
     "https://www.wsetglobal.com/qualifications/wset-level-1-award-in-wines/"
@@ -18,7 +18,7 @@
    "questions": "50 multiple-choice questions",
    "time": "60 minutes",
    "pass_mark": "55% (Pass 55-69%, Pass with merit 70-84%, Pass with distinction 85% or more)",
-   "other": "Closed-book. One mark per question, no marks subtracted for wrong answers. The specification (Issue 2, 2023) says WSET does not release past papers and includes five sample questions with an answer key. Note: the qualification web page on wsetglobal.com shows a '45 min exam' header badge while its text says 'A one-hour closed-book exam comprised of 50 multiple-choice questions'.",
+   "other": "Closed-book. One mark per question, no marks subtracted for wrong answers. The specification (Issue 2, 2023) says WSET does not release past papers and includes five sample questions with an answer key.",
    "source": "https://www.wsetglobal.com/media/3yuhxb4i/wset-l2wines-specification.pdf",
    "also_checked": [
     "https://www.wsetglobal.com/qualifications/wset-level-2-award-in-wines/"
@@ -40,7 +40,7 @@
    "questions": "70 multiple-choice questions",
    "time": "45 minutes",
    "pass_mark": "60%",
-   "other": "The page lists the in-person course and exam at $949 and the online course and exam at $649. It mentions a downloadable workbook for enrolled students and does not mention practice questions or a sample exam. The Court of Master Sommeliers Europe is a separate body: its Introductory page describes 'a multiple-choice theoretical paper plus a short elementary practical service test' with a 60% pass mark for each part, and does not state the number of questions.",
+   "other": "The page lists the in-person course and exam at $999 and the online course and exam at $699. It mentions a downloadable workbook for enrolled students and does not mention practice questions or a sample exam. The Court of Master Sommeliers Europe is a separate body: its Introductory page describes 'a multiple-choice theoretical paper plus a short elementary practical service test' with a 60% pass mark for each part, and does not state the number of questions.",
    "source": "https://www.mastersommeliers.org/certification/certification-levels/introductory-sommelier-course-and-exam/",
    "also_checked": [
     "https://courtofmastersommeliers.org/introductory-sommelier-certificate-3-days/"
@@ -141,12 +141,12 @@
     "CMS Intro",
     "CMS Certified"
    ],
-   "free_questions": "On the web, free and without sign-up, with unlimited retakes: WSET Level 1 mock (50 questions drawn from a 180-question bank), WSET Level 2 mock (50 multiple-choice questions), WSET Level 3 mock (50 multiple-choice questions), CMS Introductory practice exam (70 questions drawn from a bank of 162).",
-   "question_count": "Level 1 bank: 180; CMS Introductory bank: 162; Level 2 and Level 3 bank sizes not stated",
+   "free_questions": "On the web, free and without sign-up, with unlimited retakes: WSET Level 1 mock (50 questions drawn from a 174-question bank), WSET Level 2 mock (50 multiple-choice questions), WSET Level 3 mock (50 multiple-choice questions), CMS Introductory practice exam (70 questions drawn from a bank of 162).",
+   "question_count": "Level 1 bank: 174; CMS Introductory bank: 162; Level 2 and Level 3 bank sizes not stated",
    "timed_mock_mode": null,
    "explanations": true,
    "signup_needed_for_free_part": false,
-   "price": "Web study tools: free. App: Basic is free and includes WSET Level 1 prep; Premium is \"$4.99 a month or $29.99 a year in the US\" and is needed for WSET Levels 2 to 4 in the app.",
+   "price": "Web study tools: free. App: Basic is free and includes WSET Level 1 prep; Sommo Pro (also called Premium on its site) is \"$4.99 a month or $29.99 a year in the US\" and is needed for WSET Levels 2 to 4 in the app.",
    "format": "website, iPhone app, Android app",
    "official": false,
    "limits_or_tradeoffs": [
@@ -170,7 +170,7 @@
    "short": {
     "what": "Wine app with free web mock tests for WSET and CMS",
     "free": "50-question WSET mocks, 70-question CMS Intro, no sign-up",
-    "price": "Web free; app Premium $4.99/month or $29.99/year (US)",
+    "price": "Web free; app Pro $4.99/month or $29.99/year (US)",
     "timed": "on the web; timed in the app, its site says"
    }
   },
@@ -194,7 +194,7 @@
    "official": false,
    "limits_or_tradeoffs": [
     "The full mock exams and all flashcards need a free account; only sample flashcards and a 10-question test are open without one (source: https://winerevision.com)",
-    "The homepage counters (\"139+\" flashcards, \"92+\" exam questions, \"1\" mock exam) do not match the per-level figures given elsewhere on the same page (source: https://winerevision.com)",
+    "The homepage counters (\"142+\" flashcards, \"95+\" exam questions, \"1\" mock exam) do not match the per-level figures given elsewhere on the same page (source: https://winerevision.com)",
     "The site lists only WSET Level 2 and Level 3; no Level 1 or Court of Master Sommeliers material is offered (source: https://winerevision.com/faq)"
    ],
    "sources": [
@@ -288,7 +288,8 @@
     "what": "Web and iOS practice questions for WSET Levels 1 to 3",
     "free": "100 Level 1 and 100 Level 2 web questions, no sign-up",
     "price": "Web free; app unlocks $6.99 (L2) and $17.99 (L3)"
-   }
+   },
+   "checked": "2026-11-16"
   },
   {
    "id": "thirtyfifty",
@@ -306,7 +307,7 @@
    "timed_mock_mode": null,
    "explanations": null,
    "signup_needed_for_free_part": true,
-   "price": "Level 1: free. Level 2 mock exams: £15 for 12 months' access. Level 3: mock exams £30, chapter questions £20, flash cards £25, wine maps £20, tasting exam flash cards £10.",
+   "price": "Level 1: free. Level 2 mock exams: £20 for 12 months' access. Level 3: mock exams £30, chapter questions £20, flash cards £30, wine maps £20, tasting exam flash cards £10.",
    "format": "website",
    "official": false,
    "limits_or_tradeoffs": [
@@ -325,7 +326,7 @@
    "short": {
     "what": "Mock exams from a London WSET course provider",
     "free": "Level 1 mocks and short Level 2/3 samples, account needed",
-    "price": "Level 1 free; Level 2 £15; Level 3 mocks £30"
+    "price": "Level 1 free; Level 2 £20; Level 3 mocks £30"
    }
   },
   {
@@ -379,12 +380,12 @@
     "WSET 2",
     "WSET 3"
    ],
-   "free_questions": "100 practice questions with explanations for WSET Level 2 and 100 for WSET Level 3, labelled \"100% Free\", \"No registration\", \"No credit card\". Everyone also gets \"10 free AI interactions per day\" with the AI tutor.",
-   "question_count": "100 per exam (stated for Level 2 and Level 3)",
+   "free_questions": "100 practice questions with explanations for WSET Level 1, 100 for Level 2 and 130 for Level 3, labelled \"100% Free\", \"No registration\", \"No credit card\". Everyone also gets \"10 free AI interactions per day\" with the AI tutor.",
+   "question_count": "Level 1: 100. Level 2: 100. Level 3: 130.",
    "timed_mock_mode": null,
    "explanations": true,
    "signup_needed_for_free_part": false,
-   "price": "Study materials free. Optional AI credits: \"Buy Now - $100\" for 100 credits at regular price; an Early Supporter pack lets the buyer choose \"any amount from $10 to $200\".",
+   "price": "Study materials free. Optional AI credits: \"Choose any amount from $10 to $200\".",
    "format": "website",
    "official": false,
    "limits_or_tradeoffs": [
@@ -393,16 +394,15 @@
     "The site carries affiliate links and sells AI-tutor credits (source: https://open-exam-prep.com/pricing)"
    ],
    "sources": [
+    "https://open-exam-prep.com/practice/wset-level-1",
     "https://open-exam-prep.com/practice/wset-level-2",
     "https://open-exam-prep.com/practice/wset-level-3",
     "https://open-exam-prep.com/pricing"
    ],
-   "unverified": [
-    "The number of questions on the WSET Level 1 Wines practice page (the page is listed on the site but was not fetched)"
-   ],
+   "unverified": [],
    "short": {
     "what": "General exam-prep site with free WSET practice questions",
-    "free": "100 questions per exam with explanations, no registration",
+    "free": "100 to 130 questions per exam with explanations, no registration",
     "price": "Free; optional AI credits"
    }
   },
@@ -449,7 +449,7 @@
   },
   {
    "id": "wine-master-learn-wine",
-   "name": "Wine Master: Learn Wine",
+   "name": "Wine Master: Wine Study & Exam",
    "maker": "Assaf El Al (copyright line: Master Wine)",
    "url": "https://apps.apple.com/us/app/id6812080826",
    "what_it_is": "A free wine-learning app for iPhone and Android, with a web version, with lessons, flashcards and WSET Level 1 to 3 exam practice including timed mock exams.",
@@ -597,7 +597,9 @@
     "what": "Paid practice-test sets by independent instructors",
     "free": "None stated",
     "price": "€19.99-€34.99 list; €9.99 during sales"
-   }
+   },
+   "checked": "2026-11-16"
   }
- ]
+ ],
+ "_checked": "`checked` on a resource is the older date of its last check, when its site could not be read on the date at the top."
 }

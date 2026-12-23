@@ -72,13 +72,19 @@ const dash = (why) => `<span class="cmp-n" aria-label="${why}" title="${why}">â€
 const tri = (v, note) => (v === true ? yes : v === false ? dash("Not described on its site") : '<span class="cmp-u">Not stated</span>') + (note ? ` <small>${esc(note)}</small>` : "");
 const srcLinks = (items) => items.map((a) => `${esc(a.name)}: ${(a.sources || []).slice(0, 5).map((u, i) => `<a href="${esc(u)}" rel="nofollow noopener">[${i + 1}]</a>`).join(" ")}`).join(" Â· ");
 
+// A site that could not be read on the last check keeps its older date, and the table says so.
+const olderNote = (items, checked) => {
+  const old = items.filter((a) => a.checked && a.checked < checked);
+  return old.length ? ` ${old.map((a) => esc(a.name)).join(", ")}: last checked ${longDate(old[0].checked)}.` : "";
+};
+
 // {{staff:a,b,c}}: one row per tool for training restaurant staff.
 function staffTable(ids) {
   const items = pick(STAFF, ids, "staff tool");
   return `<div class="table-wrap cmp"><table class="data"><thead><tr><th scope="col">Tool</th><th scope="col">Best for</th><th scope="col">Format</th><th scope="col">Built on your own wine list</th><th scope="col">Price</th></tr></thead><tbody>
 ${items.map((a) => `<tr><td><strong>${esc(a.name)}</strong></td><td>${esc(a.short.best)}</td><td>${esc(a.short.format)}</td><td>${tri(a.own_wine_list, a.short.own_list)}</td><td>${esc(a.short.price)}</td></tr>`).join("\n")}
 </tbody></table></div>
-<p class="cmp-src">Facts checked ${longDate(staff.checked)}, from each company's own website. Sources: ${srcLinks(items)}. Prices are as published on that date. A dash means the company's site does not describe it; it does not prove the feature is missing.</p>`;
+<p class="cmp-src">Facts checked ${longDate(staff.checked)}, from each company's own website.${olderNote(items, staff.checked)} Sources: ${srcLinks(items)}. Prices are as published on that date. A dash means the company's site does not describe it; it does not prove the feature is missing.</p>`;
 }
 
 // {{wset:a,b,c}}: one row per place to practise exam questions.
@@ -87,7 +93,7 @@ function wsetTable(ids) {
   return `<div class="table-wrap cmp"><table class="data"><thead><tr><th scope="col">Resource</th><th scope="col">Exams covered</th><th scope="col">What is free</th><th scope="col">Timed mock exam</th><th scope="col">Explains answers</th><th scope="col">Paid part</th></tr></thead><tbody>
 ${items.map((a) => `<tr><td><strong>${esc(a.name)}</strong><br><small>${esc(a.short.what)}</small></td><td>${esc((a.levels || []).join(", "))}</td><td>${esc(a.short.free)}</td><td>${tri(a.timed_mock_mode, a.short.timed)}</td><td>${tri(a.explanations)}</td><td>${esc(a.short.price)}</td></tr>`).join("\n")}
 </tbody></table></div>
-<p class="cmp-src">Facts checked ${longDate(wset.checked)}, from each resource's own site or store listing, without creating an account. Sources: ${srcLinks(items)}. A dash means the site does not describe it; it does not prove the feature is missing.</p>`;
+<p class="cmp-src">Facts checked ${longDate(wset.checked)}, from each resource's own site or store listing, without creating an account.${olderNote(items, wset.checked)} Sources: ${srcLinks(items)}. A dash means the site does not describe it; it does not prove the feature is missing.</p>`;
 }
 
 // {{examformat}}: the official exam formats, from the awarding bodies' own pages.
