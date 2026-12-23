@@ -566,7 +566,7 @@ ${SHOTS[lang] ? shotsHtml(lang) : ""}
 <div id="app" aria-live="polite" hidden></div>
 <script src="/assets/course/vendor/supabase-2.117.3.js"></script>
 <script src="/assets/course/strings.js?v=11"></script>
-<script src="/assets/course/course.js?v=15"></script>` : "";
+<script src="/assets/course/course.js?v=16"></script>` : "";
   let foot = FOOTER;
   if (withApp) foot = foot.replace("</body>", `${app}\n</body>`);
   return head({ lang, title: h.title, desc: h.desc, path, alt: HUB, ld, extraHead: appHead }) + HEADER + body + foot;

@@ -455,7 +455,7 @@
     var d = h("div", { class: "dlg-back", role: "dialog", "aria-modal": "true", "aria-label": title },
       h("div", { class: "dlg" }, h("h2", { text: title }), body,
         h("div", { class: "dlg-btns" }, buttons.map(function (b) {
-          return b.href ? h("a", { class: "btn " + (b.cls || "btn-ghost"), href: b.href, target: "_blank", rel: "noopener" }, b.label)
+          return b.href ? h("a", { class: "btn " + (b.cls || "btn-ghost"), "data-cta": b.cta || "course-dialog", href: b.href, target: "_blank", rel: "noopener" }, b.label)
             : h("button", { class: "btn " + (b.cls || "btn-ghost"), type: "button", onclick: function () { close(); if (b.on) b.on(); } }, b.label);
         }))));
     function close() { d.remove(); document.removeEventListener("keydown", esc, true); }
@@ -474,7 +474,7 @@
       h("p", { text: H.nextAt ? t("hearts.infoNext", { time: untilText(H.nextAt) }) : t("hearts.infoFull") }),
       h("p", { text: t("hearts.infoRules", { max: H.max, hours: hours }) }),
       h("p", { class: "muted", text: t("web.heartsInApp") })),
-      [{ label: t("common.close") }, { label: t("hearts.getUnlimited"), cls: "btn-primary", href: APP_STORE }]);
+      [{ label: t("common.close") }, { label: t("hearts.getUnlimited"), cls: "btn-primary", href: APP_STORE, cta: "course-hearts" }]);
   }
 
   // ---------------------------------------------------------------- auth
@@ -784,7 +784,7 @@
           [[t("web.pwMonthlyB1"), 1], [t("web.pwMonthlyB2"), 1], [t("web.pwMonthlyB3"), 1]], t("web.pwMonthlyCta"), PURCHASE.monthly),
         plan("lifetime", t("web.pwLifeName"), t("web.pwLifePrice"), t("web.pwLifeNote"),
           [[t("web.pwLifeB1"), 1], [t("web.pwLifeB2"), 1], [t("web.pwLifeB3"), 0]], t("web.pwLifeCta"), PURCHASE.lifetime)),
-      ready ? null : h("p", { class: "pw-soon" }, t("web.pwSoon"), " ", h("a", { href: APP_STORE, target: "_blank", rel: "noopener" }, t("web.openAppStore"))),
+      ready ? null : h("p", { class: "pw-soon" }, t("web.pwSoon"), " ", h("a", { "data-cta": "course-paywall", href: APP_STORE, target: "_blank", rel: "noopener" }, t("web.openAppStore"))),
       h("p", { class: "fine", text: t("web.pwFine") }),
       ready ? refresh : null), [{ label: t("common.close") }]);
     try { if (window.umami) umami.track("course-paywall"); } catch (e) {}
@@ -1573,7 +1573,7 @@
       h("h2", { text: t("hearts.emptyTitle") }),
       h("p", { text: t("hearts.emptyBody", { time: untilText(H.nextAt), full: clock(H.fullAt), max: H.max }) }),
       h("p", { class: "muted", text: t("web.heartsInApp") }),
-      h("a", { class: "btn btn-primary btn-block", href: APP_STORE, target: "_blank", rel: "noopener" }, icon("heart", 16), t("hearts.getUnlimited")),
+      h("a", { class: "btn btn-primary btn-block", "data-cta": "course-hearts", href: APP_STORE, target: "_blank", rel: "noopener" }, icon("heart", 16), t("hearts.getUnlimited")),
       h("button", { class: "btn btn-ghost btn-block", type: "button", onclick: closePlayer }, t("hearts.wait"))));
   }
   function stat(label, value, cls) { return h("div", { class: "stat " + cls }, h("b", { text: value }), h("span", { text: label })); }
@@ -1614,7 +1614,7 @@
           if (S.trying) { track("try-signup-click", { lesson: P.lesson.id }); closePlayer(); return; }
           if (P.mode === "core" && P.streak && P.streak.current > 0 && P.xpBefore === 0) { P.phase = "streak"; drawPlayer(); } else closePlayer();
         } }, S.trying ? t("web.tryDoneCta") : t("learn.continue")),
-        S.trying ? h("a", { class: "btn btn-ghost btn-block", href: APP_STORE, onclick: function () { track("try-app-click", { lesson: P.lesson.id }); } }, t("web.tryDoneApp")) : null,
+        S.trying ? h("a", { class: "btn btn-ghost btn-block", "data-cta": "course-try-done", href: APP_STORE, onclick: function () { track("try-app-click", { lesson: P.lesson.id }); } }, t("web.tryDoneApp")) : null,
         S.trying ? null : h("div", { class: "row2" },
           P.mode === "core" && P.qCount > 0 ? h("button", { class: "btn btn-ghost", type: "button", onclick: function () { P.phase = "article"; drawPlayer(); } }, t("learn.readArticle")) : null,
           h("button", { class: "btn btn-ghost", type: "button", onclick: function () { startPlay(P.mode); } }, P.mode === "core" ? t("learn.againNew") : t("learn.again")))));

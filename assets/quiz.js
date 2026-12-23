@@ -262,12 +262,21 @@
     }
     function begin(m) {
       mode = m; i = 0; score = 0; picks = []; log = [];
+      started();
       clearInterval(timer);
       if (m === "exam") {
         deadline = Date.now() + pace(T().questions.length) * 60000;
         timer = setInterval(function () { if (Date.now() >= deadline) { clearInterval(timer); finish(true); } else if (card.dataset.state === "q") drawProg(); }, 1000);
       }
       render();
+    }
+
+    // Counted once per attempt: tests with an exam mode start from the intro, the others at the first answer.
+    var counted = false;
+    function started() {
+      if (counted) return;
+      counted = true;
+      if (window.umami) try { umami.track("test-start", { test: data.slug, lang: lang, mode: mode }); } catch (err) {}
     }
 
     function render() {
@@ -308,6 +317,7 @@
     }
 
     function pick(n, opts) {
+      started();
       var x = T().questions[i], ok = n === x.a, last = i === T().questions.length - 1;
       if (ok) score++;
       log[i] = { ok: ok, topic: x.topic };
@@ -389,7 +399,10 @@
       var n = T().questions.length, pct = Math.round(score / n * 100), e = data.exam;
       i = n; drawProg();
       saveBest(data.slug, score, n);
-      if (window.umami) try { umami.track("test-complete", { test: data.slug, score: score, lang: lang, mode: mode }); } catch (err) {}
+      // missed: the numbers of the questions answered wrongly, so we can see which ones are hard.
+      var missed = log.map(function (r, k) { return r && r.ok ? 0 : k + 1; }).filter(Boolean).join(",");
+      counted = false;
+      if (window.umami) try { umami.track("test-complete", { test: data.slug, score: score, lang: lang, mode: mode, total: n, missed: missed || "none" }); } catch (err) {}
       var msg = e && e.pass ? (pct >= e.pass ? u("passed") : u("failed")) + " " + u("passOf") + e.pass + "%."
         : score / n >= 0.9 ? u("m3") : score / n >= 0.6 ? u("m2") : u("m1");
       var again = el("button", { cls: "btn btn-ghost", type: "button", text: u("again") });
