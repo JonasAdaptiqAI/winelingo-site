@@ -106,6 +106,51 @@
         "Scan the label and Winelingo shows the wine’s body, tannin and acidity, then explains what you are tasting. Free to download on the App Store."
       ]
     },
+    "learn/wine-aroma-wheel/index.html": {
+      "lesson": "ea252ea9-0358-481f-90b8-c7776070f576",
+      "hook": "Reading a wheel is one thing; using it is another. This lesson lets you practise going from a family to an exact smell.",
+      "before": "<h2>Primary, secondary and tertiary aromas</h2>",
+      "band": [
+        "Not sure what you are smelling?",
+        "Scan the label and Winelingo tells you which aromas to look for in that wine, and why they are there. Free to download on the App Store."
+      ]
+    },
+    "learn/chardonnay-tasting-notes/index.html": {
+      "lesson": "6f15b4dc-40ba-4442-8708-39ef56e61bf9",
+      "hook": "Lemon or pineapple? The climate decides. This lesson shows you how warmth changes the fruit, the acidity and the body of a wine.",
+      "before": "<h2>Notes from the cellar: butter, vanilla and toast</h2>",
+      "band": [
+        "Lean or buttery?",
+        "Scan the label and Winelingo shows the wine’s body and acidity, then explains what you are tasting. Free to download on the App Store."
+      ]
+    },
+    "learn/wine-trivia-questions/index.html": {
+      "lesson": "d7170656-caab-47b9-85c2-d15fbf5fc6b1",
+      "hook": "Did round 1 catch you out? This lesson covers the basics behind it: grapes, yeast and where the colour comes from.",
+      "before": "<h2>Round 2: wine trivia questions about grapes</h2>",
+      "band": [
+        "Keep the quiz going",
+        "Winelingo turns wine into short lessons and quizzes, a few minutes at a time. Free to download on the App Store."
+      ]
+    },
+    "learn/types-of-wine-glasses/index.html": {
+      "lesson": "7659052f-98c7-4a04-87a6-d7d3f878a03d",
+      "hook": "The short version, with questions: why the shape matters, and the two glasses that cover almost everything.",
+      "before": "<h2>Red wine glasses: Bordeaux and Burgundy</h2>",
+      "band": [
+        "The glass is ready. What is in the bottle?",
+        "Scan the label and Winelingo tells you what the wine is, how to serve it and what to look for. Free to download on the App Store."
+      ]
+    },
+    "learn/how-to-decant-wine/index.html": {
+      "lesson": "72ce4ce0-c890-42cc-a011-c8c0373c3a68",
+      "hook": "Tannin is the main reason a young red feels hard. This lesson teaches you to recognise it, so you know when a wine needs time.",
+      "before": "<h2>What does air actually do to wine?</h2>",
+      "band": [
+        "Does this bottle need air?",
+        "Scan the label and Winelingo shows how the wine should taste and how to serve it. Free to download on the App Store."
+      ]
+    },
     "learn/sweet-white-wine/index.html": {
       "lesson": "8a8a87bb-5b7b-43ef-8d3c-6f14fe6a4316",
       "hook": "A fruity white and a sweet white are not the same thing. This lesson teaches you to tell dry from sweet in the glass.",
