@@ -56,8 +56,20 @@ function place(file, c, html) {
   const web = `/course/?try=${l.id}&amp;src=${slug}`;
   const test = pickTest(c.test, html);
   const testLine = test ? (([t, n]) => `\n  <p class="lc-test">Or test yourself: <a href="/tests/${test}/" data-cta="lesson-test">${esc(t)}</a> · ${n} questions, free</p>`)(testTitle(test)) : "";
+  // `question` opens the card with one question; the lesson appears once it is answered. Without
+  // JavaScript the question stays hidden and the card looks like all the others.
+  const q = c.question;
+  if (q && !(q.right in q.a)) throw new Error(`${file}: question.right is not one of its answers`);
+  const ask = q ? `
+  <div class="lc-q" data-right="${q.right}" hidden>
+    <p class="eyebrow">Quick question</p>
+    <p class="lc-t" id="lc-q-${slug}">${esc(q.q)}</p>
+    <div class="lc-opts" role="group" aria-labelledby="lc-q-${slug}">${q.a.map((a) => `<button type="button" class="lc-opt">${esc(a)}</button>`).join("")}</div>
+    <p class="lc-why" role="status" data-why="${esc(q.why)}"></p>
+  </div>
+  <div class="lc-body">` : "";
   const card = `${START}
-<aside class="lesson-cta" data-lesson="${l.id}" aria-label="Free lesson" data-pagefind-ignore="all">
+<aside class="lesson-cta" data-lesson="${l.id}" aria-label="Free lesson" data-pagefind-ignore="all">${ask}
   <p class="eyebrow">Free lesson · about 5 minutes</p>
   <p class="lc-t">${esc(l.t)}</p>
   <p class="lc-s">${esc(c.hook)}</p>
@@ -65,7 +77,7 @@ function place(file, c, html) {
     <a class="btn btn-primary lc-app" data-cta="lesson-app" href="${appLink(slug)}">Take it in the iPhone app</a>
     <a class="btn btn-ghost lc-web" data-cta="lesson-web" href="${web}">Take it in your browser</a>
   </div>
-  <p class="lc-fine">No account needed to try it in your browser. The app is free to download, with Premium for unlimited scans.</p>${testLine}
+  <p class="lc-fine">No account needed to try it in your browser. The app is free to download, with Premium for unlimited scans.</p>${testLine}${q ? "\n  </div>" : ""}
 </aside>
 ${END}
 `;
