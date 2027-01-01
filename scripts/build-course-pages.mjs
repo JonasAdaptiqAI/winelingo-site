@@ -161,7 +161,7 @@ const T = {
     groupSub: ["The ideas everything builds on, then how to taste, the grapes that matter, labels, food, serving, the table and health.", "Twelve countries, region by region, with the grapes and the words on the label.", "How wine is made, the vineyard, quality and ageing, buying well and history."],
     lessons: (n) => `${n} lessons`, about: (m) => `about ${m} min`, free: "Free", unit: (n) => `Unit ${n} of ${NU}`,
     learn: "You will be able to", start: "Start this unit free", startFree: "Start with the free units",
-    unlockLine: "This unit is included with Premium ($3.99 a month, 3 days free) or the course for life ($39.99 once).",
+    unlockLine: "This unit is included with Premium ($4.99 a month, 3 days free) or the course for life ($39.99 once).",
     seePrices: "See prices", related: "Related reading on Winelingo", prev: "Previous unit", next: "Next unit",
     crumbHome: "Home", crumbCourse: "Online wine course", partOf: "Part of Winelingo's online wine course",
     unitDesc: (u, h, d) => `${h} online: ${u.lessons.length} short, interactive lessons. ${d} Start free with Winelingo.`,
@@ -172,7 +172,7 @@ const T = {
     groupSub: ["Det, som alt andet bygger på, og så smagning, de druer der betyder noget, etiketter, mad, servering, bordet og sundhed.", "Tolv lande, region for region, med druerne og ordene på etiketten.", "Vinfremstilling, vinmarken, kvalitet og lagring, gode indkøb og historie."],
     lessons: (n) => `${n} lektioner`, about: (m) => `cirka ${m} min.`, free: "Gratis", unit: (n) => `Enhed ${n} af ${NU}`,
     learn: "Du lærer at", start: "Start enheden gratis", startFree: "Start med de gratis enheder",
-    unlockLine: "Enheden er inkluderet i Premium ($3.99 om måneden, 3 dage gratis) eller kurset for altid ($39.99 én gang).",
+    unlockLine: "Enheden er inkluderet i Premium ($4.99 om måneden, 3 dage gratis) eller kurset for altid ($39.99 én gang).",
     seePrices: "Se priser", related: "Læs mere på Winelingo (engelsk)", prev: "Forrige enhed", next: "Næste enhed",
     crumbHome: "Forside", crumbCourse: "Vinkursus online", partOf: "En del af Winelingos vinkursus online",
     unitDesc: (u, h, d) => `${h} online: ${u.lessons.length} korte, interaktive lektioner. ${d} Start gratis med Winelingo.`,
@@ -183,7 +183,7 @@ const T = {
     groupSub: ["Las ideas en las que se basa todo y, después, la cata, las uvas que importan, las etiquetas, la comida, el servicio, la mesa y la salud.", "Doce países, región por región, con sus uvas y las palabras de la etiqueta.", "Cómo se hace el vino, el viñedo, la calidad y la crianza, comprar bien y la historia."],
     lessons: (n) => `${n} lecciones`, about: (m) => `unos ${m} min`, free: "Gratis", unit: (n) => `Unidad ${n} de ${NU}`,
     learn: "Aprenderás a", lowerOut: true, start: "Empieza esta unidad gratis", startFree: "Empieza con las unidades gratis",
-    unlockLine: "Esta unidad está incluida en Premium (3,99 $ al mes, 3 días gratis) o en el curso de por vida (39,99 $, un solo pago).",
+    unlockLine: "Esta unidad está incluida en Premium (4,99 $ al mes, 3 días gratis) o en el curso de por vida (39,99 $, un solo pago).",
     seePrices: "Ver precios", related: "Para seguir leyendo en Winelingo (en inglés)", prev: "Unidad anterior", next: "Unidad siguiente",
     crumbHome: "Inicio", crumbCourse: "Curso de vinos online", partOf: "Parte del curso de vinos online de Winelingo",
     unitDesc: (u, h, d) => `${h} online: ${u.lessons.length} lecciones cortas e interactivas. ${d} Empieza gratis con Winelingo.`,
@@ -194,7 +194,7 @@ const T = {
     groupSub: ["Die Grundlagen, auf denen alles aufbaut, danach Verkosten, die wichtigsten Rebsorten, Etiketten, Essen, Servieren, Wein am Tisch und Gesundheit.", "Zwölf Länder, Region für Region, mit ihren Rebsorten und den Begriffen auf dem Etikett.", "Wie Wein entsteht, der Weinberg, Qualität und Reifung, gut einkaufen und Weingeschichte."],
     lessons: (n) => `${n} Lektionen`, about: (m) => `etwa ${m} Min.`, free: "Kostenlos", unit: (n) => `Einheit ${n} von ${NU}`,
     learn: "Das lernst du", lowerOut: false, start: "Diese Einheit kostenlos starten", startFree: "Mit den kostenlosen Einheiten starten",
-    unlockLine: "Diese Einheit ist in Premium enthalten (3,99 $ im Monat, 3 Tage kostenlos) oder im Kurs auf Lebenszeit (einmalig 39,99 $).",
+    unlockLine: "Diese Einheit ist in Premium enthalten (4,99 $ im Monat, 3 Tage kostenlos) oder im Kurs auf Lebenszeit (einmalig 39,99 $).",
     seePrices: "Preise ansehen", related: "Mehr auf Winelingo (auf Englisch)", prev: "Vorherige Einheit", next: "Nächste Einheit",
     crumbHome: "Startseite", crumbCourse: "Weinkurs online", partOf: "Teil des Online-Weinkurses von Winelingo",
     unitDesc: (u, h, d) => `${h} online: ${u.lessons.length} kurze, interaktive Lektionen. ${d} Starte kostenlos mit Winelingo.`,
@@ -255,7 +255,7 @@ function unitPage(u, lang) {
       hasCourseInstance: { "@type": "CourseInstance", courseMode: "Online", courseWorkload: `PT${u.min}M` },
       syllabusSections: ls.map((l) => ({ "@type": "Syllabus", name: l.t, description: l.sum })),
       offers: free ? [{ "@type": "Offer", price: "0", priceCurrency: "USD", category: "Free", url: SITE + path }]
-        : [{ "@type": "Offer", price: "3.99", priceCurrency: "USD", category: "Subscription", url: `${SITE}/pricing/` }, { "@type": "Offer", price: "39.99", priceCurrency: "USD", category: "Paid", url: `${SITE}/pricing/` }] },
+        : [{ "@type": "Offer", price: "4.99", priceCurrency: "USD", category: "Subscription", url: `${SITE}/pricing/` }, { "@type": "Offer", price: "39.99", priceCurrency: "USD", category: "Paid", url: `${SITE}/pricing/` }] },
   ] };
   const i = U.indexOf(u), prev = U[i - 1], next = U[i + 1];
   const lessonsHtml = ls.map((l, k) => `
@@ -327,10 +327,10 @@ const H = {
       ["Restaurant and bar staff", `Train the whole team, with staff tests and a test built on your own wine list. <a href="/business/">Winelingo for business</a>.`],
       ["Before a wine certificate", "A friendly way to learn the ground a WSET Level 1 or 2 course covers. Winelingo itself is not an accredited qualification."]],
     sylH: "The syllabus", sylDeck: "Every unit, every lesson. Open a unit to see what each lesson teaches.",
-    priceH: "Price", priceDeck: `The first two units are free. Unlock all ${TOTAL_LESSONS} lessons with Premium at $3.99 a month (3 days free) or buy the course for life for $39.99 once. Refunds within 14 days.`,
+    priceH: "Price", priceDeck: `The first two units are free. Unlock all ${TOTAL_LESSONS} lessons with Premium at $4.99 a month (3 days free) or buy the course for life for $39.99 once. Refunds within 14 days.`,
     priceCta: "See all prices",
     faqH: "Questions about the course", faq: [
-      ["Is the wine course free?", `The first two units, ${FREE_UNITS.map((u) => name(u, "en")).join(" and ")} (${FREE_LESSONS} lessons), are free on the web. The other ${U.length - FREE_UNITS.length} units are included with Premium ($3.99 a month, 3 days free) or the course for life ($39.99 once). In the iPhone app every lesson is open, with five hearts that refill over time.`],
+      ["Is the wine course free?", `The first two units, ${FREE_UNITS.map((u) => name(u, "en")).join(" and ")} (${FREE_LESSONS} lessons), are free on the web. The other ${U.length - FREE_UNITS.length} units are included with Premium ($4.99 a month, 3 days free) or the course for life ($39.99 once). In the iPhone app every lesson is open, with five hearts that refill over time.`],
       ["How long does the course take?", `About ${HOURS} hours in total. Lessons take five to ten minutes each, so most people do one or two a day.`],
       ["Do I get a certificate?", "No. Winelingo tracks your progress, streaks and test scores, but it is not an accredited qualification. It is a friendly way to learn the basics before a WSET course."],
       ["Do I need an iPhone?", "No. The whole course runs in your browser on any computer, tablet or Android phone. The iPhone app uses the same account."],
@@ -357,10 +357,10 @@ const H = {
       ["Tjenere og bartendere", `Oplær hele holdet med personaletests og en test bygget på jeres eget vinkort. <a href="/business/">Winelingo til virksomheder</a>.`],
       ["Før et vinbevis", "En venlig måde at lære det stof, et WSET Level 1- eller 2-kursus dækker. Winelingo er ikke selv en godkendt uddannelse."]],
     sylH: "Pensum", sylDeck: "Alle enheder og alle lektioner. Åbn en enhed for at se, hvad hver lektion lærer dig.",
-    priceH: "Pris", priceDeck: `De to første enheder er gratis. Lås alle ${TOTAL_LESSONS} lektioner op med Premium til $3.99 om måneden (3 dage gratis), eller køb kurset for altid for $39.99 én gang. Pengene tilbage inden for 14 dage.`,
+    priceH: "Pris", priceDeck: `De to første enheder er gratis. Lås alle ${TOTAL_LESSONS} lektioner op med Premium til $4.99 om måneden (3 dage gratis), eller køb kurset for altid for $39.99 én gang. Pengene tilbage inden for 14 dage.`,
     priceCta: "Se alle priser",
     faqH: "Spørgsmål om kurset", faq: [
-      ["Er vinkurset gratis?", `De to første enheder, ${FREE_UNITS.map((u) => name(u, "da")).join(" og ")} (${FREE_LESSONS} lektioner), er gratis på nettet. De øvrige ${U.length - FREE_UNITS.length} enheder er inkluderet i Premium ($3.99 om måneden, 3 dage gratis) eller kurset for altid ($39.99 én gang). I iPhone-appen er alle lektioner åbne, med fem hjerter der fyldes op igen med tiden.`],
+      ["Er vinkurset gratis?", `De to første enheder, ${FREE_UNITS.map((u) => name(u, "da")).join(" og ")} (${FREE_LESSONS} lektioner), er gratis på nettet. De øvrige ${U.length - FREE_UNITS.length} enheder er inkluderet i Premium ($4.99 om måneden, 3 dage gratis) eller kurset for altid ($39.99 én gang). I iPhone-appen er alle lektioner åbne, med fem hjerter der fyldes op igen med tiden.`],
       ["Hvor lang tid tager kurset?", `Cirka ${HOURS} timer i alt. En lektion tager fem til ti minutter, så de fleste tager en eller to om dagen.`],
       ["Får jeg et bevis?", "Nej. Winelingo holder styr på dine fremskridt, stimer og testresultater, men det er ikke en godkendt uddannelse. Det er en venlig måde at lære det grundlæggende på før et WSET-kursus."],
       ["Skal jeg have en iPhone?", "Nej. Hele kurset kører i browseren på computer, tablet og Android-telefon. iPhone-appen bruger den samme konto."],
@@ -387,10 +387,10 @@ const H = {
       ["Personal de sala y de barra", `Forma a todo el equipo, con tests para el personal y uno basado en vuestra propia carta de vinos. <a href="/business/">Winelingo para empresas</a> (en inglés).`],
       ["Antes de estudiar sumiller o WSET", "Una forma sencilla de aprender lo que cubre un curso WSET de nivel 1 o 2. Winelingo no es una titulación acreditada."]],
     sylH: "El temario", sylDeck: "Todas las unidades y todas las lecciones. Abre una unidad para ver qué enseña cada lección.",
-    priceH: "Precio", priceDeck: `Las dos primeras unidades son gratis. Desbloquea las ${TOTAL_LESSONS} lecciones con Premium por 3,99 $ al mes (3 días gratis) o compra el curso de por vida por 39,99 $ en un solo pago. Reembolso en un plazo de 14 días.`,
+    priceH: "Precio", priceDeck: `Las dos primeras unidades son gratis. Desbloquea las ${TOTAL_LESSONS} lecciones con Premium por 4,99 $ al mes (3 días gratis) o compra el curso de por vida por 39,99 $ en un solo pago. Reembolso en un plazo de 14 días.`,
     priceCta: "Ver todos los precios",
     faqH: "Preguntas sobre el curso", faq: [
-      ["¿El curso de vinos es gratis?", `Las dos primeras unidades, ${FREE_UNITS.map((u) => name(u, "es")).join(" y ")} (${FREE_LESSONS} lecciones), son gratis en la web. Las otras ${U.length - FREE_UNITS.length} unidades están incluidas en Premium (3,99 $ al mes, 3 días gratis) o en el curso de por vida (39,99 $, un solo pago). En la app para iPhone todas las lecciones están abiertas, con cinco corazones que se recargan con el tiempo.`],
+      ["¿El curso de vinos es gratis?", `Las dos primeras unidades, ${FREE_UNITS.map((u) => name(u, "es")).join(" y ")} (${FREE_LESSONS} lecciones), son gratis en la web. Las otras ${U.length - FREE_UNITS.length} unidades están incluidas en Premium (4,99 $ al mes, 3 días gratis) o en el curso de por vida (39,99 $, un solo pago). En la app para iPhone todas las lecciones están abiertas, con cinco corazones que se recargan con el tiempo.`],
       ["¿Cuánto dura el curso?", `Unas ${HOURS} horas en total. Cada lección dura de cinco a diez minutos, así que la mayoría hace una o dos al día.`],
       ["¿Recibo un certificado?", "No. Winelingo guarda tu progreso, tus rachas y tus resultados en los tests, pero no es una titulación acreditada. Es una forma sencilla de aprender lo básico antes de un curso WSET."],
       ["¿Necesito un iPhone?", "No. Todo el curso funciona en el navegador de cualquier ordenador, tableta o móvil Android. La app para iPhone usa la misma cuenta."],
@@ -417,10 +417,10 @@ const H = {
       ["Service- und Barpersonal", `Schult das ganze Team, mit Tests für Mitarbeitende und einem Test auf Basis eurer eigenen Weinkarte. <a href="/business/">Winelingo für Unternehmen</a> (auf Englisch).`],
       ["Vor einem WSET- oder Sommelierkurs", "Ein entspannter Einstieg in den Stoff, den ein WSET-Kurs auf Level 1 oder 2 abdeckt. Winelingo selbst ist kein anerkannter Abschluss."]],
     sylH: "Der Lehrplan", sylDeck: "Alle Einheiten, alle Lektionen. Öffne eine Einheit, um zu sehen, was jede Lektion vermittelt.",
-    priceH: "Preis", priceDeck: `Die ersten zwei Einheiten sind kostenlos. Schalte alle ${TOTAL_LESSONS} Lektionen mit Premium für 3,99 $ im Monat frei (3 Tage kostenlos) oder kauf den Kurs auf Lebenszeit für einmalig 39,99 $. Geld zurück innerhalb von 14 Tagen.`,
+    priceH: "Preis", priceDeck: `Die ersten zwei Einheiten sind kostenlos. Schalte alle ${TOTAL_LESSONS} Lektionen mit Premium für 4,99 $ im Monat frei (3 Tage kostenlos) oder kauf den Kurs auf Lebenszeit für einmalig 39,99 $. Geld zurück innerhalb von 14 Tagen.`,
     priceCta: "Alle Preise ansehen",
     faqH: "Fragen zum Kurs", faq: [
-      ["Ist der Weinkurs kostenlos?", `Die ersten zwei Einheiten, ${FREE_UNITS.map((u) => name(u, "de")).join(" und ")} (${FREE_LESSONS} Lektionen), sind im Web kostenlos. Die übrigen ${U.length - FREE_UNITS.length} Einheiten sind in Premium enthalten (3,99 $ im Monat, 3 Tage kostenlos) oder im Kurs auf Lebenszeit (einmalig 39,99 $). In der iPhone-App sind alle Lektionen offen, mit fünf Herzen, die sich mit der Zeit wieder auffüllen.`],
+      ["Ist der Weinkurs kostenlos?", `Die ersten zwei Einheiten, ${FREE_UNITS.map((u) => name(u, "de")).join(" und ")} (${FREE_LESSONS} Lektionen), sind im Web kostenlos. Die übrigen ${U.length - FREE_UNITS.length} Einheiten sind in Premium enthalten (4,99 $ im Monat, 3 Tage kostenlos) oder im Kurs auf Lebenszeit (einmalig 39,99 $). In der iPhone-App sind alle Lektionen offen, mit fünf Herzen, die sich mit der Zeit wieder auffüllen.`],
       ["Wie lange dauert der Kurs?", `Insgesamt etwa ${HOURS} Stunden. Eine Lektion dauert fünf bis zehn Minuten, deshalb machen die meisten eine oder zwei am Tag.`],
       ["Bekomme ich ein Zertifikat?", "Nein. Winelingo speichert deinen Fortschritt, deine Serien und Testergebnisse, ist aber kein anerkannter Abschluss. Es ist ein entspannter Einstieg vor einem WSET-Kurs."],
       ["Brauche ich ein iPhone?", "Nein. Der ganze Kurs läuft im Browser auf jedem Computer, Tablet oder Android-Handy. Die iPhone-App nutzt dasselbe Konto."],
@@ -494,7 +494,7 @@ function landing(lang, { withApp }) {
       hasCourseInstance: { "@type": "CourseInstance", courseMode: "Online", courseWorkload: `PT${HOURS}H` },
       syllabusSections: U.map((u) => ({ "@type": "Syllabus", name: name(u, lang), description: sub(u, lang) })),
       offers: [{ "@type": "Offer", price: "0", priceCurrency: "USD", category: "Free", description: t.firstTwo },
-        { "@type": "Offer", price: "3.99", priceCurrency: "USD", category: "Subscription", url: `${SITE}/pricing/` },
+        { "@type": "Offer", price: "4.99", priceCurrency: "USD", category: "Subscription", url: `${SITE}/pricing/` },
         { "@type": "Offer", price: "39.99", priceCurrency: "USD", category: "Paid", url: `${SITE}/pricing/` }] },
     { "@type": "ItemList", itemListElement: U.map((u, i) => ({ "@type": "ListItem", position: i + 1, url: SITE + unitUrl(u, lang) })) },
     { "@type": "FAQPage", mainEntity: h.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a.replace(/<[^>]+>/g, "") } })) },
@@ -565,7 +565,7 @@ ${SHOTS[lang] ? shotsHtml(lang) : ""}
   const app = withApp ? `
 <div id="app" aria-live="polite" hidden></div>
 <script src="/assets/course/vendor/supabase-2.117.3.js"></script>
-<script src="/assets/course/strings.js?v=11"></script>
+<script src="/assets/course/strings.js?v=12"></script>
 <script src="/assets/course/course.js?v=16"></script>` : "";
   let foot = FOOTER;
   if (withApp) foot = foot.replace("</body>", `${app}\n</body>`);
